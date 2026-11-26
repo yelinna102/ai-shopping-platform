@@ -3,6 +3,35 @@
 {% block title %}首页 - AI 智能导购与商品推荐平台{% endblock %}
 
 {% block content %}
+<section class="hero-banner" aria-label="AI 智能导购推荐">
+  <input class="banner-radio" type="radio" name="banner-slide" id="banner-1" checked>
+  <input class="banner-radio" type="radio" name="banner-slide" id="banner-2">
+  <input class="banner-radio" type="radio" name="banner-slide" id="banner-3">
+
+  <div class="banner-slides" aria-hidden="true">
+    <div class="banner-slide banner-slide-1"></div>
+    <div class="banner-slide banner-slide-2"></div>
+    <div class="banner-slide banner-slide-3"></div>
+  </div>
+
+  <div class="container banner-content">
+    <span class="banner-kicker">AI POWERED SHOPPING</span>
+    <h1 class="banner-title">AI 智能导购，为你精选好物</h1>
+    <p class="banner-subtitle">用一句话描述需求，智能匹配真正适合你的商品</p>
+    <form id="banner-search-form" class="banner-search" autocomplete="off">
+      <input id="banner-search-input" type="search"
+             placeholder="试试：适合跑步的鞋 / 轻薄办公笔记本" aria-label="AI 智能导购搜索">
+      <button class="btn btn-primary banner-btn" type="submit">立即探索</button>
+    </form>
+  </div>
+
+  <div class="banner-dots" aria-hidden="true">
+    <label class="banner-dot" for="banner-1"></label>
+    <label class="banner-dot" for="banner-2"></label>
+    <label class="banner-dot" for="banner-3"></label>
+  </div>
+</section>
+
 <section class="hero">
   <div class="container hero-inner">
     <div>

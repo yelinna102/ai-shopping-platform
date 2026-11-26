@@ -411,5 +411,34 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  // Banner 轮播：纯 HTML/CSS 切换，这里只负责定时切换 radio。
+  const bannerRadios = document.querySelectorAll('input[name="banner-slide"]');
+  if (bannerRadios.length > 1) {
+    let bannerIndex = 0;
+    window.setInterval(() => {
+      bannerIndex = (bannerIndex + 1) % bannerRadios.length;
+      bannerRadios[bannerIndex].checked = true;
+    }, 5000);
+  }
+
+  // Banner 搜索框复用首页 AI 导购逻辑。
+  const bannerForm = $("#banner-search-form");
+  if (bannerForm) {
+    bannerForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const input = $("#banner-search-input");
+      const query = input ? input.value.trim() : "";
+      if (!query) {
+        showToast("请输入想找的商品描述");
+        return;
+      }
+      const mainInput = $("#ai-search-input");
+      if (mainInput) mainInput.value = query;
+      const productsSection = $("#products");
+      if (productsSection) productsSection.scrollIntoView({ behavior: "smooth" });
+      runAiSearch(query);
+    });
+  }
+
   applyCnTranslations(document);
 });
