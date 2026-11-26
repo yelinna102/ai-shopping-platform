@@ -1985,7 +1985,7 @@
     "badge": "真实商品",
     "highlights": [
       "drinkware",
-      "glasses"
+      "眼镜"
     ],
     "sales": 483,
     "rating": 4.02,
@@ -2624,7 +2624,7 @@
   },
   {
     "id": "78",
-    "name": "苹果 MacBook Pro 14 Inch Space Grey",
+    "name": "苹果 MacBook Pro 14 Inch Space 灰色",
     "title_en": "Apple MacBook Pro 14 Inch Space Grey",
     "category": "数码电子",
     "category_key": "laptops",
@@ -2633,7 +2633,7 @@
     "image_large": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/1.webp",
     "image_keyword": "laptops",
     "image_source_url": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp",
-    "description": "苹果 MacBook Pro 14 Inch Space Grey，属于数码电子分类。品牌：Apple。特色：laptops、apple。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description": "苹果 MacBook Pro 14 Inch Space 灰色，属于数码电子分类。品牌：Apple。特色：laptops、apple。商品信息与图片来自 DummyJSON 公开电商接口。",
     "description_en": "The MacBook Pro 14 Inch in Space Grey is a powerful and sleek laptop, featuring Apple's M1 Pro chip for exceptional performance and a stunning Retina display.",
     "keywords": [
       "laptops",
@@ -3432,5 +3432,3348 @@
     "rating": 4.15,
     "stock": 67,
     "color": "#6366f1"
+  },
+  {
+    "id": "101",
+    "name": "苹果 AirPods Max 银色",
+    "title_en": "Apple AirPods Max Silver",
+    "category": "数码电子",
+    "category_key": "mobile-accessories",
+    "price": 549.99,
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/1.webp",
+    "image_keyword": "mobile-accessories",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/thumbnail.webp",
+    "description": "苹果 AirPods Max 银色，属于数码电子分类。品牌：Apple。特色：electronics、over-ear headphones。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Apple AirPods Max in Silver are premium over-ear headphones with high-fidelity audio, adaptive EQ, and active noise cancellation. Experience immersive sound in style.",
+    "keywords": [
+      "electronics",
+      "over-ear headphones",
+      "Apple AirPods Max Silver",
+      "Apple",
+      "mobile-accessories",
+      "数码电子"
+    ],
+    "brand": "Apple",
+    "tags": [
+      "electronics",
+      "over-ear headphones"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "electronics",
+      "over-ear headphones"
+    ],
+    "sales": 237,
+    "rating": 3.47,
+    "stock": 59,
+    "color": "#8b5cf6"
+  },
+  {
+    "id": "102",
+    "name": "苹果 AirPower 无线充电器",
+    "title_en": "Apple Airpower Wireless Charger",
+    "category": "数码电子",
+    "category_key": "mobile-accessories",
+    "price": 79.99,
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/1.webp",
+    "image_keyword": "mobile-accessories",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/thumbnail.webp",
+    "description": "苹果 AirPower 无线充电器，属于数码电子分类。品牌：Apple。特色：electronics、wireless chargers。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Apple AirPower Wireless Charger provides a convenient way to charge your compatible Apple devices wirelessly. Simply place your devices on the charging mat for effortless charging.",
+    "keywords": [
+      "electronics",
+      "wireless chargers",
+      "Apple Airpower Wireless Charger",
+      "Apple",
+      "mobile-accessories",
+      "数码电子"
+    ],
+    "brand": "Apple",
+    "tags": [
+      "electronics",
+      "wireless chargers"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "electronics",
+      "wireless chargers"
+    ],
+    "sales": 274,
+    "rating": 3.68,
+    "stock": 1,
+    "color": "#ec4899"
+  },
+  {
+    "id": "103",
+    "name": "苹果 HomePod Mini 深空灰",
+    "title_en": "Apple HomePod Mini Cosmic Grey",
+    "category": "数码电子",
+    "category_key": "mobile-accessories",
+    "price": 99.99,
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/1.webp",
+    "image_keyword": "mobile-accessories",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/thumbnail.webp",
+    "description": "苹果 HomePod Mini 深空灰，属于数码电子分类。品牌：Apple。特色：electronics、smart speakers。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Apple HomePod Mini in Cosmic Grey is a compact smart speaker that delivers impressive audio and integrates seamlessly with the Apple ecosystem for a smart home experience.",
+    "keywords": [
+      "electronics",
+      "smart speakers",
+      "Apple HomePod Mini Cosmic Grey",
+      "Apple",
+      "mobile-accessories",
+      "数码电子"
+    ],
+    "brand": "Apple",
+    "tags": [
+      "electronics",
+      "smart speakers"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "electronics",
+      "smart speakers"
+    ],
+    "sales": 311,
+    "rating": 4.62,
+    "stock": 27,
+    "color": "#f59e0b"
+  },
+  {
+    "id": "104",
+    "name": "苹果 iPhone 充电器",
+    "title_en": "Apple iPhone Charger",
+    "category": "数码电子",
+    "category_key": "mobile-accessories",
+    "price": 19.99,
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-iphone-charger/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-iphone-charger/1.webp",
+    "image_keyword": "mobile-accessories",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-iphone-charger/thumbnail.webp",
+    "description": "苹果 iPhone 充电器，属于数码电子分类。品牌：Apple。特色：electronics、chargers。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Apple iPhone Charger is a high-quality charger designed for fast and efficient charging of your iPhone. Ensure your device stays powered up and ready to go.",
+    "keywords": [
+      "electronics",
+      "chargers",
+      "Apple iPhone Charger",
+      "Apple",
+      "mobile-accessories",
+      "数码电子"
+    ],
+    "brand": "Apple",
+    "tags": [
+      "electronics",
+      "chargers"
+    ],
+    "badge": "API 实拍",
+    "highlights": [
+      "electronics",
+      "chargers"
+    ],
+    "sales": 348,
+    "rating": 4.15,
+    "stock": 31,
+    "color": "#10b981"
+  },
+  {
+    "id": "105",
+    "name": "苹果 MagSafe 电池包",
+    "title_en": "Apple MagSafe Battery Pack",
+    "category": "数码电子",
+    "category_key": "mobile-accessories",
+    "price": 99.99,
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/1.webp",
+    "image_keyword": "mobile-accessories",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/thumbnail.webp",
+    "description": "苹果 MagSafe 电池包，属于数码电子分类。品牌：Apple。特色：electronics、power banks。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Apple MagSafe Battery Pack is a portable and convenient way to add extra battery life to your MagSafe-compatible iPhone. Attach it magnetically for a secure connection.",
+    "keywords": [
+      "electronics",
+      "power banks",
+      "Apple MagSafe Battery Pack",
+      "Apple",
+      "mobile-accessories",
+      "数码电子"
+    ],
+    "brand": "Apple",
+    "tags": [
+      "electronics",
+      "power banks"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "electronics",
+      "power banks"
+    ],
+    "sales": 385,
+    "rating": 3.62,
+    "stock": 1,
+    "color": "#0ea5e9"
+  },
+  {
+    "id": "106",
+    "name": "苹果 手表 Series 4 金色",
+    "title_en": "Apple Watch Series 4 Gold",
+    "category": "数码电子",
+    "category_key": "mobile-accessories",
+    "price": 349.99,
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/1.webp",
+    "image_keyword": "mobile-accessories",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/thumbnail.webp",
+    "description": "苹果 手表 Series 4 金色，属于数码电子分类。品牌：Apple。特色：electronics、smartwatches。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Apple Watch Series 4 in Gold is a stylish and advanced smartwatch with features like heart rate monitoring, fitness tracking, and a beautiful Retina display.",
+    "keywords": [
+      "electronics",
+      "smartwatches",
+      "Apple Watch Series 4 Gold",
+      "Apple",
+      "mobile-accessories",
+      "数码电子"
+    ],
+    "brand": "Apple",
+    "tags": [
+      "electronics",
+      "smartwatches"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "electronics",
+      "smartwatches"
+    ],
+    "sales": 422,
+    "rating": 2.74,
+    "stock": 33,
+    "color": "#ef4444"
+  },
+  {
+    "id": "107",
+    "name": "Beats Flex 无线耳机",
+    "title_en": "Beats Flex Wireless Earphones",
+    "category": "数码电子",
+    "category_key": "mobile-accessories",
+    "price": 49.99,
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/1.webp",
+    "image_keyword": "mobile-accessories",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/thumbnail.webp",
+    "description": "Beats Flex 无线耳机，属于数码电子分类。品牌：Beats。特色：electronics、wireless earphones。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Beats Flex Wireless Earphones offer a comfortable and versatile audio experience. With magnetic earbuds and up to 12 hours of battery life, they are ideal for everyday use.",
+    "keywords": [
+      "electronics",
+      "wireless earphones",
+      "Beats Flex Wireless Earphones",
+      "Beats",
+      "mobile-accessories",
+      "数码电子"
+    ],
+    "brand": "Beats",
+    "tags": [
+      "electronics",
+      "wireless earphones"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "electronics",
+      "wireless earphones"
+    ],
+    "sales": 459,
+    "rating": 4.24,
+    "stock": 50,
+    "color": "#14b8a6"
+  },
+  {
+    "id": "108",
+    "name": "iPhone 12 MagSafe 硅胶保护壳 梅子色",
+    "title_en": "iPhone 12 Silicone Case with MagSafe Plum",
+    "category": "数码电子",
+    "category_key": "mobile-accessories",
+    "price": 29.99,
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/1.webp",
+    "image_keyword": "mobile-accessories",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/thumbnail.webp",
+    "description": "iPhone 12 MagSafe 硅胶保护壳 梅子色，属于数码电子分类。品牌：Apple。特色：electronics、phone accessories。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The iPhone 12 Silicone Case with MagSafe in Plum is a stylish and protective case designed for the iPhone 12. It features MagSafe technology for easy attachment of accessories.",
+    "keywords": [
+      "electronics",
+      "phone accessories",
+      "iPhone 12 Silicone Case with MagSafe Plum",
+      "Apple",
+      "mobile-accessories",
+      "数码电子"
+    ],
+    "brand": "Apple",
+    "tags": [
+      "electronics",
+      "phone accessories"
+    ],
+    "badge": "API 实拍",
+    "highlights": [
+      "electronics",
+      "phone accessories"
+    ],
+    "sales": 496,
+    "rating": 3.62,
+    "stock": 69,
+    "color": "#a855f7"
+  },
+  {
+    "id": "109",
+    "name": "自拍杆",
+    "title_en": "Monopod",
+    "category": "数码电子",
+    "category_key": "mobile-accessories",
+    "price": 19.99,
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/monopod/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/monopod/1.webp",
+    "image_keyword": "mobile-accessories",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/monopod/thumbnail.webp",
+    "description": "自拍杆，属于数码电子分类。品牌：TechGear。特色：electronics、camera accessories。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Monopod is a versatile camera accessory for stable and adjustable shooting. Perfect for capturing selfies, group photos, and videos with ease.",
+    "keywords": [
+      "electronics",
+      "camera accessories",
+      "Monopod",
+      "TechGear",
+      "mobile-accessories",
+      "数码电子"
+    ],
+    "brand": "TechGear",
+    "tags": [
+      "electronics",
+      "camera accessories"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "electronics",
+      "camera accessories"
+    ],
+    "sales": 533,
+    "rating": 4.43,
+    "stock": 48,
+    "color": "#f97316"
+  },
+  {
+    "id": "110",
+    "name": "iPhone 自拍补光灯",
+    "title_en": "Selfie Lamp with iPhone",
+    "category": "数码电子",
+    "category_key": "mobile-accessories",
+    "price": 14.99,
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-lamp-with-iphone/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-lamp-with-iphone/1.webp",
+    "image_keyword": "mobile-accessories",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-lamp-with-iphone/thumbnail.webp",
+    "description": "iPhone 自拍补光灯，属于数码电子分类。品牌：GadgetMaster。特色：electronics、selfie accessories。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Selfie Lamp with iPhone is a portable and adjustable LED light designed to enhance your selfies and video calls. Attach it to your iPhone for well-lit photos.",
+    "keywords": [
+      "electronics",
+      "selfie accessories",
+      "Selfie Lamp with iPhone",
+      "GadgetMaster",
+      "mobile-accessories",
+      "数码电子"
+    ],
+    "brand": "GadgetMaster",
+    "tags": [
+      "electronics",
+      "selfie accessories"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "electronics",
+      "selfie accessories"
+    ],
+    "sales": 570,
+    "rating": 3.55,
+    "stock": 58,
+    "color": "#6366f1"
+  },
+  {
+    "id": "111",
+    "name": "自拍杆",
+    "title_en": "Selfie Stick Monopod",
+    "category": "数码电子",
+    "category_key": "mobile-accessories",
+    "price": 12.99,
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-stick-monopod/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-stick-monopod/1.webp",
+    "image_keyword": "mobile-accessories",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-stick-monopod/thumbnail.webp",
+    "description": "自拍杆，属于数码电子分类。品牌：SnapTech。特色：electronics、selfie accessories。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Selfie Stick Monopod is a extendable and foldable device for capturing the perfect selfie or group photo. Compatible with smartphones and cameras.",
+    "keywords": [
+      "electronics",
+      "selfie accessories",
+      "Selfie Stick Monopod",
+      "SnapTech",
+      "mobile-accessories",
+      "数码电子"
+    ],
+    "brand": "SnapTech",
+    "tags": [
+      "electronics",
+      "selfie accessories"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "electronics",
+      "selfie accessories"
+    ],
+    "sales": 607,
+    "rating": 3.88,
+    "stock": 11,
+    "color": "#8b5cf6"
+  },
+  {
+    "id": "112",
+    "name": "演播室摄像机三脚架",
+    "title_en": "TV Studio Camera Pedestal",
+    "category": "数码电子",
+    "category_key": "mobile-accessories",
+    "price": 499.99,
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/tv-studio-camera-pedestal/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/tv-studio-camera-pedestal/1.webp",
+    "image_keyword": "mobile-accessories",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/tv-studio-camera-pedestal/thumbnail.webp",
+    "description": "演播室摄像机三脚架，属于数码电子分类。品牌：ProVision。特色：electronics、camera accessories。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The TV Studio Camera Pedestal is a professional-grade camera support system for smooth and precise camera movements in a studio setting. Ideal for broadcast and production.",
+    "keywords": [
+      "electronics",
+      "camera accessories",
+      "TV Studio Camera Pedestal",
+      "ProVision",
+      "mobile-accessories",
+      "数码电子"
+    ],
+    "brand": "ProVision",
+    "tags": [
+      "electronics",
+      "camera accessories"
+    ],
+    "badge": "API 实拍",
+    "highlights": [
+      "electronics",
+      "camera accessories"
+    ],
+    "sales": 644,
+    "rating": 2.78,
+    "stock": 15,
+    "color": "#ec4899"
+  },
+  {
+    "id": "113",
+    "name": "通用摩托车",
+    "title_en": "Generic Motorcycle",
+    "category": "摩托车",
+    "category_key": "motorcycle",
+    "price": 3999.99,
+    "image": "https://cdn.dummyjson.com/product-images/motorcycle/generic-motorcycle/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/motorcycle/generic-motorcycle/1.webp",
+    "image_keyword": "motorcycle",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/motorcycle/generic-motorcycle/thumbnail.webp",
+    "description": "通用摩托车，属于摩托车分类。品牌：Generic Motors。特色：motorcycles。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Generic Motorcycle is a versatile and reliable bike suitable for various riding preferences. With a balanced design, it provides a comfortable and efficient riding experience.",
+    "keywords": [
+      "motorcycles",
+      "Generic Motorcycle",
+      "Generic Motors",
+      "motorcycle",
+      "摩托车"
+    ],
+    "brand": "Generic Motors",
+    "tags": [
+      "motorcycles"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "motorcycles"
+    ],
+    "sales": 681,
+    "rating": 4.91,
+    "stock": 34,
+    "color": "#f59e0b"
+  },
+  {
+    "id": "114",
+    "name": "川崎 Z800",
+    "title_en": "Kawasaki Z800",
+    "category": "摩托车",
+    "category_key": "motorcycle",
+    "price": 8999.99,
+    "image": "https://cdn.dummyjson.com/product-images/motorcycle/kawasaki-z800/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/motorcycle/kawasaki-z800/1.webp",
+    "image_keyword": "motorcycle",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/motorcycle/kawasaki-z800/thumbnail.webp",
+    "description": "川崎 Z800，属于摩托车分类。品牌：Kawasaki。特色：motorcycles、sportbikes。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Kawasaki Z800 is a powerful and agile sportbike known for its striking design and performance. It's equipped with advanced features, making it a favorite among motorcycle enthusiasts.",
+    "keywords": [
+      "motorcycles",
+      "sportbikes",
+      "Kawasaki Z800",
+      "Kawasaki",
+      "motorcycle",
+      "摩托车"
+    ],
+    "brand": "Kawasaki",
+    "tags": [
+      "motorcycles",
+      "sportbikes"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "motorcycles",
+      "sportbikes"
+    ],
+    "sales": 718,
+    "rating": 3.98,
+    "stock": 52,
+    "color": "#10b981"
+  },
+  {
+    "id": "115",
+    "name": "MotoGP CI.H1",
+    "title_en": "MotoGP CI.H1",
+    "category": "摩托车",
+    "category_key": "motorcycle",
+    "price": 14999.99,
+    "image": "https://cdn.dummyjson.com/product-images/motorcycle/motogp-ci.h1/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/motorcycle/motogp-ci.h1/1.webp",
+    "image_keyword": "motorcycle",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/motorcycle/motogp-ci.h1/thumbnail.webp",
+    "description": "MotoGP CI.H1，属于摩托车分类。品牌：MotoGP。特色：motorcycles、sportbikes。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The MotoGP CI.H1 is a high-performance motorcycle inspired by MotoGP racing technology. It offers cutting-edge features and precision engineering for an exhilarating riding experience.",
+    "keywords": [
+      "motorcycles",
+      "sportbikes",
+      "MotoGP CI.H1",
+      "MotoGP",
+      "motorcycle",
+      "摩托车"
+    ],
+    "brand": "MotoGP",
+    "tags": [
+      "motorcycles",
+      "sportbikes"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "motorcycles",
+      "sportbikes"
+    ],
+    "sales": 755,
+    "rating": 2.97,
+    "stock": 10,
+    "color": "#0ea5e9"
+  },
+  {
+    "id": "116",
+    "name": "踏板摩托车",
+    "title_en": "Scooter Motorcycle",
+    "category": "摩托车",
+    "category_key": "motorcycle",
+    "price": 2999.99,
+    "image": "https://cdn.dummyjson.com/product-images/motorcycle/scooter-motorcycle/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/motorcycle/scooter-motorcycle/1.webp",
+    "image_keyword": "motorcycle",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/motorcycle/scooter-motorcycle/thumbnail.webp",
+    "description": "踏板摩托车，属于摩托车分类。品牌：ScootMaster。特色：motorcycles、scooters。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Scooter Motorcycle is a practical and fuel-efficient bike ideal for urban commuting. It features a step-through design and user-friendly controls for easy maneuverability.",
+    "keywords": [
+      "motorcycles",
+      "scooters",
+      "Scooter Motorcycle",
+      "ScootMaster",
+      "motorcycle",
+      "摩托车"
+    ],
+    "brand": "ScootMaster",
+    "tags": [
+      "motorcycles",
+      "scooters"
+    ],
+    "badge": "API 实拍",
+    "highlights": [
+      "motorcycles",
+      "scooters"
+    ],
+    "sales": 792,
+    "rating": 2.53,
+    "stock": 84,
+    "color": "#ef4444"
+  },
+  {
+    "id": "117",
+    "name": "运动摩托车",
+    "title_en": "Sportbike Motorcycle",
+    "category": "摩托车",
+    "category_key": "motorcycle",
+    "price": 7499.99,
+    "image": "https://cdn.dummyjson.com/product-images/motorcycle/sportbike-motorcycle/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/motorcycle/sportbike-motorcycle/1.webp",
+    "image_keyword": "motorcycle",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/motorcycle/sportbike-motorcycle/thumbnail.webp",
+    "description": "运动摩托车，属于摩托车分类。品牌：SpeedMaster。特色：motorcycles、sportbikes。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Sportbike Motorcycle is designed for speed and agility, with a sleek and aerodynamic profile. It's suitable for riders looking for a dynamic and thrilling riding experience.",
+    "keywords": [
+      "motorcycles",
+      "sportbikes",
+      "Sportbike Motorcycle",
+      "SpeedMaster",
+      "motorcycle",
+      "摩托车"
+    ],
+    "brand": "SpeedMaster",
+    "tags": [
+      "motorcycles",
+      "sportbikes"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "motorcycles",
+      "sportbikes"
+    ],
+    "sales": 829,
+    "rating": 3.94,
+    "stock": 0,
+    "color": "#14b8a6"
+  },
+  {
+    "id": "118",
+    "name": "Attitude 洗手液",
+    "title_en": "Attitude Super Leaves Hand Soap",
+    "category": "美妆个护",
+    "category_key": "skin-care",
+    "price": 8.99,
+    "image": "https://cdn.dummyjson.com/product-images/skin-care/attitude-super-leaves-hand-soap/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/skin-care/attitude-super-leaves-hand-soap/1.webp",
+    "image_keyword": "skin-care",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/skin-care/attitude-super-leaves-hand-soap/thumbnail.webp",
+    "description": "Attitude 洗手液，属于美妆个护分类。品牌：Attitude。特色：personal care、hand soap。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "Attitude Super Leaves Hand Soap is a natural and nourishing hand soap enriched with the goodness of super leaves. It cleanses and moisturizes your hands, leaving them feeling fresh and soft.",
+    "keywords": [
+      "personal care",
+      "hand soap",
+      "Attitude Super Leaves Hand Soap",
+      "Attitude",
+      "skin-care",
+      "美妆个护"
+    ],
+    "brand": "Attitude",
+    "tags": [
+      "personal care",
+      "hand soap"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "personal care",
+      "hand soap"
+    ],
+    "sales": 866,
+    "rating": 3.19,
+    "stock": 94,
+    "color": "#a855f7"
+  },
+  {
+    "id": "119",
+    "name": "玉兰油乳木果滋润沐浴露",
+    "title_en": "Olay Ultra Moisture Shea Butter Body Wash",
+    "category": "美妆个护",
+    "category_key": "skin-care",
+    "price": 12.99,
+    "image": "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/1.webp",
+    "image_keyword": "skin-care",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/thumbnail.webp",
+    "description": "玉兰油乳木果滋润沐浴露，属于美妆个护分类。品牌：Olay。特色：personal care、body wash。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "Olay Ultra Moisture Shea Butter Body Wash is a luxurious body wash that hydrates and nourishes your skin with the moisturizing power of shea butter. Enjoy a rich lather and silky-smooth skin.",
+    "keywords": [
+      "personal care",
+      "body wash",
+      "Olay Ultra Moisture Shea Butter Body Wash",
+      "Olay",
+      "skin-care",
+      "美妆个护"
+    ],
+    "brand": "Olay",
+    "tags": [
+      "personal care",
+      "body wash"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "personal care",
+      "body wash"
+    ],
+    "sales": 903,
+    "rating": 4.51,
+    "stock": 34,
+    "color": "#f97316"
+  },
+  {
+    "id": "120",
+    "name": "凡士林男士面部身体乳",
+    "title_en": "Vaseline Men Body and Face Lotion",
+    "category": "美妆个护",
+    "category_key": "skin-care",
+    "price": 9.99,
+    "image": "https://cdn.dummyjson.com/product-images/skin-care/vaseline-men-body-and-face-lotion/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/skin-care/vaseline-men-body-and-face-lotion/1.webp",
+    "image_keyword": "skin-care",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/skin-care/vaseline-men-body-and-face-lotion/thumbnail.webp",
+    "description": "凡士林男士面部身体乳，属于美妆个护分类。品牌：Vaseline。特色：personal care、body lotion。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "Vaseline Men Body and Face Lotion is a specially formulated lotion designed to provide long-lasting moisture to men's skin. It absorbs quickly and helps keep the skin hydrated and healthy.",
+    "keywords": [
+      "personal care",
+      "body lotion",
+      "Vaseline Men Body and Face Lotion",
+      "Vaseline",
+      "skin-care",
+      "美妆个护"
+    ],
+    "brand": "Vaseline",
+    "tags": [
+      "personal care",
+      "body lotion"
+    ],
+    "badge": "API 实拍",
+    "highlights": [
+      "personal care",
+      "body lotion"
+    ],
+    "sales": 940,
+    "rating": 3.16,
+    "stock": 95,
+    "color": "#6366f1"
+  },
+  {
+    "id": "121",
+    "name": "苹果 iPhone 5s",
+    "title_en": "iPhone 5s",
+    "category": "数码电子",
+    "category_key": "smartphones",
+    "price": 199.99,
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/1.webp",
+    "image_keyword": "smartphones",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp",
+    "description": "苹果 iPhone 5s，属于数码电子分类。品牌：Apple。特色：smartphones、apple。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The iPhone 5s is a classic smartphone known for its compact design and advanced features during its release. While it's an older model, it still provides a reliable user experience.",
+    "keywords": [
+      "smartphones",
+      "apple",
+      "iPhone 5s",
+      "Apple",
+      "数码电子"
+    ],
+    "brand": "Apple",
+    "tags": [
+      "smartphones",
+      "apple"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "smartphones",
+      "苹果"
+    ],
+    "sales": 977,
+    "rating": 2.83,
+    "stock": 25,
+    "color": "#8b5cf6"
+  },
+  {
+    "id": "122",
+    "name": "苹果 iPhone 6",
+    "title_en": "iPhone 6",
+    "category": "数码电子",
+    "category_key": "smartphones",
+    "price": 299.99,
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/1.webp",
+    "image_keyword": "smartphones",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/thumbnail.webp",
+    "description": "苹果 iPhone 6，属于数码电子分类。品牌：Apple。特色：smartphones、apple。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The iPhone 6 is a stylish and capable smartphone with a larger display and improved performance. It introduced new features and design elements, making it a popular choice in its time.",
+    "keywords": [
+      "smartphones",
+      "apple",
+      "iPhone 6",
+      "Apple",
+      "数码电子"
+    ],
+    "brand": "Apple",
+    "tags": [
+      "smartphones",
+      "apple"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "smartphones",
+      "苹果"
+    ],
+    "sales": 114,
+    "rating": 3.41,
+    "stock": 60,
+    "color": "#ec4899"
+  },
+  {
+    "id": "123",
+    "name": "苹果 iPhone 13 Pro",
+    "title_en": "iPhone 13 Pro",
+    "category": "数码电子",
+    "category_key": "smartphones",
+    "price": 1099.99,
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/1.webp",
+    "image_keyword": "smartphones",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/thumbnail.webp",
+    "description": "苹果 iPhone 13 Pro，属于数码电子分类。品牌：Apple。特色：smartphones、apple。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The iPhone 13 Pro is a cutting-edge smartphone with a powerful camera system, high-performance chip, and stunning display. It offers advanced features for users who demand top-notch technology.",
+    "keywords": [
+      "smartphones",
+      "apple",
+      "iPhone 13 Pro",
+      "Apple",
+      "数码电子"
+    ],
+    "brand": "Apple",
+    "tags": [
+      "smartphones",
+      "apple"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "smartphones",
+      "苹果"
+    ],
+    "sales": 151,
+    "rating": 4.12,
+    "stock": 56,
+    "color": "#f59e0b"
+  },
+  {
+    "id": "124",
+    "name": "苹果 iPhone X",
+    "title_en": "iPhone X",
+    "category": "数码电子",
+    "category_key": "smartphones",
+    "price": 899.99,
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/1.webp",
+    "image_keyword": "smartphones",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/thumbnail.webp",
+    "description": "苹果 iPhone X，属于数码电子分类。品牌：Apple。特色：smartphones、apple。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The iPhone X is a flagship smartphone featuring a bezel-less OLED display, facial recognition technology (Face ID), and impressive performance. It represents a milestone in iPhone design and innovation.",
+    "keywords": [
+      "smartphones",
+      "apple",
+      "iPhone X",
+      "Apple",
+      "数码电子"
+    ],
+    "brand": "Apple",
+    "tags": [
+      "smartphones",
+      "apple"
+    ],
+    "badge": "API 实拍",
+    "highlights": [
+      "smartphones",
+      "苹果"
+    ],
+    "sales": 188,
+    "rating": 2.51,
+    "stock": 37,
+    "color": "#10b981"
+  },
+  {
+    "id": "125",
+    "name": "OPPO A57",
+    "title_en": "Oppo A57",
+    "category": "数码电子",
+    "category_key": "smartphones",
+    "price": 249.99,
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/1.webp",
+    "image_keyword": "smartphones",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp",
+    "description": "OPPO A57，属于数码电子分类。品牌：Oppo。特色：smartphones、oppo。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Oppo A57 is a mid-range smartphone known for its sleek design and capable features. It offers a balance of performance and affordability, making it a popular choice.",
+    "keywords": [
+      "smartphones",
+      "oppo",
+      "Oppo A57",
+      "Oppo",
+      "数码电子"
+    ],
+    "brand": "Oppo",
+    "tags": [
+      "smartphones",
+      "oppo"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "smartphones",
+      "OPPO"
+    ],
+    "sales": 225,
+    "rating": 3.94,
+    "stock": 19,
+    "color": "#0ea5e9"
+  },
+  {
+    "id": "126",
+    "name": "OPPO F19 Pro Plus",
+    "title_en": "Oppo F19 Pro Plus",
+    "category": "数码电子",
+    "category_key": "smartphones",
+    "price": 399.99,
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/1.webp",
+    "image_keyword": "smartphones",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/thumbnail.webp",
+    "description": "OPPO F19 Pro Plus，属于数码电子分类。品牌：Oppo。特色：smartphones、oppo。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Oppo F19 Pro Plus is a feature-rich smartphone with a focus on camera capabilities. It boasts advanced photography features and a powerful performance for a premium user experience.",
+    "keywords": [
+      "smartphones",
+      "oppo",
+      "Oppo F19 Pro Plus",
+      "Oppo",
+      "数码电子"
+    ],
+    "brand": "Oppo",
+    "tags": [
+      "smartphones",
+      "oppo"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "smartphones",
+      "OPPO"
+    ],
+    "sales": 262,
+    "rating": 3.51,
+    "stock": 78,
+    "color": "#ef4444"
+  },
+  {
+    "id": "127",
+    "name": "OPPO K1",
+    "title_en": "Oppo K1",
+    "category": "数码电子",
+    "category_key": "smartphones",
+    "price": 299.99,
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/1.webp",
+    "image_keyword": "smartphones",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/thumbnail.webp",
+    "description": "OPPO K1，属于数码电子分类。品牌：Oppo。特色：smartphones、oppo。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Oppo K1 series offers a range of smartphones with various features and specifications. Known for their stylish design and reliable performance, the Oppo K1 series caters to diverse user preferences.",
+    "keywords": [
+      "smartphones",
+      "oppo",
+      "Oppo K1",
+      "Oppo",
+      "数码电子"
+    ],
+    "brand": "Oppo",
+    "tags": [
+      "smartphones",
+      "oppo"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "smartphones",
+      "OPPO"
+    ],
+    "sales": 299,
+    "rating": 4.25,
+    "stock": 55,
+    "color": "#14b8a6"
+  },
+  {
+    "id": "128",
+    "name": "realme C35",
+    "title_en": "Realme C35",
+    "category": "数码电子",
+    "category_key": "smartphones",
+    "price": 149.99,
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/1.webp",
+    "image_keyword": "smartphones",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp",
+    "description": "realme C35，属于数码电子分类。品牌：Realme。特色：smartphones、realme。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Realme C35 is a budget-friendly smartphone with a focus on providing essential features for everyday use. It offers a reliable performance and user-friendly experience.",
+    "keywords": [
+      "smartphones",
+      "realme",
+      "Realme C35",
+      "Realme",
+      "数码电子"
+    ],
+    "brand": "Realme",
+    "tags": [
+      "smartphones",
+      "realme"
+    ],
+    "badge": "API 实拍",
+    "highlights": [
+      "smartphones",
+      "realme"
+    ],
+    "sales": 336,
+    "rating": 4.2,
+    "stock": 48,
+    "color": "#a855f7"
+  },
+  {
+    "id": "129",
+    "name": "realme X",
+    "title_en": "Realme X",
+    "category": "数码电子",
+    "category_key": "smartphones",
+    "price": 299.99,
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/realme-x/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/smartphones/realme-x/1.webp",
+    "image_keyword": "smartphones",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/smartphones/realme-x/thumbnail.webp",
+    "description": "realme X，属于数码电子分类。品牌：Realme。特色：smartphones、realme。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Realme X is a mid-range smartphone known for its sleek design and impressive display. It offers a good balance of performance and camera capabilities for users seeking a quality device.",
+    "keywords": [
+      "smartphones",
+      "realme",
+      "Realme X",
+      "Realme",
+      "数码电子"
+    ],
+    "brand": "Realme",
+    "tags": [
+      "smartphones",
+      "realme"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "smartphones",
+      "realme"
+    ],
+    "sales": 373,
+    "rating": 3.7,
+    "stock": 12,
+    "color": "#f97316"
+  },
+  {
+    "id": "130",
+    "name": "realme XT",
+    "title_en": "Realme XT",
+    "category": "数码电子",
+    "category_key": "smartphones",
+    "price": 349.99,
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/realme-xt/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/smartphones/realme-xt/1.webp",
+    "image_keyword": "smartphones",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/smartphones/realme-xt/thumbnail.webp",
+    "description": "realme XT，属于数码电子分类。品牌：Realme。特色：smartphones、realme。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Realme XT is a feature-rich smartphone with a focus on camera technology. It comes equipped with advanced camera sensors, delivering high-quality photos and videos for photography enthusiasts.",
+    "keywords": [
+      "smartphones",
+      "realme",
+      "Realme XT",
+      "Realme",
+      "数码电子"
+    ],
+    "brand": "Realme",
+    "tags": [
+      "smartphones",
+      "realme"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "smartphones",
+      "realme"
+    ],
+    "sales": 410,
+    "rating": 4.58,
+    "stock": 80,
+    "color": "#6366f1"
+  },
+  {
+    "id": "131",
+    "name": "三星 Galaxy S7",
+    "title_en": "Samsung Galaxy S7",
+    "category": "数码电子",
+    "category_key": "smartphones",
+    "price": 299.99,
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/1.webp",
+    "image_keyword": "smartphones",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/thumbnail.webp",
+    "description": "三星 Galaxy S7，属于数码电子分类。品牌：Samsung。特色：smartphones、samsung galaxy。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Samsung Galaxy S7 is a flagship smartphone known for its sleek design and advanced features. It features a high-resolution display, powerful camera, and robust performance.",
+    "keywords": [
+      "smartphones",
+      "samsung galaxy",
+      "Samsung Galaxy S7",
+      "Samsung",
+      "数码电子"
+    ],
+    "brand": "Samsung",
+    "tags": [
+      "smartphones",
+      "samsung galaxy"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "smartphones",
+      "samsung galaxy"
+    ],
+    "sales": 447,
+    "rating": 3.3,
+    "stock": 67,
+    "color": "#8b5cf6"
+  },
+  {
+    "id": "132",
+    "name": "三星 Galaxy S8",
+    "title_en": "Samsung Galaxy S8",
+    "category": "数码电子",
+    "category_key": "smartphones",
+    "price": 499.99,
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/1.webp",
+    "image_keyword": "smartphones",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/thumbnail.webp",
+    "description": "三星 Galaxy S8，属于数码电子分类。品牌：Samsung。特色：smartphones、samsung galaxy。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Samsung Galaxy S8 is a premium smartphone with an Infinity Display, offering a stunning visual experience. It boasts advanced camera capabilities and cutting-edge technology.",
+    "keywords": [
+      "smartphones",
+      "samsung galaxy",
+      "Samsung Galaxy S8",
+      "Samsung",
+      "数码电子"
+    ],
+    "brand": "Samsung",
+    "tags": [
+      "smartphones",
+      "samsung galaxy"
+    ],
+    "badge": "API 实拍",
+    "highlights": [
+      "smartphones",
+      "samsung galaxy"
+    ],
+    "sales": 484,
+    "rating": 4.4,
+    "stock": 0,
+    "color": "#ec4899"
+  },
+  {
+    "id": "133",
+    "name": "三星 Galaxy S10",
+    "title_en": "Samsung Galaxy S10",
+    "category": "数码电子",
+    "category_key": "smartphones",
+    "price": 699.99,
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/1.webp",
+    "image_keyword": "smartphones",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/thumbnail.webp",
+    "description": "三星 Galaxy S10，属于数码电子分类。品牌：Samsung。特色：smartphones、samsung galaxy。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Samsung Galaxy S10 is a flagship device featuring a dynamic AMOLED display, versatile camera system, and powerful performance. It represents innovation and excellence in smartphone technology.",
+    "keywords": [
+      "smartphones",
+      "samsung galaxy",
+      "Samsung Galaxy S10",
+      "Samsung",
+      "数码电子"
+    ],
+    "brand": "Samsung",
+    "tags": [
+      "smartphones",
+      "samsung galaxy"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "smartphones",
+      "samsung galaxy"
+    ],
+    "sales": 521,
+    "rating": 3.06,
+    "stock": 19,
+    "color": "#f59e0b"
+  },
+  {
+    "id": "134",
+    "name": "vivo S1",
+    "title_en": "Vivo S1",
+    "category": "数码电子",
+    "category_key": "smartphones",
+    "price": 249.99,
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/1.webp",
+    "image_keyword": "smartphones",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/thumbnail.webp",
+    "description": "vivo S1，属于数码电子分类。品牌：Vivo。特色：smartphones、vivo。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Vivo S1 is a stylish and mid-range smartphone offering a blend of design and performance. It features a vibrant display, capable camera system, and reliable functionality.",
+    "keywords": [
+      "smartphones",
+      "vivo",
+      "Vivo S1",
+      "Vivo",
+      "数码电子"
+    ],
+    "brand": "Vivo",
+    "tags": [
+      "smartphones",
+      "vivo"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "smartphones",
+      "vivo"
+    ],
+    "sales": 558,
+    "rating": 3.5,
+    "stock": 50,
+    "color": "#10b981"
+  },
+  {
+    "id": "135",
+    "name": "vivo V9",
+    "title_en": "Vivo V9",
+    "category": "数码电子",
+    "category_key": "smartphones",
+    "price": 299.99,
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/1.webp",
+    "image_keyword": "smartphones",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/thumbnail.webp",
+    "description": "vivo V9，属于数码电子分类。品牌：Vivo。特色：smartphones、vivo。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Vivo V9 is a smartphone known for its sleek design and emphasis on capturing high-quality selfies. It features a notch display, dual-camera setup, and a modern design.",
+    "keywords": [
+      "smartphones",
+      "vivo",
+      "Vivo V9",
+      "Vivo",
+      "数码电子"
+    ],
+    "brand": "Vivo",
+    "tags": [
+      "smartphones",
+      "vivo"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "smartphones",
+      "vivo"
+    ],
+    "sales": 595,
+    "rating": 3.6,
+    "stock": 82,
+    "color": "#0ea5e9"
+  },
+  {
+    "id": "136",
+    "name": "vivo X21",
+    "title_en": "Vivo X21",
+    "category": "数码电子",
+    "category_key": "smartphones",
+    "price": 499.99,
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/1.webp",
+    "image_keyword": "smartphones",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/thumbnail.webp",
+    "description": "vivo X21，属于数码电子分类。品牌：Vivo。特色：smartphones、vivo。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Vivo X21 is a premium smartphone with a focus on cutting-edge technology. It features an in-display fingerprint sensor, a high-resolution display, and advanced camera capabilities.",
+    "keywords": [
+      "smartphones",
+      "vivo",
+      "Vivo X21",
+      "Vivo",
+      "数码电子"
+    ],
+    "brand": "Vivo",
+    "tags": [
+      "smartphones",
+      "vivo"
+    ],
+    "badge": "API 实拍",
+    "highlights": [
+      "smartphones",
+      "vivo"
+    ],
+    "sales": 632,
+    "rating": 4.26,
+    "stock": 7,
+    "color": "#ef4444"
+  },
+  {
+    "id": "137",
+    "name": "橄榄球",
+    "title_en": "American Football",
+    "category": "运动户外",
+    "category_key": "sports-accessories",
+    "price": 19.99,
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/american-football/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sports-accessories/american-football/1.webp",
+    "image_keyword": "sports-accessories",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/sports-accessories/american-football/thumbnail.webp",
+    "description": "橄榄球，属于运动户外分类。特色：sports equipment、american football。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The American Football is a classic ball used in American football games. It is designed for throwing and catching, making it an essential piece of equipment for the sport.",
+    "keywords": [
+      "sports equipment",
+      "american football",
+      "American Football",
+      "sports-accessories",
+      "运动户外"
+    ],
+    "brand": "",
+    "tags": [
+      "sports equipment",
+      "american football"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "sports equipment",
+      "american football"
+    ],
+    "sales": 669,
+    "rating": 4.91,
+    "stock": 53,
+    "color": "#14b8a6"
+  },
+  {
+    "id": "138",
+    "name": "棒球",
+    "title_en": "Baseball Ball",
+    "category": "运动户外",
+    "category_key": "sports-accessories",
+    "price": 8.99,
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-ball/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-ball/1.webp",
+    "image_keyword": "sports-accessories",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-ball/thumbnail.webp",
+    "description": "棒球，属于运动户外分类。特色：sports equipment、baseball。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Baseball Ball is a standard baseball used in baseball games. It features a durable leather cover and is designed for pitching, hitting, and fielding in the game of baseball.",
+    "keywords": [
+      "sports equipment",
+      "baseball",
+      "Baseball Ball",
+      "sports-accessories",
+      "运动户外"
+    ],
+    "brand": "",
+    "tags": [
+      "sports equipment",
+      "baseball"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "sports equipment",
+      "棒球"
+    ],
+    "sales": 706,
+    "rating": 2.57,
+    "stock": 100,
+    "color": "#a855f7"
+  },
+  {
+    "id": "139",
+    "name": "棒球手套",
+    "title_en": "Baseball Glove",
+    "category": "运动户外",
+    "category_key": "sports-accessories",
+    "price": 24.99,
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-glove/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-glove/1.webp",
+    "image_keyword": "sports-accessories",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-glove/thumbnail.webp",
+    "description": "棒球手套，属于运动户外分类。特色：sports equipment、baseball。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Baseball Glove is a protective glove worn by baseball players. It is designed to catch and field the baseball, providing players with comfort and control during the game.",
+    "keywords": [
+      "sports equipment",
+      "baseball",
+      "Baseball Glove",
+      "sports-accessories",
+      "运动户外"
+    ],
+    "brand": "",
+    "tags": [
+      "sports equipment",
+      "baseball"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "sports equipment",
+      "棒球"
+    ],
+    "sales": 743,
+    "rating": 3.96,
+    "stock": 22,
+    "color": "#f97316"
+  },
+  {
+    "id": "140",
+    "name": "篮球",
+    "title_en": "Basketball",
+    "category": "运动户外",
+    "category_key": "sports-accessories",
+    "price": 14.99,
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/basketball/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sports-accessories/basketball/1.webp",
+    "image_keyword": "sports-accessories",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/sports-accessories/basketball/thumbnail.webp",
+    "description": "篮球，属于运动户外分类。特色：sports equipment、basketball。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Basketball is a standard ball used in basketball games. It is designed for dribbling, shooting, and passing in the game of basketball, suitable for both indoor and outdoor play.",
+    "keywords": [
+      "sports equipment",
+      "basketball",
+      "Basketball",
+      "sports-accessories",
+      "运动户外"
+    ],
+    "brand": "",
+    "tags": [
+      "sports equipment",
+      "basketball"
+    ],
+    "badge": "API 实拍",
+    "highlights": [
+      "sports equipment",
+      "篮球"
+    ],
+    "sales": 780,
+    "rating": 4.66,
+    "stock": 75,
+    "color": "#6366f1"
+  },
+  {
+    "id": "141",
+    "name": "篮球框",
+    "title_en": "Basketball Rim",
+    "category": "运动户外",
+    "category_key": "sports-accessories",
+    "price": 39.99,
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/basketball-rim/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sports-accessories/basketball-rim/1.webp",
+    "image_keyword": "sports-accessories",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/sports-accessories/basketball-rim/thumbnail.webp",
+    "description": "篮球框，属于运动户外分类。特色：sports equipment、basketball。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Basketball Rim is a sturdy hoop and net assembly mounted on a basketball backboard. It provides a target for shooting and scoring in the game of basketball.",
+    "keywords": [
+      "sports equipment",
+      "basketball",
+      "Basketball Rim",
+      "sports-accessories",
+      "运动户外"
+    ],
+    "brand": "",
+    "tags": [
+      "sports equipment",
+      "basketball"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "sports equipment",
+      "篮球"
+    ],
+    "sales": 817,
+    "rating": 4.6,
+    "stock": 43,
+    "color": "#8b5cf6"
+  },
+  {
+    "id": "142",
+    "name": "板球",
+    "title_en": "Cricket Ball",
+    "category": "运动户外",
+    "category_key": "sports-accessories",
+    "price": 12.99,
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-ball/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-ball/1.webp",
+    "image_keyword": "sports-accessories",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-ball/thumbnail.webp",
+    "description": "板球，属于运动户外分类。特色：sports equipment、cricket。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Cricket Ball is a hard leather ball used in the sport of cricket. It is bowled and batted in the game, and its hardness and seam contribute to the dynamics of cricket play.",
+    "keywords": [
+      "sports equipment",
+      "cricket",
+      "Cricket Ball",
+      "sports-accessories",
+      "运动户外"
+    ],
+    "brand": "",
+    "tags": [
+      "sports equipment",
+      "cricket"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "sports equipment",
+      "板球"
+    ],
+    "sales": 854,
+    "rating": 3.53,
+    "stock": 30,
+    "color": "#ec4899"
+  },
+  {
+    "id": "143",
+    "name": "板球球棒",
+    "title_en": "Cricket Bat",
+    "category": "运动户外",
+    "category_key": "sports-accessories",
+    "price": 29.99,
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-bat/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-bat/1.webp",
+    "image_keyword": "sports-accessories",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-bat/thumbnail.webp",
+    "description": "板球球棒，属于运动户外分类。特色：sports equipment、cricket。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Cricket Bat is an essential piece of cricket equipment used by batsmen to hit the cricket ball. It is made of wood and comes in various sizes and designs.",
+    "keywords": [
+      "sports equipment",
+      "cricket",
+      "Cricket Bat",
+      "sports-accessories",
+      "运动户外"
+    ],
+    "brand": "",
+    "tags": [
+      "sports equipment",
+      "cricket"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "sports equipment",
+      "板球"
+    ],
+    "sales": 891,
+    "rating": 3.17,
+    "stock": 98,
+    "color": "#f59e0b"
+  },
+  {
+    "id": "144",
+    "name": "板球头盔",
+    "title_en": "Cricket Helmet",
+    "category": "运动户外",
+    "category_key": "sports-accessories",
+    "price": 44.99,
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-helmet/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-helmet/1.webp",
+    "image_keyword": "sports-accessories",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-helmet/thumbnail.webp",
+    "description": "板球头盔，属于运动户外分类。特色：sports equipment、cricket。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Cricket Helmet is a protective headgear worn by cricket players, especially batsmen and wicketkeepers. It provides protection against fast bowling and bouncers.",
+    "keywords": [
+      "sports equipment",
+      "cricket",
+      "Cricket Helmet",
+      "sports-accessories",
+      "运动户外"
+    ],
+    "brand": "",
+    "tags": [
+      "sports equipment",
+      "cricket"
+    ],
+    "badge": "API 实拍",
+    "highlights": [
+      "sports equipment",
+      "板球"
+    ],
+    "sales": 928,
+    "rating": 4.69,
+    "stock": 10,
+    "color": "#10b981"
+  },
+  {
+    "id": "145",
+    "name": "板球门柱",
+    "title_en": "Cricket Wicket",
+    "category": "运动户外",
+    "category_key": "sports-accessories",
+    "price": 29.99,
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-wicket/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-wicket/1.webp",
+    "image_keyword": "sports-accessories",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-wicket/thumbnail.webp",
+    "description": "板球门柱，属于运动户外分类。特色：sports equipment、cricket。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Cricket Wicket is a set of three stumps and two bails, forming a wicket used in the sport of cricket. Batsmen aim to protect the wicket while scoring runs.",
+    "keywords": [
+      "sports equipment",
+      "cricket",
+      "Cricket Wicket",
+      "sports-accessories",
+      "运动户外"
+    ],
+    "brand": "",
+    "tags": [
+      "sports equipment",
+      "cricket"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "sports equipment",
+      "板球"
+    ],
+    "sales": 965,
+    "rating": 4.73,
+    "stock": 25,
+    "color": "#0ea5e9"
+  },
+  {
+    "id": "146",
+    "name": "羽毛球",
+    "title_en": "Feather Shuttlecock",
+    "category": "运动户外",
+    "category_key": "sports-accessories",
+    "price": 5.99,
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/feather-shuttlecock/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sports-accessories/feather-shuttlecock/1.webp",
+    "image_keyword": "sports-accessories",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/sports-accessories/feather-shuttlecock/thumbnail.webp",
+    "description": "羽毛球，属于运动户外分类。特色：sports equipment、badminton。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Feather Shuttlecock is used in the sport of badminton. It features natural feathers and is designed for high-speed play, providing stability and accuracy during matches.",
+    "keywords": [
+      "sports equipment",
+      "badminton",
+      "Feather Shuttlecock",
+      "sports-accessories",
+      "运动户外"
+    ],
+    "brand": "",
+    "tags": [
+      "sports equipment",
+      "badminton"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "sports equipment",
+      "badminton"
+    ],
+    "sales": 102,
+    "rating": 2.85,
+    "stock": 95,
+    "color": "#ef4444"
+  },
+  {
+    "id": "147",
+    "name": "橄榄球",
+    "title_en": "Football",
+    "category": "运动户外",
+    "category_key": "sports-accessories",
+    "price": 17.99,
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/football/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sports-accessories/football/1.webp",
+    "image_keyword": "sports-accessories",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/sports-accessories/football/thumbnail.webp",
+    "description": "橄榄球，属于运动户外分类。特色：sports equipment、football。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Football, also known as a soccer ball, is the standard ball used in the sport of football (soccer). It is designed for kicking and passing in the game.",
+    "keywords": [
+      "sports equipment",
+      "football",
+      "Football",
+      "sports-accessories",
+      "运动户外"
+    ],
+    "brand": "",
+    "tags": [
+      "sports equipment",
+      "football"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "sports equipment",
+      "橄榄球"
+    ],
+    "sales": 139,
+    "rating": 3.28,
+    "stock": 96,
+    "color": "#14b8a6"
+  },
+  {
+    "id": "148",
+    "name": "高尔夫球",
+    "title_en": "Golf Ball",
+    "category": "运动户外",
+    "category_key": "sports-accessories",
+    "price": 9.99,
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/golf-ball/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sports-accessories/golf-ball/1.webp",
+    "image_keyword": "sports-accessories",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/sports-accessories/golf-ball/thumbnail.webp",
+    "description": "高尔夫球，属于运动户外分类。特色：sports equipment、golf。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Golf Ball is a small ball used in the sport of golf. It features dimples on its surface, providing aerodynamic lift and distance when struck by a golf club.",
+    "keywords": [
+      "sports equipment",
+      "golf",
+      "Golf Ball",
+      "sports-accessories",
+      "运动户外"
+    ],
+    "brand": "",
+    "tags": [
+      "sports equipment",
+      "golf"
+    ],
+    "badge": "API 实拍",
+    "highlights": [
+      "sports equipment",
+      "高尔夫"
+    ],
+    "sales": 176,
+    "rating": 4.3,
+    "stock": 84,
+    "color": "#a855f7"
+  },
+  {
+    "id": "149",
+    "name": "高尔夫铁杆",
+    "title_en": "Iron Golf",
+    "category": "运动户外",
+    "category_key": "sports-accessories",
+    "price": 49.99,
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/iron-golf/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sports-accessories/iron-golf/1.webp",
+    "image_keyword": "sports-accessories",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/sports-accessories/iron-golf/thumbnail.webp",
+    "description": "高尔夫铁杆，属于运动户外分类。特色：sports equipment、golf。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Iron Golf is a type of golf club designed for various golf shots. It features a solid metal head and is used for approach shots, chipping, and other golfing techniques.",
+    "keywords": [
+      "sports equipment",
+      "golf",
+      "Iron Golf",
+      "sports-accessories",
+      "运动户外"
+    ],
+    "brand": "",
+    "tags": [
+      "sports equipment",
+      "golf"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "sports equipment",
+      "高尔夫"
+    ],
+    "sales": 213,
+    "rating": 4.41,
+    "stock": 90,
+    "color": "#f97316"
+  },
+  {
+    "id": "150",
+    "name": "金属棒球棒",
+    "title_en": "Metal Baseball Bat",
+    "category": "运动户外",
+    "category_key": "sports-accessories",
+    "price": 29.99,
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/metal-baseball-bat/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sports-accessories/metal-baseball-bat/1.webp",
+    "image_keyword": "sports-accessories",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/sports-accessories/metal-baseball-bat/thumbnail.webp",
+    "description": "金属棒球棒，属于运动户外分类。特色：sports equipment、baseball。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Metal Baseball Bat is a durable and lightweight baseball bat made from metal alloys. It is commonly used in baseball games for hitting and batting practice.",
+    "keywords": [
+      "sports equipment",
+      "baseball",
+      "Metal Baseball Bat",
+      "sports-accessories",
+      "运动户外"
+    ],
+    "brand": "",
+    "tags": [
+      "sports equipment",
+      "baseball"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "sports equipment",
+      "棒球"
+    ],
+    "sales": 250,
+    "rating": 4.66,
+    "stock": 16,
+    "color": "#6366f1"
+  },
+  {
+    "id": "151",
+    "name": "网球",
+    "title_en": "Tennis Ball",
+    "category": "运动户外",
+    "category_key": "sports-accessories",
+    "price": 6.99,
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-ball/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-ball/1.webp",
+    "image_keyword": "sports-accessories",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-ball/thumbnail.webp",
+    "description": "网球，属于运动户外分类。特色：sports equipment、tennis。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Tennis Ball is a standard ball used in the sport of tennis. It is designed for bouncing and hitting with tennis rackets during matches or practice sessions.",
+    "keywords": [
+      "sports equipment",
+      "tennis",
+      "Tennis Ball",
+      "sports-accessories",
+      "运动户外"
+    ],
+    "brand": "",
+    "tags": [
+      "sports equipment",
+      "tennis"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "sports equipment",
+      "网球"
+    ],
+    "sales": 287,
+    "rating": 4.06,
+    "stock": 28,
+    "color": "#8b5cf6"
+  },
+  {
+    "id": "152",
+    "name": "网球拍",
+    "title_en": "Tennis Racket",
+    "category": "运动户外",
+    "category_key": "sports-accessories",
+    "price": 49.99,
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-racket/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-racket/1.webp",
+    "image_keyword": "sports-accessories",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-racket/thumbnail.webp",
+    "description": "网球拍，属于运动户外分类。特色：sports equipment、tennis。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Tennis Racket is an essential piece of equipment used in the sport of tennis. It features a frame with strings and a grip, allowing players to hit the tennis ball.",
+    "keywords": [
+      "sports equipment",
+      "tennis",
+      "Tennis Racket",
+      "sports-accessories",
+      "运动户外"
+    ],
+    "brand": "",
+    "tags": [
+      "sports equipment",
+      "tennis"
+    ],
+    "badge": "API 实拍",
+    "highlights": [
+      "sports equipment",
+      "网球"
+    ],
+    "sales": 324,
+    "rating": 4.03,
+    "stock": 6,
+    "color": "#ec4899"
+  },
+  {
+    "id": "153",
+    "name": "排球",
+    "title_en": "Volleyball",
+    "category": "运动户外",
+    "category_key": "sports-accessories",
+    "price": 11.99,
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/volleyball/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sports-accessories/volleyball/1.webp",
+    "image_keyword": "sports-accessories",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/sports-accessories/volleyball/thumbnail.webp",
+    "description": "排球，属于运动户外分类。特色：sports equipment、volleyball。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Volleyball is a standard ball used in the sport of volleyball. It is designed for passing, setting, and spiking over the net during volleyball matches.",
+    "keywords": [
+      "sports equipment",
+      "volleyball",
+      "Volleyball",
+      "sports-accessories",
+      "运动户外"
+    ],
+    "brand": "",
+    "tags": [
+      "sports equipment",
+      "volleyball"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "sports equipment",
+      "排球"
+    ],
+    "sales": 361,
+    "rating": 3.84,
+    "stock": 0,
+    "color": "#f59e0b"
+  },
+  {
+    "id": "154",
+    "name": "黑色太阳镜",
+    "title_en": "Black Sun Glasses",
+    "category": "服饰穿搭",
+    "category_key": "sunglasses",
+    "price": 29.99,
+    "image": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/1.webp",
+    "image_keyword": "sunglasses",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/thumbnail.webp",
+    "description": "黑色太阳镜，属于服饰穿搭分类。品牌：Fashion Shades。特色：eyewear、sunglasses。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Black Sun Glasses are a classic and stylish choice, featuring a sleek black frame and tinted lenses. They provide both UV protection and a fashionable look.",
+    "keywords": [
+      "eyewear",
+      "sunglasses",
+      "Black Sun Glasses",
+      "Fashion Shades",
+      "服饰穿搭"
+    ],
+    "brand": "Fashion Shades",
+    "tags": [
+      "eyewear",
+      "sunglasses"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "eyewear",
+      "太阳镜"
+    ],
+    "sales": 398,
+    "rating": 4.41,
+    "stock": 60,
+    "color": "#10b981"
+  },
+  {
+    "id": "155",
+    "name": "经典太阳镜",
+    "title_en": "Classic Sun Glasses",
+    "category": "服饰穿搭",
+    "category_key": "sunglasses",
+    "price": 24.99,
+    "image": "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/1.webp",
+    "image_keyword": "sunglasses",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/thumbnail.webp",
+    "description": "经典太阳镜，属于服饰穿搭分类。品牌：Fashion Shades。特色：eyewear、sunglasses。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Classic Sun Glasses offer a timeless design with a neutral frame and UV-protected lenses. These sunglasses are versatile and suitable for various occasions.",
+    "keywords": [
+      "eyewear",
+      "sunglasses",
+      "Classic Sun Glasses",
+      "Fashion Shades",
+      "服饰穿搭"
+    ],
+    "brand": "Fashion Shades",
+    "tags": [
+      "eyewear",
+      "sunglasses"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "eyewear",
+      "太阳镜"
+    ],
+    "sales": 435,
+    "rating": 3.86,
+    "stock": 1,
+    "color": "#0ea5e9"
+  },
+  {
+    "id": "156",
+    "name": "绿黑太阳镜",
+    "title_en": "Green and Black Glasses",
+    "category": "服饰穿搭",
+    "category_key": "sunglasses",
+    "price": 34.99,
+    "image": "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/1.webp",
+    "image_keyword": "sunglasses",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/thumbnail.webp",
+    "description": "绿黑太阳镜，属于服饰穿搭分类。品牌：Fashion Shades。特色：eyewear、sunglasses。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Green and Black Glasses feature a bold combination of green and black colors, adding a touch of vibrancy to your eyewear collection. They are both stylish and eye-catching.",
+    "keywords": [
+      "eyewear",
+      "sunglasses",
+      "Green and Black Glasses",
+      "Fashion Shades",
+      "服饰穿搭"
+    ],
+    "brand": "Fashion Shades",
+    "tags": [
+      "eyewear",
+      "sunglasses"
+    ],
+    "badge": "API 实拍",
+    "highlights": [
+      "eyewear",
+      "太阳镜"
+    ],
+    "sales": 472,
+    "rating": 4.55,
+    "stock": 24,
+    "color": "#ef4444"
+  },
+  {
+    "id": "157",
+    "name": "派对眼镜",
+    "title_en": "Party Glasses",
+    "category": "服饰穿搭",
+    "category_key": "sunglasses",
+    "price": 19.99,
+    "image": "https://cdn.dummyjson.com/product-images/sunglasses/party-glasses/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sunglasses/party-glasses/1.webp",
+    "image_keyword": "sunglasses",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/sunglasses/party-glasses/thumbnail.webp",
+    "description": "派对眼镜，属于服饰穿搭分类。品牌：Fashion Fun。特色：eyewear、party glasses。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Party Glasses are designed to add flair to your party outfit. With unique shapes or colorful frames, they're perfect for adding a playful touch to your look during celebrations.",
+    "keywords": [
+      "eyewear",
+      "party glasses",
+      "Party Glasses",
+      "Fashion Fun",
+      "sunglasses",
+      "服饰穿搭"
+    ],
+    "brand": "Fashion Fun",
+    "tags": [
+      "eyewear",
+      "party glasses"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "eyewear",
+      "party glasses"
+    ],
+    "sales": 509,
+    "rating": 2.79,
+    "stock": 86,
+    "color": "#14b8a6"
+  },
+  {
+    "id": "158",
+    "name": "太阳镜",
+    "title_en": "Sunglasses",
+    "category": "服饰穿搭",
+    "category_key": "sunglasses",
+    "price": 22.99,
+    "image": "https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/1.webp",
+    "image_keyword": "sunglasses",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/thumbnail.webp",
+    "description": "太阳镜，属于服饰穿搭分类。品牌：Fashion Shades。特色：eyewear、sunglasses。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Sunglasses offer a classic and simple design with a focus on functionality. These sunglasses provide essential UV protection while maintaining a timeless look.",
+    "keywords": [
+      "eyewear",
+      "sunglasses",
+      "Sunglasses",
+      "Fashion Shades",
+      "服饰穿搭"
+    ],
+    "brand": "Fashion Shades",
+    "tags": [
+      "eyewear",
+      "sunglasses"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "eyewear",
+      "太阳镜"
+    ],
+    "sales": 546,
+    "rating": 3.02,
+    "stock": 27,
+    "color": "#a855f7"
+  },
+  {
+    "id": "159",
+    "name": "iPad mini 2021 星光色",
+    "title_en": "iPad Mini 2021 Starlight",
+    "category": "数码电子",
+    "category_key": "tablets",
+    "price": 499.99,
+    "image": "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/1.webp",
+    "image_keyword": "tablets",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/thumbnail.webp",
+    "description": "iPad mini 2021 星光色，属于数码电子分类。品牌：Apple。特色：electronics、tablets。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The iPad Mini 2021 in Starlight is a compact and powerful tablet from Apple. Featuring a stunning Retina display, powerful A-series chip, and a sleek design, it offers a premium tablet experience.",
+    "keywords": [
+      "electronics",
+      "tablets",
+      "iPad Mini 2021 Starlight",
+      "Apple",
+      "数码电子"
+    ],
+    "brand": "Apple",
+    "tags": [
+      "electronics",
+      "tablets"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "electronics",
+      "tablets"
+    ],
+    "sales": 583,
+    "rating": 3.18,
+    "stock": 47,
+    "color": "#f97316"
+  },
+  {
+    "id": "160",
+    "name": "三星 Galaxy Tab S8+ 灰色",
+    "title_en": "Samsung Galaxy Tab S8 Plus Grey",
+    "category": "数码电子",
+    "category_key": "tablets",
+    "price": 599.99,
+    "image": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/1.webp",
+    "image_keyword": "tablets",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/thumbnail.webp",
+    "description": "三星 Galaxy Tab S8+ 灰色，属于数码电子分类。品牌：Samsung。特色：electronics、tablets。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Samsung Galaxy Tab S8 Plus in Grey is a high-performance Android tablet by Samsung. With a large AMOLED display, powerful processor, and S Pen support, it's ideal for productivity and entertainment.",
+    "keywords": [
+      "electronics",
+      "tablets",
+      "Samsung Galaxy Tab S8 Plus Grey",
+      "Samsung",
+      "数码电子"
+    ],
+    "brand": "Samsung",
+    "tags": [
+      "electronics",
+      "tablets"
+    ],
+    "badge": "API 实拍",
+    "highlights": [
+      "electronics",
+      "tablets"
+    ],
+    "sales": 620,
+    "rating": 4.68,
+    "stock": 62,
+    "color": "#6366f1"
+  },
+  {
+    "id": "161",
+    "name": "三星 Galaxy Tab 白色",
+    "title_en": "Samsung Galaxy Tab White",
+    "category": "数码电子",
+    "category_key": "tablets",
+    "price": 349.99,
+    "image": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/1.webp",
+    "image_keyword": "tablets",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/thumbnail.webp",
+    "description": "三星 Galaxy Tab 白色，属于数码电子分类。品牌：Samsung。特色：electronics、tablets。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Samsung Galaxy Tab in White is a sleek and versatile Android tablet. With a vibrant display, long-lasting battery, and a range of features, it offers a great user experience for various tasks.",
+    "keywords": [
+      "electronics",
+      "tablets",
+      "Samsung Galaxy Tab White",
+      "Samsung",
+      "数码电子"
+    ],
+    "brand": "Samsung",
+    "tags": [
+      "electronics",
+      "tablets"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "electronics",
+      "tablets"
+    ],
+    "sales": 657,
+    "rating": 3.72,
+    "stock": 92,
+    "color": "#8b5cf6"
+  },
+  {
+    "id": "162",
+    "name": "蓝色连衣裙",
+    "title_en": "Blue Frock",
+    "category": "服饰穿搭",
+    "category_key": "tops",
+    "price": 29.99,
+    "image": "https://cdn.dummyjson.com/product-images/tops/blue-frock/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/tops/blue-frock/1.webp",
+    "image_keyword": "tops",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/tops/blue-frock/thumbnail.webp",
+    "description": "蓝色连衣裙，属于服饰穿搭分类。特色：clothing、dresses。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Blue Frock is a charming and stylish dress for various occasions. With a vibrant blue color and a comfortable design, it adds a touch of elegance to your wardrobe.",
+    "keywords": [
+      "clothing",
+      "dresses",
+      "Blue Frock",
+      "tops",
+      "服饰穿搭"
+    ],
+    "brand": "",
+    "tags": [
+      "clothing",
+      "dresses"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "clothing",
+      "dresses"
+    ],
+    "sales": 694,
+    "rating": 4.17,
+    "stock": 52,
+    "color": "#ec4899"
+  },
+  {
+    "id": "163",
+    "name": "女童夏季连衣裙",
+    "title_en": "Girl Summer Dress",
+    "category": "服饰穿搭",
+    "category_key": "tops",
+    "price": 19.99,
+    "image": "https://cdn.dummyjson.com/product-images/tops/girl-summer-dress/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/tops/girl-summer-dress/1.webp",
+    "image_keyword": "tops",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/tops/girl-summer-dress/thumbnail.webp",
+    "description": "女童夏季连衣裙，属于服饰穿搭分类。特色：clothing、girls' dresses。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Girl Summer Dress is a cute and breezy dress designed for warm weather. With playful patterns and lightweight fabric, it's perfect for keeping cool and stylish during the summer.",
+    "keywords": [
+      "clothing",
+      "girls' dresses",
+      "Girl Summer Dress",
+      "tops",
+      "服饰穿搭"
+    ],
+    "brand": "",
+    "tags": [
+      "clothing",
+      "girls' dresses"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "clothing",
+      "girls' dresses"
+    ],
+    "sales": 731,
+    "rating": 4.77,
+    "stock": 43,
+    "color": "#f59e0b"
+  },
+  {
+    "id": "164",
+    "name": "灰色连衣裙",
+    "title_en": "Gray Dress",
+    "category": "服饰穿搭",
+    "category_key": "tops",
+    "price": 34.99,
+    "image": "https://cdn.dummyjson.com/product-images/tops/gray-dress/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/tops/gray-dress/1.webp",
+    "image_keyword": "tops",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/tops/gray-dress/thumbnail.webp",
+    "description": "灰色连衣裙，属于服饰穿搭分类。特色：clothing、dresses。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Gray Dress is a versatile and chic option for various occasions. With a neutral gray color, it can be dressed up or down, making it a wardrobe staple for any fashion-forward individual.",
+    "keywords": [
+      "clothing",
+      "dresses",
+      "Gray Dress",
+      "tops",
+      "服饰穿搭"
+    ],
+    "brand": "",
+    "tags": [
+      "clothing",
+      "dresses"
+    ],
+    "badge": "API 实拍",
+    "highlights": [
+      "clothing",
+      "dresses"
+    ],
+    "sales": 768,
+    "rating": 2.72,
+    "stock": 55,
+    "color": "#10b981"
+  },
+  {
+    "id": "165",
+    "name": "短款连衣裙",
+    "title_en": "Short Frock",
+    "category": "服饰穿搭",
+    "category_key": "tops",
+    "price": 24.99,
+    "image": "https://cdn.dummyjson.com/product-images/tops/short-frock/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/tops/short-frock/1.webp",
+    "image_keyword": "tops",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/tops/short-frock/thumbnail.webp",
+    "description": "短款连衣裙，属于服饰穿搭分类。特色：clothing、dresses。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Short Frock is a playful and trendy dress with a shorter length. Ideal for casual outings or special occasions, it combines style and comfort for a fashionable look.",
+    "keywords": [
+      "clothing",
+      "dresses",
+      "Short Frock",
+      "tops",
+      "服饰穿搭"
+    ],
+    "brand": "",
+    "tags": [
+      "clothing",
+      "dresses"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "clothing",
+      "dresses"
+    ],
+    "sales": 805,
+    "rating": 3.23,
+    "stock": 22,
+    "color": "#0ea5e9"
+  },
+  {
+    "id": "166",
+    "name": "格纹连衣裙",
+    "title_en": "Tartan Dress",
+    "category": "服饰穿搭",
+    "category_key": "tops",
+    "price": 39.99,
+    "image": "https://cdn.dummyjson.com/product-images/tops/tartan-dress/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/tops/tartan-dress/1.webp",
+    "image_keyword": "tops",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/tops/tartan-dress/thumbnail.webp",
+    "description": "格纹连衣裙，属于服饰穿搭分类。特色：clothing、dresses。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Tartan Dress features a classic tartan pattern, bringing a timeless and sophisticated touch to your wardrobe. Perfect for fall and winter, it adds a hint of traditional charm.",
+    "keywords": [
+      "clothing",
+      "dresses",
+      "Tartan Dress",
+      "tops",
+      "服饰穿搭"
+    ],
+    "brand": "",
+    "tags": [
+      "clothing",
+      "dresses"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "clothing",
+      "dresses"
+    ],
+    "sales": 842,
+    "rating": 4.05,
+    "stock": 73,
+    "color": "#ef4444"
+  },
+  {
+    "id": "167",
+    "name": "300 Touring",
+    "title_en": "300 Touring",
+    "category": "汽车用品",
+    "category_key": "vehicle",
+    "price": 28999.99,
+    "image": "https://cdn.dummyjson.com/product-images/vehicle/300-touring/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/vehicle/300-touring/1.webp",
+    "image_keyword": "vehicle",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/vehicle/300-touring/thumbnail.webp",
+    "description": "300 Touring，属于汽车用品分类。品牌：Chrysler。特色：sedans、vehicles。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The 300 Touring is a stylish and comfortable sedan, known for its luxurious features and smooth performance.",
+    "keywords": [
+      "sedans",
+      "vehicles",
+      "300 Touring",
+      "Chrysler",
+      "vehicle",
+      "汽车用品"
+    ],
+    "brand": "Chrysler",
+    "tags": [
+      "sedans",
+      "vehicles"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "sedans",
+      "vehicles"
+    ],
+    "sales": 879,
+    "rating": 4.05,
+    "stock": 54,
+    "color": "#14b8a6"
+  },
+  {
+    "id": "168",
+    "name": "充电器 SXT 后驱",
+    "title_en": "Charger SXT RWD",
+    "category": "汽车用品",
+    "category_key": "vehicle",
+    "price": 32999.99,
+    "image": "https://cdn.dummyjson.com/product-images/vehicle/charger-sxt-rwd/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/vehicle/charger-sxt-rwd/1.webp",
+    "image_keyword": "vehicle",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/vehicle/charger-sxt-rwd/thumbnail.webp",
+    "description": "充电器 SXT 后驱，属于汽车用品分类。品牌：Dodge。特色：sedans、sports cars、vehicles。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Charger SXT RWD is a powerful and sporty rear-wheel-drive sedan, offering a blend of performance and practicality.",
+    "keywords": [
+      "sedans",
+      "sports cars",
+      "vehicles",
+      "Charger SXT RWD",
+      "Dodge",
+      "vehicle",
+      "汽车用品"
+    ],
+    "brand": "Dodge",
+    "tags": [
+      "sedans",
+      "sports cars",
+      "vehicles"
+    ],
+    "badge": "API 实拍",
+    "highlights": [
+      "sedans",
+      "sports cars",
+      "vehicles"
+    ],
+    "sales": 916,
+    "rating": 2.58,
+    "stock": 57,
+    "color": "#a855f7"
+  },
+  {
+    "id": "169",
+    "name": "道奇 Hornet GT Plus",
+    "title_en": "Dodge Hornet GT Plus",
+    "category": "汽车用品",
+    "category_key": "vehicle",
+    "price": 24999.99,
+    "image": "https://cdn.dummyjson.com/product-images/vehicle/dodge-hornet-gt-plus/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/vehicle/dodge-hornet-gt-plus/1.webp",
+    "image_keyword": "vehicle",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/vehicle/dodge-hornet-gt-plus/thumbnail.webp",
+    "description": "道奇 Hornet GT Plus，属于汽车用品分类。品牌：Dodge。特色：hatchbacks、compact cars、vehicles。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Dodge Hornet GT Plus is a compact and agile hatchback, perfect for urban driving with a touch of sportiness.",
+    "keywords": [
+      "hatchbacks",
+      "compact cars",
+      "vehicles",
+      "Dodge Hornet GT Plus",
+      "Dodge",
+      "vehicle",
+      "汽车用品"
+    ],
+    "brand": "Dodge",
+    "tags": [
+      "hatchbacks",
+      "compact cars",
+      "vehicles"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "hatchbacks",
+      "compact cars",
+      "vehicles"
+    ],
+    "sales": 953,
+    "rating": 2.65,
+    "stock": 82,
+    "color": "#f97316"
+  },
+  {
+    "id": "170",
+    "name": "Durango SXT 后驱",
+    "title_en": "Durango SXT RWD",
+    "category": "汽车用品",
+    "category_key": "vehicle",
+    "price": 36999.99,
+    "image": "https://cdn.dummyjson.com/product-images/vehicle/durango-sxt-rwd/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/vehicle/durango-sxt-rwd/1.webp",
+    "image_keyword": "vehicle",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/vehicle/durango-sxt-rwd/thumbnail.webp",
+    "description": "Durango SXT 后驱，属于汽车用品分类。品牌：Dodge。特色：suvs、vehicles。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Durango SXT RWD is a spacious and versatile SUV, known for its strong performance and family-friendly features.",
+    "keywords": [
+      "suvs",
+      "vehicles",
+      "Durango SXT RWD",
+      "Dodge",
+      "vehicle",
+      "汽车用品"
+    ],
+    "brand": "Dodge",
+    "tags": [
+      "suvs",
+      "vehicles"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "suvs",
+      "vehicles"
+    ],
+    "sales": 990,
+    "rating": 4.07,
+    "stock": 95,
+    "color": "#6366f1"
+  },
+  {
+    "id": "171",
+    "name": "Pacifica Touring",
+    "title_en": "Pacifica Touring",
+    "category": "汽车用品",
+    "category_key": "vehicle",
+    "price": 31999.99,
+    "image": "https://cdn.dummyjson.com/product-images/vehicle/pacifica-touring/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/vehicle/pacifica-touring/1.webp",
+    "image_keyword": "vehicle",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/vehicle/pacifica-touring/thumbnail.webp",
+    "description": "Pacifica Touring，属于汽车用品分类。品牌：Chrysler。特色：minivans、vehicles。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Pacifica Touring is a stylish and well-equipped minivan, offering comfort and convenience for family journeys.",
+    "keywords": [
+      "minivans",
+      "vehicles",
+      "Pacifica Touring",
+      "Chrysler",
+      "vehicle",
+      "汽车用品"
+    ],
+    "brand": "Chrysler",
+    "tags": [
+      "minivans",
+      "vehicles"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "minivans",
+      "vehicles"
+    ],
+    "sales": 127,
+    "rating": 3.62,
+    "stock": 53,
+    "color": "#8b5cf6"
+  },
+  {
+    "id": "172",
+    "name": "蓝色女士手提包",
+    "title_en": "Blue Women's Handbag",
+    "category": "服饰穿搭",
+    "category_key": "womens-bags",
+    "price": 49.99,
+    "image": "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/1.webp",
+    "image_keyword": "womens-bags",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/thumbnail.webp",
+    "description": "蓝色女士手提包，属于服饰穿搭分类。品牌：Fashionista。特色：fashion accessories、handbags。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Blue Women's Handbag is a stylish and spacious accessory for everyday use. With a vibrant blue color and multiple compartments, it combines fashion and functionality.",
+    "keywords": [
+      "fashion accessories",
+      "handbags",
+      "Blue Women's Handbag",
+      "Fashionista",
+      "womens-bags",
+      "服饰穿搭"
+    ],
+    "brand": "Fashionista",
+    "tags": [
+      "fashion accessories",
+      "handbags"
+    ],
+    "badge": "API 实拍",
+    "highlights": [
+      "fashion accessories",
+      "handbags"
+    ],
+    "sales": 164,
+    "rating": 2.92,
+    "stock": 76,
+    "color": "#ec4899"
+  },
+  {
+    "id": "173",
+    "name": "Heshe 女士皮包",
+    "title_en": "Heshe Women's Leather Bag",
+    "category": "服饰穿搭",
+    "category_key": "womens-bags",
+    "price": 129.99,
+    "image": "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/1.webp",
+    "image_keyword": "womens-bags",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/thumbnail.webp",
+    "description": "Heshe 女士皮包，属于服饰穿搭分类。品牌：Heshe。特色：fashion accessories、leather bags。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Heshe Women's Leather Bag is a luxurious and high-quality leather bag for the sophisticated woman. With a timeless design and durable craftsmanship, it's a versatile accessory.",
+    "keywords": [
+      "fashion accessories",
+      "leather bags",
+      "Heshe Women's Leather Bag",
+      "Heshe",
+      "womens-bags",
+      "服饰穿搭"
+    ],
+    "brand": "Heshe",
+    "tags": [
+      "fashion accessories",
+      "leather bags"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "fashion accessories",
+      "leather bags"
+    ],
+    "sales": 201,
+    "rating": 4.92,
+    "stock": 99,
+    "color": "#f59e0b"
+  },
+  {
+    "id": "174",
+    "name": "普拉达女士包",
+    "title_en": "Prada Women Bag",
+    "category": "服饰穿搭",
+    "category_key": "womens-bags",
+    "price": 599.99,
+    "image": "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/1.webp",
+    "image_keyword": "womens-bags",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/thumbnail.webp",
+    "description": "普拉达女士包，属于服饰穿搭分类。品牌：Prada。特色：fashion accessories、designer bags。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Prada Women Bag is an iconic designer bag that exudes elegance and luxury. Crafted with precision and featuring the Prada logo, it's a statement piece for fashion enthusiasts.",
+    "keywords": [
+      "fashion accessories",
+      "designer bags",
+      "Prada Women Bag",
+      "Prada",
+      "womens-bags",
+      "服饰穿搭"
+    ],
+    "brand": "Prada",
+    "tags": [
+      "fashion accessories",
+      "designer bags"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "fashion accessories",
+      "designer bags"
+    ],
+    "sales": 238,
+    "rating": 2.71,
+    "stock": 75,
+    "color": "#10b981"
+  },
+  {
+    "id": "175",
+    "name": "白色仿皮双肩包",
+    "title_en": "White Faux Leather Backpack",
+    "category": "服饰穿搭",
+    "category_key": "womens-bags",
+    "price": 39.99,
+    "image": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/1.webp",
+    "image_keyword": "womens-bags",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/thumbnail.webp",
+    "description": "白色仿皮双肩包，属于服饰穿搭分类。品牌：Urban Chic。特色：fashion accessories、backpacks。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The White Faux Leather Backpack is a trendy and practical backpack for the modern woman. With a sleek white design and ample storage space, it's perfect for both casual and on-the-go styles.",
+    "keywords": [
+      "fashion accessories",
+      "backpacks",
+      "White Faux Leather Backpack",
+      "Urban Chic",
+      "womens-bags",
+      "服饰穿搭"
+    ],
+    "brand": "Urban Chic",
+    "tags": [
+      "fashion accessories",
+      "backpacks"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "fashion accessories",
+      "backpacks"
+    ],
+    "sales": 275,
+    "rating": 3.36,
+    "stock": 39,
+    "color": "#0ea5e9"
+  },
+  {
+    "id": "176",
+    "name": "女士黑色手提包",
+    "title_en": "Women Handbag Black",
+    "category": "服饰穿搭",
+    "category_key": "womens-bags",
+    "price": 59.99,
+    "image": "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/1.webp",
+    "image_keyword": "womens-bags",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/thumbnail.webp",
+    "description": "女士黑色手提包，属于服饰穿搭分类。品牌：Elegance Collection。特色：fashion accessories、handbags。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Women Handbag in Black is a classic and versatile accessory that complements various outfits. With a timeless black color and functional design, it's a must-have in every woman's wardrobe.",
+    "keywords": [
+      "fashion accessories",
+      "handbags",
+      "Women Handbag Black",
+      "Elegance Collection",
+      "womens-bags",
+      "服饰穿搭"
+    ],
+    "brand": "Elegance Collection",
+    "tags": [
+      "fashion accessories",
+      "handbags"
+    ],
+    "badge": "API 实拍",
+    "highlights": [
+      "fashion accessories",
+      "handbags"
+    ],
+    "sales": 312,
+    "rating": 2.89,
+    "stock": 11,
+    "color": "#ef4444"
+  },
+  {
+    "id": "177",
+    "name": "女士黑色礼服",
+    "title_en": "Black Women's Gown",
+    "category": "服饰穿搭",
+    "category_key": "womens-dresses",
+    "price": 129.99,
+    "image": "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/1.webp",
+    "image_keyword": "womens-dresses",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/thumbnail.webp",
+    "description": "女士黑色礼服，属于服饰穿搭分类。特色：clothing、gowns。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Black Women's Gown is an elegant and timeless evening gown. With a sleek black design, it's perfect for formal events and special occasions, exuding sophistication and style.",
+    "keywords": [
+      "clothing",
+      "gowns",
+      "Black Women's Gown",
+      "womens-dresses",
+      "服饰穿搭"
+    ],
+    "brand": "",
+    "tags": [
+      "clothing",
+      "gowns"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "clothing",
+      "gowns"
+    ],
+    "sales": 349,
+    "rating": 3.64,
+    "stock": 25,
+    "color": "#14b8a6"
+  },
+  {
+    "id": "178",
+    "name": "皮革束腰裙装",
+    "title_en": "Corset Leather With Skirt",
+    "category": "服饰穿搭",
+    "category_key": "womens-dresses",
+    "price": 89.99,
+    "image": "https://cdn.dummyjson.com/product-images/womens-dresses/corset-leather-with-skirt/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-dresses/corset-leather-with-skirt/1.webp",
+    "image_keyword": "womens-dresses",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/womens-dresses/corset-leather-with-skirt/thumbnail.webp",
+    "description": "皮革束腰裙装，属于服饰穿搭分类。特色：clothing、corsets、skirts。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Corset Leather With Skirt is a bold and edgy ensemble that combines a stylish corset with a matching skirt. Ideal for fashion-forward individuals, it makes a statement at any event.",
+    "keywords": [
+      "clothing",
+      "corsets",
+      "skirts",
+      "Corset Leather With Skirt",
+      "womens-dresses",
+      "服饰穿搭"
+    ],
+    "brand": "",
+    "tags": [
+      "clothing",
+      "corsets",
+      "skirts"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "clothing",
+      "corsets",
+      "skirts"
+    ],
+    "sales": 386,
+    "rating": 3.05,
+    "stock": 30,
+    "color": "#a855f7"
+  },
+  {
+    "id": "179",
+    "name": "束腰黑裙",
+    "title_en": "Corset With Black Skirt",
+    "category": "服饰穿搭",
+    "category_key": "womens-dresses",
+    "price": 79.99,
+    "image": "https://cdn.dummyjson.com/product-images/womens-dresses/corset-with-black-skirt/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-dresses/corset-with-black-skirt/1.webp",
+    "image_keyword": "womens-dresses",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/womens-dresses/corset-with-black-skirt/thumbnail.webp",
+    "description": "束腰黑裙，属于服饰穿搭分类。特色：clothing、corsets、skirts。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Corset With Black Skirt is a chic and versatile outfit that pairs a fashionable corset with a classic black skirt. It offers a trendy and coordinated look for various occasions.",
+    "keywords": [
+      "clothing",
+      "corsets",
+      "skirts",
+      "Corset With Black Skirt",
+      "womens-dresses",
+      "服饰穿搭"
+    ],
+    "brand": "",
+    "tags": [
+      "clothing",
+      "corsets",
+      "skirts"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "clothing",
+      "corsets",
+      "skirts"
+    ],
+    "sales": 423,
+    "rating": 4.52,
+    "stock": 33,
+    "color": "#f97316"
+  },
+  {
+    "id": "180",
+    "name": "连衣裙 Pea",
+    "title_en": "Dress Pea",
+    "category": "服饰穿搭",
+    "category_key": "womens-dresses",
+    "price": 49.99,
+    "image": "https://cdn.dummyjson.com/product-images/womens-dresses/dress-pea/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-dresses/dress-pea/1.webp",
+    "image_keyword": "womens-dresses",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/womens-dresses/dress-pea/thumbnail.webp",
+    "description": "连衣裙 Pea，属于服饰穿搭分类。特色：clothing、dresses。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Dress Pea is a stylish and comfortable dress with a pea pattern. Perfect for casual outings, it adds a playful and fun element to your wardrobe, making it a great choice for day-to-day wear.",
+    "keywords": [
+      "clothing",
+      "dresses",
+      "Dress Pea",
+      "womens-dresses",
+      "服饰穿搭"
+    ],
+    "brand": "",
+    "tags": [
+      "clothing",
+      "dresses"
+    ],
+    "badge": "API 实拍",
+    "highlights": [
+      "clothing",
+      "dresses"
+    ],
+    "sales": 460,
+    "rating": 4.88,
+    "stock": 6,
+    "color": "#6366f1"
+  },
+  {
+    "id": "181",
+    "name": "Marni 红黑套装",
+    "title_en": "Marni Red & Black Suit",
+    "category": "服饰穿搭",
+    "category_key": "womens-dresses",
+    "price": 179.99,
+    "image": "https://cdn.dummyjson.com/product-images/womens-dresses/marni-red-&-black-suit/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-dresses/marni-red-&-black-suit/1.webp",
+    "image_keyword": "womens-dresses",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/womens-dresses/marni-red-&-black-suit/thumbnail.webp",
+    "description": "Marni 红黑套装，属于服饰穿搭分类。特色：clothing、suits。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Marni Red & Black Suit is a sophisticated and fashion-forward suit ensemble. With a combination of red and black tones, it showcases a modern design for a bold and confident look.",
+    "keywords": [
+      "clothing",
+      "suits",
+      "Marni Red & Black Suit",
+      "womens-dresses",
+      "服饰穿搭"
+    ],
+    "brand": "",
+    "tags": [
+      "clothing",
+      "suits"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "clothing",
+      "suits"
+    ],
+    "sales": 497,
+    "rating": 4.48,
+    "stock": 62,
+    "color": "#8b5cf6"
+  },
+  {
+    "id": "182",
+    "name": "绿色水晶耳环",
+    "title_en": "Green Crystal Earring",
+    "category": "服饰穿搭",
+    "category_key": "womens-jewellery",
+    "price": 29.99,
+    "image": "https://cdn.dummyjson.com/product-images/womens-jewellery/green-crystal-earring/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-jewellery/green-crystal-earring/1.webp",
+    "image_keyword": "womens-jewellery",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/womens-jewellery/green-crystal-earring/thumbnail.webp",
+    "description": "绿色水晶耳环，属于服饰穿搭分类。特色：fashion accessories、earrings。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Green Crystal Earring is a dazzling accessory that features a vibrant green crystal. With a classic design, it adds a touch of elegance to your ensemble, perfect for formal or special occasions.",
+    "keywords": [
+      "fashion accessories",
+      "earrings",
+      "Green Crystal Earring",
+      "womens-jewellery",
+      "服饰穿搭"
+    ],
+    "brand": "",
+    "tags": [
+      "fashion accessories",
+      "earrings"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "fashion accessories",
+      "earrings"
+    ],
+    "sales": 534,
+    "rating": 3.96,
+    "stock": 54,
+    "color": "#ec4899"
+  },
+  {
+    "id": "183",
+    "name": "绿色椭圆耳环",
+    "title_en": "Green Oval Earring",
+    "category": "服饰穿搭",
+    "category_key": "womens-jewellery",
+    "price": 24.99,
+    "image": "https://cdn.dummyjson.com/product-images/womens-jewellery/green-oval-earring/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-jewellery/green-oval-earring/1.webp",
+    "image_keyword": "womens-jewellery",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/womens-jewellery/green-oval-earring/thumbnail.webp",
+    "description": "绿色椭圆耳环，属于服饰穿搭分类。特色：fashion accessories、earrings。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Green Oval Earring is a stylish and versatile accessory with a unique oval shape. Whether for casual or dressy occasions, its green hue and contemporary design make it a standout piece.",
+    "keywords": [
+      "fashion accessories",
+      "earrings",
+      "Green Oval Earring",
+      "womens-jewellery",
+      "服饰穿搭"
+    ],
+    "brand": "",
+    "tags": [
+      "fashion accessories",
+      "earrings"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "fashion accessories",
+      "earrings"
+    ],
+    "sales": 571,
+    "rating": 3.57,
+    "stock": 73,
+    "color": "#f59e0b"
+  },
+  {
+    "id": "184",
+    "name": "热带风情耳环",
+    "title_en": "Tropical Earring",
+    "category": "服饰穿搭",
+    "category_key": "womens-jewellery",
+    "price": 19.99,
+    "image": "https://cdn.dummyjson.com/product-images/womens-jewellery/tropical-earring/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-jewellery/tropical-earring/1.webp",
+    "image_keyword": "womens-jewellery",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/womens-jewellery/tropical-earring/thumbnail.webp",
+    "description": "热带风情耳环，属于服饰穿搭分类。特色：fashion accessories、earrings。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Tropical Earring is a fun and playful accessory inspired by tropical elements. Featuring vibrant colors and a lively design, it's perfect for adding a touch of summer to your look.",
+    "keywords": [
+      "fashion accessories",
+      "earrings",
+      "Tropical Earring",
+      "womens-jewellery",
+      "服饰穿搭"
+    ],
+    "brand": "",
+    "tags": [
+      "fashion accessories",
+      "earrings"
+    ],
+    "badge": "API 实拍",
+    "highlights": [
+      "fashion accessories",
+      "earrings"
+    ],
+    "sales": 608,
+    "rating": 4.4,
+    "stock": 1,
+    "color": "#10b981"
+  },
+  {
+    "id": "185",
+    "name": "黑棕拖鞋",
+    "title_en": "Black & Brown Slipper",
+    "category": "服饰穿搭",
+    "category_key": "womens-shoes",
+    "price": 19.99,
+    "image": "https://cdn.dummyjson.com/product-images/womens-shoes/black-&-brown-slipper/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-shoes/black-&-brown-slipper/1.webp",
+    "image_keyword": "womens-shoes",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/womens-shoes/black-&-brown-slipper/thumbnail.webp",
+    "description": "黑棕拖鞋，属于服饰穿搭分类。品牌：Comfort Trends。特色：footwear、slippers。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Black & Brown Slipper is a comfortable and stylish choice for casual wear. Featuring a blend of black and brown colors, it adds a touch of sophistication to your relaxation.",
+    "keywords": [
+      "footwear",
+      "slippers",
+      "Black & Brown Slipper",
+      "Comfort Trends",
+      "womens-shoes",
+      "服饰穿搭"
+    ],
+    "brand": "Comfort Trends",
+    "tags": [
+      "footwear",
+      "slippers"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "footwear",
+      "slippers"
+    ],
+    "sales": 645,
+    "rating": 2.53,
+    "stock": 3,
+    "color": "#0ea5e9"
+  },
+  {
+    "id": "186",
+    "name": "CK 高跟鞋",
+    "title_en": "Calvin Klein Heel Shoes",
+    "category": "服饰穿搭",
+    "category_key": "womens-shoes",
+    "price": 79.99,
+    "image": "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/1.webp",
+    "image_keyword": "womens-shoes",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/thumbnail.webp",
+    "description": "CK 高跟鞋，属于服饰穿搭分类。品牌：Calvin Klein。特色：footwear、heel shoes。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "Calvin Klein Heel Shoes are elegant and sophisticated, designed for formal occasions. With a classic design and high-quality materials, they complement your stylish ensemble.",
+    "keywords": [
+      "footwear",
+      "heel shoes",
+      "Calvin Klein Heel Shoes",
+      "Calvin Klein",
+      "womens-shoes",
+      "服饰穿搭"
+    ],
+    "brand": "Calvin Klein",
+    "tags": [
+      "footwear",
+      "heel shoes"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "footwear",
+      "heel shoes"
+    ],
+    "sales": 682,
+    "rating": 4.92,
+    "stock": 93,
+    "color": "#ef4444"
+  },
+  {
+    "id": "187",
+    "name": "女士金色鞋",
+    "title_en": "Golden Shoes Woman",
+    "category": "服饰穿搭",
+    "category_key": "womens-shoes",
+    "price": 49.99,
+    "image": "https://cdn.dummyjson.com/product-images/womens-shoes/golden-shoes-woman/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-shoes/golden-shoes-woman/1.webp",
+    "image_keyword": "womens-shoes",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/womens-shoes/golden-shoes-woman/thumbnail.webp",
+    "description": "女士金色鞋，属于服饰穿搭分类。品牌：Fashion Diva。特色：footwear、women's shoes。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Golden Shoes for Women are a glamorous choice for special occasions. Featuring a golden hue and stylish design, they add a touch of luxury to your outfit.",
+    "keywords": [
+      "footwear",
+      "women's shoes",
+      "Golden Shoes Woman",
+      "Fashion Diva",
+      "womens-shoes",
+      "服饰穿搭"
+    ],
+    "brand": "Fashion Diva",
+    "tags": [
+      "footwear",
+      "women's shoes"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "footwear",
+      "women's shoes"
+    ],
+    "sales": 719,
+    "rating": 3.26,
+    "stock": 88,
+    "color": "#14b8a6"
+  },
+  {
+    "id": "188",
+    "name": "Pampi 鞋",
+    "title_en": "Pampi Shoes",
+    "category": "服饰穿搭",
+    "category_key": "womens-shoes",
+    "price": 29.99,
+    "image": "https://cdn.dummyjson.com/product-images/womens-shoes/pampi-shoes/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-shoes/pampi-shoes/1.webp",
+    "image_keyword": "womens-shoes",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/womens-shoes/pampi-shoes/thumbnail.webp",
+    "description": "Pampi 鞋，属于服饰穿搭分类。品牌：Pampi。特色：footwear、casual shoes。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "Pampi Shoes offer a blend of comfort and style for everyday use. With a versatile design, they are suitable for various casual occasions, providing a trendy and relaxed look.",
+    "keywords": [
+      "footwear",
+      "casual shoes",
+      "Pampi Shoes",
+      "Pampi",
+      "womens-shoes",
+      "服饰穿搭"
+    ],
+    "brand": "Pampi",
+    "tags": [
+      "footwear",
+      "casual shoes"
+    ],
+    "badge": "API 实拍",
+    "highlights": [
+      "footwear",
+      "casual shoes"
+    ],
+    "sales": 756,
+    "rating": 3.05,
+    "stock": 49,
+    "color": "#a855f7"
+  },
+  {
+    "id": "189",
+    "name": "红色 鞋",
+    "title_en": "Red Shoes",
+    "category": "服饰穿搭",
+    "category_key": "womens-shoes",
+    "price": 34.99,
+    "image": "https://cdn.dummyjson.com/product-images/womens-shoes/red-shoes/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-shoes/red-shoes/1.webp",
+    "image_keyword": "womens-shoes",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/womens-shoes/red-shoes/thumbnail.webp",
+    "description": "红色 鞋，属于服饰穿搭分类。品牌：Fashion Express。特色：footwear、women's shoes。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Red Shoes make a bold statement with their vibrant red color. Whether for a party or a casual outing, these shoes add a pop of color and style to your wardrobe.",
+    "keywords": [
+      "footwear",
+      "women's shoes",
+      "Red Shoes",
+      "Fashion Express",
+      "womens-shoes",
+      "服饰穿搭"
+    ],
+    "brand": "Fashion Express",
+    "tags": [
+      "footwear",
+      "women's shoes"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "footwear",
+      "women's shoes"
+    ],
+    "sales": 793,
+    "rating": 3.25,
+    "stock": 7,
+    "color": "#f97316"
+  },
+  {
+    "id": "190",
+    "name": "万国工程师自动机械钢表",
+    "title_en": "IWC Ingenieur Automatic Steel",
+    "category": "钟表配饰",
+    "category_key": "womens-watches",
+    "price": 4999.99,
+    "image": "https://cdn.dummyjson.com/product-images/womens-watches/iwc-ingenieur-automatic-steel/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-watches/iwc-ingenieur-automatic-steel/1.webp",
+    "image_keyword": "womens-watches",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/womens-watches/iwc-ingenieur-automatic-steel/thumbnail.webp",
+    "description": "万国工程师自动机械钢表，属于钟表配饰分类。品牌：IWC。特色：watches、luxury watches。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The IWC Ingenieur Automatic Steel watch is a durable and sophisticated timepiece. With a stainless steel case and automatic movement, it combines precision and style for watch enthusiasts.",
+    "keywords": [
+      "watches",
+      "luxury watches",
+      "IWC Ingenieur Automatic Steel",
+      "IWC",
+      "womens-watches",
+      "钟表配饰"
+    ],
+    "brand": "IWC",
+    "tags": [
+      "watches",
+      "luxury watches"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "watches",
+      "luxury watches"
+    ],
+    "sales": 830,
+    "rating": 2.93,
+    "stock": 90,
+    "color": "#6366f1"
+  },
+  {
+    "id": "191",
+    "name": "劳力士 Cellini 月相",
+    "title_en": "Rolex Cellini Moonphase",
+    "category": "钟表配饰",
+    "category_key": "womens-watches",
+    "price": 15999.99,
+    "image": "https://cdn.dummyjson.com/product-images/womens-watches/rolex-cellini-moonphase/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-watches/rolex-cellini-moonphase/1.webp",
+    "image_keyword": "womens-watches",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/womens-watches/rolex-cellini-moonphase/thumbnail.webp",
+    "description": "劳力士 Cellini 月相，属于钟表配饰分类。品牌：Rolex。特色：watches、luxury watches。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Rolex Cellini Moonphase watch is a masterpiece of horology. Featuring a moon phase complication, it showcases the craftsmanship and elegance that Rolex is renowned for.",
+    "keywords": [
+      "watches",
+      "luxury watches",
+      "Rolex Cellini Moonphase",
+      "Rolex",
+      "womens-watches",
+      "钟表配饰"
+    ],
+    "brand": "Rolex",
+    "tags": [
+      "watches",
+      "luxury watches"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "watches",
+      "luxury watches"
+    ],
+    "sales": 867,
+    "rating": 3.83,
+    "stock": 52,
+    "color": "#8b5cf6"
+  },
+  {
+    "id": "192",
+    "name": "劳力士女士日志型",
+    "title_en": "Rolex Datejust Women",
+    "category": "钟表配饰",
+    "category_key": "womens-watches",
+    "price": 10999.99,
+    "image": "https://cdn.dummyjson.com/product-images/womens-watches/rolex-datejust-women/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-watches/rolex-datejust-women/1.webp",
+    "image_keyword": "womens-watches",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/womens-watches/rolex-datejust-women/thumbnail.webp",
+    "description": "劳力士女士日志型，属于钟表配饰分类。品牌：Rolex。特色：watches、luxury watches、women's watches。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Rolex Datejust Women's watch is an iconic timepiece designed for women. With a timeless design and a date complication, it offers both elegance and functionality.",
+    "keywords": [
+      "watches",
+      "luxury watches",
+      "women's watches",
+      "Rolex Datejust Women",
+      "Rolex",
+      "womens-watches",
+      "钟表配饰"
+    ],
+    "brand": "Rolex",
+    "tags": [
+      "watches",
+      "luxury watches",
+      "women's watches"
+    ],
+    "badge": "API 实拍",
+    "highlights": [
+      "watches",
+      "luxury watches",
+      "women's watches"
+    ],
+    "sales": 904,
+    "rating": 2.86,
+    "stock": 4,
+    "color": "#ec4899"
+  },
+  {
+    "id": "193",
+    "name": "女士金表",
+    "title_en": "Watch Gold for Women",
+    "category": "钟表配饰",
+    "category_key": "womens-watches",
+    "price": 799.99,
+    "image": "https://cdn.dummyjson.com/product-images/womens-watches/watch-gold-for-women/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-watches/watch-gold-for-women/1.webp",
+    "image_keyword": "womens-watches",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/womens-watches/watch-gold-for-women/thumbnail.webp",
+    "description": "女士金表，属于钟表配饰分类。品牌：Fashion Gold。特色：watches、women's watches。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Gold Women's Watch is a stunning accessory that combines luxury and style. Featuring a gold-plated case and a chic design, it adds a touch of glamour to any outfit.",
+    "keywords": [
+      "watches",
+      "women's watches",
+      "Watch Gold for Women",
+      "Fashion Gold",
+      "womens-watches",
+      "钟表配饰"
+    ],
+    "brand": "Fashion Gold",
+    "tags": [
+      "watches",
+      "women's watches"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "watches",
+      "women's watches"
+    ],
+    "sales": 941,
+    "rating": 4.24,
+    "stock": 0,
+    "color": "#f59e0b"
+  },
+  {
+    "id": "194",
+    "name": "女士腕表",
+    "title_en": "Women's Wrist Watch",
+    "category": "钟表配饰",
+    "category_key": "womens-watches",
+    "price": 129.99,
+    "image": "https://cdn.dummyjson.com/product-images/womens-watches/women's-wrist-watch/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-watches/women's-wrist-watch/1.webp",
+    "image_keyword": "womens-watches",
+    "image_source_url": "https://cdn.dummyjson.com/product-images/womens-watches/women's-wrist-watch/thumbnail.webp",
+    "description": "女士腕表，属于钟表配饰分类。品牌：Fashion Co.。特色：watches、women's watches。商品信息与图片来自 DummyJSON 公开电商接口。",
+    "description_en": "The Women's Wrist Watch is a versatile and fashionable timepiece for everyday wear. With a comfortable strap and a simple yet elegant design, it complements various styles.",
+    "keywords": [
+      "watches",
+      "women's watches",
+      "Women's Wrist Watch",
+      "Fashion Co.",
+      "womens-watches",
+      "钟表配饰"
+    ],
+    "brand": "Fashion Co.",
+    "tags": [
+      "watches",
+      "women's watches"
+    ],
+    "badge": "真实商品",
+    "highlights": [
+      "watches",
+      "women's watches"
+    ],
+    "sales": 978,
+    "rating": 3.52,
+    "stock": 12,
+    "color": "#10b981"
   }
 ]

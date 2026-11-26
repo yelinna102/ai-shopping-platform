@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>首页 - AI 智能导购与商品推荐平台</title>
+  <link rel="stylesheet" href="../../static/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../">
+        <span class="brand-mark">AI</span>
+        <span>智能导购平台</span>
+      </a>
+      <nav class="site-nav">
+        <a href="../../" class="nav-link">首页</a>
+        <a href="../../cart/" class="nav-link cart-link">
+          购物车 <span class="cart-badge" id="cart-count">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="hero">
+  <div class="container hero-inner">
+    <div>
+      <span class="eyebrow">精选好物 · 智能推荐</span>
+      <h1>发现适合你的每一件好物</h1>
+      <p>从数码影音到生活好物，我们为你精选高性价比商品。浏览、收藏、加入购物车，一站完成。</p>
+      <a class="btn btn-primary hero-btn" href="#products">开始逛逛</a>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="hero-card card-one">智能推荐</div>
+      <div class="hero-card card-two">精选好价</div>
+      <div class="hero-card card-three">安心购物</div>
+    </div>
+  </div>
+</section>
+
+<section class="container ai-search-section">
+  <div class="ai-search-panel">
+    <div class="ai-search-heading">
+      <span class="ai-icon">✦</span>
+      <div>
+        <h2>AI 智能导购</h2>
+        <p>用一句话描述你的需求，例如“适合跑步的鞋”或“办公用的降噪耳机”</p>
+      </div>
+    </div>
+    <form id="ai-search-form" class="ai-search-form" autocomplete="off">
+      <input id="ai-search-input" type="search" placeholder="试试：适合跑步的鞋" aria-label="AI 智能导购搜索">
+      <button class="btn btn-primary" type="submit">AI 帮我找</button>
+      <button class="btn btn-ghost" type="button" id="ai-search-reset">显示全部</button>
+    </form>
+    <div id="ai-search-info" class="ai-search-info" hidden></div>
+  </div>
+</section>
+
+<section class="container section" id="products">
+  <div class="section-heading">
+    <div>
+      <h2>全部商品</h2>
+      <p class="section-subtitle" id="products-subtitle">共 194 件商品 · 第 6/10 页 · 每页 20 件</p>
+    </div>
+    <a class="btn btn-ghost" href="../../cart/">查看购物车 →</a>
+  </div>
+
+  <div id="ai-results" class="ai-results" hidden></div>
+
+  <div id="products-grid" class="product-grid">
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/101/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/thumbnail.webp"
+             data-product-id="101" alt="苹果 AirPods Max 银色 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="../../product/101/">苹果 AirPods Max 银色</a>
+        </h3>
+        <p class="product-desc">苹果 AirPods Max 银色，属于数码电子分类。品牌：Apple。特色：electronics、over-ear headphones。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 237 · 3.47 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥549.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="101">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/102/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/thumbnail.webp"
+             data-product-id="102" alt="苹果 AirPower 无线充电器 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="../../product/102/">苹果 AirPower 无线充电器</a>
+        </h3>
+        <p class="product-desc">苹果 AirPower 无线充电器，属于数码电子分类。品牌：Apple。特色：electronics、wireless chargers。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 274 · 3.68 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥79.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="102">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/103/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/thumbnail.webp"
+             data-product-id="103" alt="苹果 HomePod Mini 深空灰 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="../../product/103/">苹果 HomePod Mini 深空灰</a>
+        </h3>
+        <p class="product-desc">苹果 HomePod Mini 深空灰，属于数码电子分类。品牌：Apple。特色：electronics、smart speakers。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 311 · 4.62 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥99.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="103">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/104/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mobile-accessories/apple-iphone-charger/thumbnail.webp"
+             data-product-id="104" alt="苹果 iPhone 充电器 商品图片" loading="lazy">
+        <span class="product-badge">API 实拍</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="../../product/104/">苹果 iPhone 充电器</a>
+        </h3>
+        <p class="product-desc">苹果 iPhone 充电器，属于数码电子分类。品牌：Apple。特色：electronics、chargers。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 348 · 4.15 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥19.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="104">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/105/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/thumbnail.webp"
+             data-product-id="105" alt="苹果 MagSafe 电池包 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="../../product/105/">苹果 MagSafe 电池包</a>
+        </h3>
+        <p class="product-desc">苹果 MagSafe 电池包，属于数码电子分类。品牌：Apple。特色：electronics、power banks。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 385 · 3.62 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥99.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="105">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/106/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/thumbnail.webp"
+             data-product-id="106" alt="苹果 手表 Series 4 金色 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="../../product/106/">苹果 手表 Series 4 金色</a>
+        </h3>
+        <p class="product-desc">苹果 手表 Series 4 金色，属于数码电子分类。品牌：Apple。特色：electronics、smartwatches。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 422 · 2.74 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥349.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="106">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/107/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/thumbnail.webp"
+             data-product-id="107" alt="Beats Flex 无线耳机 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="../../product/107/">Beats Flex 无线耳机</a>
+        </h3>
+        <p class="product-desc">Beats Flex 无线耳机，属于数码电子分类。品牌：Beats。特色：electronics、wireless earphones。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 459 · 4.24 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥49.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="107">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/108/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/thumbnail.webp"
+             data-product-id="108" alt="iPhone 12 MagSafe 硅胶保护壳 梅子色 商品图片" loading="lazy">
+        <span class="product-badge">API 实拍</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="../../product/108/">iPhone 12 MagSafe 硅胶保护壳 梅子色</a>
+        </h3>
+        <p class="product-desc">iPhone 12 MagSafe 硅胶保护壳 梅子色，属于数码电子分类。品牌：Apple。特色：electronics、phone accessories。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 496 · 3.62 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥29.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="108">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/109/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mobile-accessories/monopod/thumbnail.webp"
+             data-product-id="109" alt="自拍杆 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="../../product/109/">自拍杆</a>
+        </h3>
+        <p class="product-desc">自拍杆，属于数码电子分类。品牌：TechGear。特色：electronics、camera accessories。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 533 · 4.43 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥19.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="109">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/110/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-lamp-with-iphone/thumbnail.webp"
+             data-product-id="110" alt="iPhone 自拍补光灯 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="../../product/110/">iPhone 自拍补光灯</a>
+        </h3>
+        <p class="product-desc">iPhone 自拍补光灯，属于数码电子分类。品牌：GadgetMaster。特色：electronics、selfie accessories。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 570 · 3.55 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥14.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="110">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/111/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-stick-monopod/thumbnail.webp"
+             data-product-id="111" alt="自拍杆 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="../../product/111/">自拍杆</a>
+        </h3>
+        <p class="product-desc">自拍杆，属于数码电子分类。品牌：SnapTech。特色：electronics、selfie accessories。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 607 · 3.88 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥12.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="111">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/112/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mobile-accessories/tv-studio-camera-pedestal/thumbnail.webp"
+             data-product-id="112" alt="演播室摄像机三脚架 商品图片" loading="lazy">
+        <span class="product-badge">API 实拍</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="../../product/112/">演播室摄像机三脚架</a>
+        </h3>
+        <p class="product-desc">演播室摄像机三脚架，属于数码电子分类。品牌：ProVision。特色：electronics、camera accessories。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 644 · 2.78 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥499.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="112">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/113/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/motorcycle/generic-motorcycle/thumbnail.webp"
+             data-product-id="113" alt="通用摩托车 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">摩托车</span>
+        <h3 class="product-name">
+          <a href="../../product/113/">通用摩托车</a>
+        </h3>
+        <p class="product-desc">通用摩托车，属于摩托车分类。品牌：Generic Motors。特色：motorcycles。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 681 · 4.91 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥3999.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="113">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/114/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/motorcycle/kawasaki-z800/thumbnail.webp"
+             data-product-id="114" alt="川崎 Z800 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">摩托车</span>
+        <h3 class="product-name">
+          <a href="../../product/114/">川崎 Z800</a>
+        </h3>
+        <p class="product-desc">川崎 Z800，属于摩托车分类。品牌：Kawasaki。特色：motorcycles、sportbikes。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 718 · 3.98 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥8999.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="114">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/115/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/motorcycle/motogp-ci.h1/thumbnail.webp"
+             data-product-id="115" alt="MotoGP CI.H1 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">摩托车</span>
+        <h3 class="product-name">
+          <a href="../../product/115/">MotoGP CI.H1</a>
+        </h3>
+        <p class="product-desc">MotoGP CI.H1，属于摩托车分类。品牌：MotoGP。特色：motorcycles、sportbikes。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 755 · 2.97 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥14999.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="115">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/116/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/motorcycle/scooter-motorcycle/thumbnail.webp"
+             data-product-id="116" alt="踏板摩托车 商品图片" loading="lazy">
+        <span class="product-badge">API 实拍</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">摩托车</span>
+        <h3 class="product-name">
+          <a href="../../product/116/">踏板摩托车</a>
+        </h3>
+        <p class="product-desc">踏板摩托车，属于摩托车分类。品牌：ScootMaster。特色：motorcycles、scooters。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 792 · 2.53 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥2999.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="116">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/117/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/motorcycle/sportbike-motorcycle/thumbnail.webp"
+             data-product-id="117" alt="运动摩托车 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">摩托车</span>
+        <h3 class="product-name">
+          <a href="../../product/117/">运动摩托车</a>
+        </h3>
+        <p class="product-desc">运动摩托车，属于摩托车分类。品牌：SpeedMaster。特色：motorcycles、sportbikes。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 829 · 3.94 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥7499.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="117">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/118/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/skin-care/attitude-super-leaves-hand-soap/thumbnail.webp"
+             data-product-id="118" alt="Attitude 洗手液 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">美妆个护</span>
+        <h3 class="product-name">
+          <a href="../../product/118/">Attitude 洗手液</a>
+        </h3>
+        <p class="product-desc">Attitude 洗手液，属于美妆个护分类。品牌：Attitude。特色：personal care、hand soap。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 866 · 3.19 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥8.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="118">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/119/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/thumbnail.webp"
+             data-product-id="119" alt="玉兰油乳木果滋润沐浴露 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">美妆个护</span>
+        <h3 class="product-name">
+          <a href="../../product/119/">玉兰油乳木果滋润沐浴露</a>
+        </h3>
+        <p class="product-desc">玉兰油乳木果滋润沐浴露，属于美妆个护分类。品牌：Olay。特色：personal care、body wash。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 903 · 4.51 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥12.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="119">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/120/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/skin-care/vaseline-men-body-and-face-lotion/thumbnail.webp"
+             data-product-id="120" alt="凡士林男士面部身体乳 商品图片" loading="lazy">
+        <span class="product-badge">API 实拍</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">美妆个护</span>
+        <h3 class="product-name">
+          <a href="../../product/120/">凡士林男士面部身体乳</a>
+        </h3>
+        <p class="product-desc">凡士林男士面部身体乳，属于美妆个护分类。品牌：Vaseline。特色：personal care、body lotion。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 940 · 3.16 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥9.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="120">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+  </div>
+
+  <nav class="pagination" aria-label="商品分页">
+    
+      <a class="page-link" href="../../page/5/#products">← 上一页</a>
+    
+
+    
+      
+        <a class="page-link" href="../../#products">1</a>
+      
+    
+      
+        <a class="page-link" href="../../page/2/#products">2</a>
+      
+    
+      
+        <a class="page-link" href="../../page/3/#products">3</a>
+      
+    
+      
+        <a class="page-link" href="../../page/4/#products">4</a>
+      
+    
+      
+        <a class="page-link" href="../../page/5/#products">5</a>
+      
+    
+      
+        <span class="page-link active" aria-current="page">6</span>
+      
+    
+      
+        <a class="page-link" href="../../page/7/#products">7</a>
+      
+    
+      
+        <a class="page-link" href="../../page/8/#products">8</a>
+      
+    
+      
+        <a class="page-link" href="../../page/9/#products">9</a>
+      
+    
+      
+        <a class="page-link" href="../../page/10/#products">10</a>
+      
+    
+
+    
+      <a class="page-link" href="../../page/7/#products">下一页 →</a>
+    
+  </nav>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>AI 驱动的智能导购与商品推荐平台 · 本地演示项目</p>
+      <p class="footer-note">商品数据来自本地 JSON 文件，购物车数据保存在当前会话中。</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>window.STATIC_SITE = true; window.STATIC_BASE = "../../";</script>
+  <script src="../../static/js/app.js"></script>
+  <script src="../../static/js/static-bridge.js"></script>
+  
+</body>
+</html>

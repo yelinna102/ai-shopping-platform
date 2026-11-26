@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>首页 - AI 智能导购与商品推荐平台</title>
+  <link rel="stylesheet" href="../../static/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../">
+        <span class="brand-mark">AI</span>
+        <span>智能导购平台</span>
+      </a>
+      <nav class="site-nav">
+        <a href="../../" class="nav-link">首页</a>
+        <a href="../../cart/" class="nav-link cart-link">
+          购物车 <span class="cart-badge" id="cart-count">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="hero">
+  <div class="container hero-inner">
+    <div>
+      <span class="eyebrow">精选好物 · 智能推荐</span>
+      <h1>发现适合你的每一件好物</h1>
+      <p>从数码影音到生活好物，我们为你精选高性价比商品。浏览、收藏、加入购物车，一站完成。</p>
+      <a class="btn btn-primary hero-btn" href="#products">开始逛逛</a>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="hero-card card-one">智能推荐</div>
+      <div class="hero-card card-two">精选好价</div>
+      <div class="hero-card card-three">安心购物</div>
+    </div>
+  </div>
+</section>
+
+<section class="container ai-search-section">
+  <div class="ai-search-panel">
+    <div class="ai-search-heading">
+      <span class="ai-icon">✦</span>
+      <div>
+        <h2>AI 智能导购</h2>
+        <p>用一句话描述你的需求，例如“适合跑步的鞋”或“办公用的降噪耳机”</p>
+      </div>
+    </div>
+    <form id="ai-search-form" class="ai-search-form" autocomplete="off">
+      <input id="ai-search-input" type="search" placeholder="试试：适合跑步的鞋" aria-label="AI 智能导购搜索">
+      <button class="btn btn-primary" type="submit">AI 帮我找</button>
+      <button class="btn btn-ghost" type="button" id="ai-search-reset">显示全部</button>
+    </form>
+    <div id="ai-search-info" class="ai-search-info" hidden></div>
+  </div>
+</section>
+
+<section class="container section" id="products">
+  <div class="section-heading">
+    <div>
+      <h2>全部商品</h2>
+      <p class="section-subtitle" id="products-subtitle">共 194 件商品 · 第 10/10 页 · 每页 20 件</p>
+    </div>
+    <a class="btn btn-ghost" href="../../cart/">查看购物车 →</a>
+  </div>
+
+  <div id="ai-results" class="ai-results" hidden></div>
+
+  <div id="products-grid" class="product-grid">
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/181/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/womens-dresses/marni-red-&amp;-black-suit/thumbnail.webp"
+             data-product-id="181" alt="Marni 红黑套装 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="../../product/181/">Marni 红黑套装</a>
+        </h3>
+        <p class="product-desc">Marni 红黑套装，属于服饰穿搭分类。特色：clothing、suits。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 497 · 4.48 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥179.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="181">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/182/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/womens-jewellery/green-crystal-earring/thumbnail.webp"
+             data-product-id="182" alt="绿色水晶耳环 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="../../product/182/">绿色水晶耳环</a>
+        </h3>
+        <p class="product-desc">绿色水晶耳环，属于服饰穿搭分类。特色：fashion accessories、earrings。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 534 · 3.96 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥29.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="182">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/183/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/womens-jewellery/green-oval-earring/thumbnail.webp"
+             data-product-id="183" alt="绿色椭圆耳环 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="../../product/183/">绿色椭圆耳环</a>
+        </h3>
+        <p class="product-desc">绿色椭圆耳环，属于服饰穿搭分类。特色：fashion accessories、earrings。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 571 · 3.57 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥24.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="183">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/184/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/womens-jewellery/tropical-earring/thumbnail.webp"
+             data-product-id="184" alt="热带风情耳环 商品图片" loading="lazy">
+        <span class="product-badge">API 实拍</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="../../product/184/">热带风情耳环</a>
+        </h3>
+        <p class="product-desc">热带风情耳环，属于服饰穿搭分类。特色：fashion accessories、earrings。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 608 · 4.4 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥19.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="184">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/185/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/womens-shoes/black-&amp;-brown-slipper/thumbnail.webp"
+             data-product-id="185" alt="黑棕拖鞋 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="../../product/185/">黑棕拖鞋</a>
+        </h3>
+        <p class="product-desc">黑棕拖鞋，属于服饰穿搭分类。品牌：Comfort Trends。特色：footwear、slippers。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 645 · 2.53 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥19.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="185">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/186/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/thumbnail.webp"
+             data-product-id="186" alt="CK 高跟鞋 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="../../product/186/">CK 高跟鞋</a>
+        </h3>
+        <p class="product-desc">CK 高跟鞋，属于服饰穿搭分类。品牌：Calvin Klein。特色：footwear、heel shoes。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 682 · 4.92 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥79.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="186">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/187/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/womens-shoes/golden-shoes-woman/thumbnail.webp"
+             data-product-id="187" alt="女士金色鞋 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="../../product/187/">女士金色鞋</a>
+        </h3>
+        <p class="product-desc">女士金色鞋，属于服饰穿搭分类。品牌：Fashion Diva。特色：footwear、women&#39;s shoes。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 719 · 3.26 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥49.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="187">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/188/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/womens-shoes/pampi-shoes/thumbnail.webp"
+             data-product-id="188" alt="Pampi 鞋 商品图片" loading="lazy">
+        <span class="product-badge">API 实拍</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="../../product/188/">Pampi 鞋</a>
+        </h3>
+        <p class="product-desc">Pampi 鞋，属于服饰穿搭分类。品牌：Pampi。特色：footwear、casual shoes。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 756 · 3.05 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥29.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="188">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/189/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/womens-shoes/red-shoes/thumbnail.webp"
+             data-product-id="189" alt="红色 鞋 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="../../product/189/">红色 鞋</a>
+        </h3>
+        <p class="product-desc">红色 鞋，属于服饰穿搭分类。品牌：Fashion Express。特色：footwear、women&#39;s shoes。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 793 · 3.25 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥34.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="189">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/190/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/womens-watches/iwc-ingenieur-automatic-steel/thumbnail.webp"
+             data-product-id="190" alt="万国工程师自动机械钢表 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">钟表配饰</span>
+        <h3 class="product-name">
+          <a href="../../product/190/">万国工程师自动机械钢表</a>
+        </h3>
+        <p class="product-desc">万国工程师自动机械钢表，属于钟表配饰分类。品牌：IWC。特色：watches、luxury watches。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 830 · 2.93 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥4999.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="190">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/191/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/womens-watches/rolex-cellini-moonphase/thumbnail.webp"
+             data-product-id="191" alt="劳力士 Cellini 月相 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">钟表配饰</span>
+        <h3 class="product-name">
+          <a href="../../product/191/">劳力士 Cellini 月相</a>
+        </h3>
+        <p class="product-desc">劳力士 Cellini 月相，属于钟表配饰分类。品牌：Rolex。特色：watches、luxury watches。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 867 · 3.83 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥15999.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="191">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/192/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/womens-watches/rolex-datejust-women/thumbnail.webp"
+             data-product-id="192" alt="劳力士女士日志型 商品图片" loading="lazy">
+        <span class="product-badge">API 实拍</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">钟表配饰</span>
+        <h3 class="product-name">
+          <a href="../../product/192/">劳力士女士日志型</a>
+        </h3>
+        <p class="product-desc">劳力士女士日志型，属于钟表配饰分类。品牌：Rolex。特色：watches、luxury watches、women&#39;s watches。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 904 · 2.86 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥10999.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="192">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/193/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/womens-watches/watch-gold-for-women/thumbnail.webp"
+             data-product-id="193" alt="女士金表 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">钟表配饰</span>
+        <h3 class="product-name">
+          <a href="../../product/193/">女士金表</a>
+        </h3>
+        <p class="product-desc">女士金表，属于钟表配饰分类。品牌：Fashion Gold。特色：watches、women&#39;s watches。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 941 · 4.24 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥799.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="193">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/194/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/womens-watches/women&#39;s-wrist-watch/thumbnail.webp"
+             data-product-id="194" alt="女士腕表 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">钟表配饰</span>
+        <h3 class="product-name">
+          <a href="../../product/194/">女士腕表</a>
+        </h3>
+        <p class="product-desc">女士腕表，属于钟表配饰分类。品牌：Fashion Co.。特色：watches、women&#39;s watches。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 978 · 3.52 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥129.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="194">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+  </div>
+
+  <nav class="pagination" aria-label="商品分页">
+    
+      <a class="page-link" href="../../page/9/#products">← 上一页</a>
+    
+
+    
+      
+        <a class="page-link" href="../../#products">1</a>
+      
+    
+      
+        <a class="page-link" href="../../page/2/#products">2</a>
+      
+    
+      
+        <a class="page-link" href="../../page/3/#products">3</a>
+      
+    
+      
+        <a class="page-link" href="../../page/4/#products">4</a>
+      
+    
+      
+        <a class="page-link" href="../../page/5/#products">5</a>
+      
+    
+      
+        <a class="page-link" href="../../page/6/#products">6</a>
+      
+    
+      
+        <a class="page-link" href="../../page/7/#products">7</a>
+      
+    
+      
+        <a class="page-link" href="../../page/8/#products">8</a>
+      
+    
+      
+        <a class="page-link" href="../../page/9/#products">9</a>
+      
+    
+      
+        <span class="page-link active" aria-current="page">10</span>
+      
+    
+
+    
+      <span class="page-link disabled">下一页 →</span>
+    
+  </nav>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>AI 驱动的智能导购与商品推荐平台 · 本地演示项目</p>
+      <p class="footer-note">商品数据来自本地 JSON 文件，购物车数据保存在当前会话中。</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>window.STATIC_SITE = true; window.STATIC_BASE = "../../";</script>
+  <script src="../../static/js/app.js"></script>
+  <script src="../../static/js/static-bridge.js"></script>
+  
+</body>
+</html>

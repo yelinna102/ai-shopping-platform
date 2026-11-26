@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>首页 - AI 智能导购与商品推荐平台</title>
+  <link rel="stylesheet" href="../../static/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../">
+        <span class="brand-mark">AI</span>
+        <span>智能导购平台</span>
+      </a>
+      <nav class="site-nav">
+        <a href="../../" class="nav-link">首页</a>
+        <a href="../../cart/" class="nav-link cart-link">
+          购物车 <span class="cart-badge" id="cart-count">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="hero">
+  <div class="container hero-inner">
+    <div>
+      <span class="eyebrow">精选好物 · 智能推荐</span>
+      <h1>发现适合你的每一件好物</h1>
+      <p>从数码影音到生活好物，我们为你精选高性价比商品。浏览、收藏、加入购物车，一站完成。</p>
+      <a class="btn btn-primary hero-btn" href="#products">开始逛逛</a>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="hero-card card-one">智能推荐</div>
+      <div class="hero-card card-two">精选好价</div>
+      <div class="hero-card card-three">安心购物</div>
+    </div>
+  </div>
+</section>
+
+<section class="container ai-search-section">
+  <div class="ai-search-panel">
+    <div class="ai-search-heading">
+      <span class="ai-icon">✦</span>
+      <div>
+        <h2>AI 智能导购</h2>
+        <p>用一句话描述你的需求，例如“适合跑步的鞋”或“办公用的降噪耳机”</p>
+      </div>
+    </div>
+    <form id="ai-search-form" class="ai-search-form" autocomplete="off">
+      <input id="ai-search-input" type="search" placeholder="试试：适合跑步的鞋" aria-label="AI 智能导购搜索">
+      <button class="btn btn-primary" type="submit">AI 帮我找</button>
+      <button class="btn btn-ghost" type="button" id="ai-search-reset">显示全部</button>
+    </form>
+    <div id="ai-search-info" class="ai-search-info" hidden></div>
+  </div>
+</section>
+
+<section class="container section" id="products">
+  <div class="section-heading">
+    <div>
+      <h2>全部商品</h2>
+      <p class="section-subtitle" id="products-subtitle">共 194 件商品 · 第 7/10 页 · 每页 20 件</p>
+    </div>
+    <a class="btn btn-ghost" href="../../cart/">查看购物车 →</a>
+  </div>
+
+  <div id="ai-results" class="ai-results" hidden></div>
+
+  <div id="products-grid" class="product-grid">
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/121/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp"
+             data-product-id="121" alt="苹果 iPhone 5s 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="../../product/121/">苹果 iPhone 5s</a>
+        </h3>
+        <p class="product-desc">苹果 iPhone 5s，属于数码电子分类。品牌：Apple。特色：smartphones、apple。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 977 · 2.83 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥199.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="121">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/122/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/smartphones/iphone-6/thumbnail.webp"
+             data-product-id="122" alt="苹果 iPhone 6 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="../../product/122/">苹果 iPhone 6</a>
+        </h3>
+        <p class="product-desc">苹果 iPhone 6，属于数码电子分类。品牌：Apple。特色：smartphones、apple。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 114 · 3.41 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥299.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="122">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/123/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/thumbnail.webp"
+             data-product-id="123" alt="苹果 iPhone 13 Pro 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="../../product/123/">苹果 iPhone 13 Pro</a>
+        </h3>
+        <p class="product-desc">苹果 iPhone 13 Pro，属于数码电子分类。品牌：Apple。特色：smartphones、apple。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 151 · 4.12 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥1099.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="123">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/124/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/smartphones/iphone-x/thumbnail.webp"
+             data-product-id="124" alt="苹果 iPhone X 商品图片" loading="lazy">
+        <span class="product-badge">API 实拍</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="../../product/124/">苹果 iPhone X</a>
+        </h3>
+        <p class="product-desc">苹果 iPhone X，属于数码电子分类。品牌：Apple。特色：smartphones、apple。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 188 · 2.51 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥899.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="124">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/125/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp"
+             data-product-id="125" alt="OPPO A57 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="../../product/125/">OPPO A57</a>
+        </h3>
+        <p class="product-desc">OPPO A57，属于数码电子分类。品牌：Oppo。特色：smartphones、oppo。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 225 · 3.94 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥249.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="125">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/126/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/thumbnail.webp"
+             data-product-id="126" alt="OPPO F19 Pro Plus 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="../../product/126/">OPPO F19 Pro Plus</a>
+        </h3>
+        <p class="product-desc">OPPO F19 Pro Plus，属于数码电子分类。品牌：Oppo。特色：smartphones、oppo。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 262 · 3.51 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥399.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="126">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/127/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/thumbnail.webp"
+             data-product-id="127" alt="OPPO K1 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="../../product/127/">OPPO K1</a>
+        </h3>
+        <p class="product-desc">OPPO K1，属于数码电子分类。品牌：Oppo。特色：smartphones、oppo。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 299 · 4.25 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥299.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="127">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/128/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp"
+             data-product-id="128" alt="realme C35 商品图片" loading="lazy">
+        <span class="product-badge">API 实拍</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="../../product/128/">realme C35</a>
+        </h3>
+        <p class="product-desc">realme C35，属于数码电子分类。品牌：Realme。特色：smartphones、realme。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 336 · 4.2 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥149.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="128">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/129/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/smartphones/realme-x/thumbnail.webp"
+             data-product-id="129" alt="realme X 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="../../product/129/">realme X</a>
+        </h3>
+        <p class="product-desc">realme X，属于数码电子分类。品牌：Realme。特色：smartphones、realme。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 373 · 3.7 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥299.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="129">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/130/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/smartphones/realme-xt/thumbnail.webp"
+             data-product-id="130" alt="realme XT 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="../../product/130/">realme XT</a>
+        </h3>
+        <p class="product-desc">realme XT，属于数码电子分类。品牌：Realme。特色：smartphones、realme。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 410 · 4.58 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥349.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="130">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/131/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/thumbnail.webp"
+             data-product-id="131" alt="三星 Galaxy S7 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="../../product/131/">三星 Galaxy S7</a>
+        </h3>
+        <p class="product-desc">三星 Galaxy S7，属于数码电子分类。品牌：Samsung。特色：smartphones、samsung galaxy。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 447 · 3.3 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥299.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="131">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/132/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/thumbnail.webp"
+             data-product-id="132" alt="三星 Galaxy S8 商品图片" loading="lazy">
+        <span class="product-badge">API 实拍</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="../../product/132/">三星 Galaxy S8</a>
+        </h3>
+        <p class="product-desc">三星 Galaxy S8，属于数码电子分类。品牌：Samsung。特色：smartphones、samsung galaxy。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 484 · 4.4 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥499.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="132">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/133/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/thumbnail.webp"
+             data-product-id="133" alt="三星 Galaxy S10 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="../../product/133/">三星 Galaxy S10</a>
+        </h3>
+        <p class="product-desc">三星 Galaxy S10，属于数码电子分类。品牌：Samsung。特色：smartphones、samsung galaxy。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 521 · 3.06 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥699.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="133">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/134/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/thumbnail.webp"
+             data-product-id="134" alt="vivo S1 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="../../product/134/">vivo S1</a>
+        </h3>
+        <p class="product-desc">vivo S1，属于数码电子分类。品牌：Vivo。特色：smartphones、vivo。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 558 · 3.5 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥249.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="134">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/135/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/thumbnail.webp"
+             data-product-id="135" alt="vivo V9 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="../../product/135/">vivo V9</a>
+        </h3>
+        <p class="product-desc">vivo V9，属于数码电子分类。品牌：Vivo。特色：smartphones、vivo。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 595 · 3.6 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥299.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="135">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/136/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/thumbnail.webp"
+             data-product-id="136" alt="vivo X21 商品图片" loading="lazy">
+        <span class="product-badge">API 实拍</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="../../product/136/">vivo X21</a>
+        </h3>
+        <p class="product-desc">vivo X21，属于数码电子分类。品牌：Vivo。特色：smartphones、vivo。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 632 · 4.26 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥499.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="136">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/137/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/sports-accessories/american-football/thumbnail.webp"
+             data-product-id="137" alt="橄榄球 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">运动户外</span>
+        <h3 class="product-name">
+          <a href="../../product/137/">橄榄球</a>
+        </h3>
+        <p class="product-desc">橄榄球，属于运动户外分类。特色：sports equipment、american football。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 669 · 4.91 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥19.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="137">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/138/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/sports-accessories/baseball-ball/thumbnail.webp"
+             data-product-id="138" alt="棒球 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">运动户外</span>
+        <h3 class="product-name">
+          <a href="../../product/138/">棒球</a>
+        </h3>
+        <p class="product-desc">棒球，属于运动户外分类。特色：sports equipment、baseball。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 706 · 2.57 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥8.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="138">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/139/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/sports-accessories/baseball-glove/thumbnail.webp"
+             data-product-id="139" alt="棒球手套 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">运动户外</span>
+        <h3 class="product-name">
+          <a href="../../product/139/">棒球手套</a>
+        </h3>
+        <p class="product-desc">棒球手套，属于运动户外分类。特色：sports equipment、baseball。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 743 · 3.96 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥24.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="139">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/140/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/sports-accessories/basketball/thumbnail.webp"
+             data-product-id="140" alt="篮球 商品图片" loading="lazy">
+        <span class="product-badge">API 实拍</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">运动户外</span>
+        <h3 class="product-name">
+          <a href="../../product/140/">篮球</a>
+        </h3>
+        <p class="product-desc">篮球，属于运动户外分类。特色：sports equipment、basketball。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 780 · 4.66 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥14.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="140">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+  </div>
+
+  <nav class="pagination" aria-label="商品分页">
+    
+      <a class="page-link" href="../../page/6/#products">← 上一页</a>
+    
+
+    
+      
+        <a class="page-link" href="../../#products">1</a>
+      
+    
+      
+        <a class="page-link" href="../../page/2/#products">2</a>
+      
+    
+      
+        <a class="page-link" href="../../page/3/#products">3</a>
+      
+    
+      
+        <a class="page-link" href="../../page/4/#products">4</a>
+      
+    
+      
+        <a class="page-link" href="../../page/5/#products">5</a>
+      
+    
+      
+        <a class="page-link" href="../../page/6/#products">6</a>
+      
+    
+      
+        <span class="page-link active" aria-current="page">7</span>
+      
+    
+      
+        <a class="page-link" href="../../page/8/#products">8</a>
+      
+    
+      
+        <a class="page-link" href="../../page/9/#products">9</a>
+      
+    
+      
+        <a class="page-link" href="../../page/10/#products">10</a>
+      
+    
+
+    
+      <a class="page-link" href="../../page/8/#products">下一页 →</a>
+    
+  </nav>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>AI 驱动的智能导购与商品推荐平台 · 本地演示项目</p>
+      <p class="footer-note">商品数据来自本地 JSON 文件，购物车数据保存在当前会话中。</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>window.STATIC_SITE = true; window.STATIC_BASE = "../../";</script>
+  <script src="../../static/js/app.js"></script>
+  <script src="../../static/js/static-bridge.js"></script>
+  
+</body>
+</html>

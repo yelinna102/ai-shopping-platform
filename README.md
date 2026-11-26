@@ -2,7 +2,7 @@
 
 基础购物网站演示项目，包含 AI 智能导购、智能推荐、分页商品列表、购物车等功能。
 
-商品数据优先通过后端实时调用公开接口 `https://dummyjson.com/products?limit=100` 获取，包含真实商品图片、标题、描述和价格；接口不可用时自动回退到 `data/products.json`。重要字段由后端覆盖为中文，前端 `static/js/app.js` 还带有简单的英文词翻译映射作为兜底。
+商品数据优先通过后端实时调用公开接口 `https://dummyjson.com/products?limit=0` 获取全部 194 件商品，包含真实商品图片、标题、描述和价格；接口不可用时自动回退到 `data/products.json`。重要字段由后端覆盖为中文，前端 `static/js/app.js` 还带有简单的英文词翻译映射作为兜底。
 
 ## 本地运行（Flask 开发版）
 
@@ -21,7 +21,7 @@ python app.py
 python build_static.py
 ```
 
-产物输出到 `docs/`，包含 5 页商品列表、100 个商品详情页、购物车页、404 页，以及静态资源、商品 JSON 数据和占位图。
+产物输出到 `docs/`，包含 10 页商品列表、194 个商品详情页、购物车页、404 页，以及静态资源、商品 JSON 数据和占位图。
 
 静态版本通过 `static/js/static-bridge.js` 在无后端环境下提供等价功能：
 - 购物车：localStorage 持久化，支持数量修改、移除、清空和总价计算

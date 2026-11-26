@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>首页 - AI 智能导购与商品推荐平台</title>
+  <link rel="stylesheet" href="../../static/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../">
+        <span class="brand-mark">AI</span>
+        <span>智能导购平台</span>
+      </a>
+      <nav class="site-nav">
+        <a href="../../" class="nav-link">首页</a>
+        <a href="../../cart/" class="nav-link cart-link">
+          购物车 <span class="cart-badge" id="cart-count">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="hero">
+  <div class="container hero-inner">
+    <div>
+      <span class="eyebrow">精选好物 · 智能推荐</span>
+      <h1>发现适合你的每一件好物</h1>
+      <p>从数码影音到生活好物，我们为你精选高性价比商品。浏览、收藏、加入购物车，一站完成。</p>
+      <a class="btn btn-primary hero-btn" href="#products">开始逛逛</a>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="hero-card card-one">智能推荐</div>
+      <div class="hero-card card-two">精选好价</div>
+      <div class="hero-card card-three">安心购物</div>
+    </div>
+  </div>
+</section>
+
+<section class="container ai-search-section">
+  <div class="ai-search-panel">
+    <div class="ai-search-heading">
+      <span class="ai-icon">✦</span>
+      <div>
+        <h2>AI 智能导购</h2>
+        <p>用一句话描述你的需求，例如“适合跑步的鞋”或“办公用的降噪耳机”</p>
+      </div>
+    </div>
+    <form id="ai-search-form" class="ai-search-form" autocomplete="off">
+      <input id="ai-search-input" type="search" placeholder="试试：适合跑步的鞋" aria-label="AI 智能导购搜索">
+      <button class="btn btn-primary" type="submit">AI 帮我找</button>
+      <button class="btn btn-ghost" type="button" id="ai-search-reset">显示全部</button>
+    </form>
+    <div id="ai-search-info" class="ai-search-info" hidden></div>
+  </div>
+</section>
+
+<section class="container section" id="products">
+  <div class="section-heading">
+    <div>
+      <h2>全部商品</h2>
+      <p class="section-subtitle" id="products-subtitle">共 194 件商品 · 第 9/10 页 · 每页 20 件</p>
+    </div>
+    <a class="btn btn-ghost" href="../../cart/">查看购物车 →</a>
+  </div>
+
+  <div id="ai-results" class="ai-results" hidden></div>
+
+  <div id="products-grid" class="product-grid">
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/161/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/thumbnail.webp"
+             data-product-id="161" alt="三星 Galaxy Tab 白色 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="../../product/161/">三星 Galaxy Tab 白色</a>
+        </h3>
+        <p class="product-desc">三星 Galaxy Tab 白色，属于数码电子分类。品牌：Samsung。特色：electronics、tablets。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 657 · 3.72 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥349.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="161">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/162/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/tops/blue-frock/thumbnail.webp"
+             data-product-id="162" alt="蓝色连衣裙 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="../../product/162/">蓝色连衣裙</a>
+        </h3>
+        <p class="product-desc">蓝色连衣裙，属于服饰穿搭分类。特色：clothing、dresses。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 694 · 4.17 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥29.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="162">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/163/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/tops/girl-summer-dress/thumbnail.webp"
+             data-product-id="163" alt="女童夏季连衣裙 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="../../product/163/">女童夏季连衣裙</a>
+        </h3>
+        <p class="product-desc">女童夏季连衣裙，属于服饰穿搭分类。特色：clothing、girls&#39; dresses。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 731 · 4.77 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥19.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="163">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/164/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/tops/gray-dress/thumbnail.webp"
+             data-product-id="164" alt="灰色连衣裙 商品图片" loading="lazy">
+        <span class="product-badge">API 实拍</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="../../product/164/">灰色连衣裙</a>
+        </h3>
+        <p class="product-desc">灰色连衣裙，属于服饰穿搭分类。特色：clothing、dresses。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 768 · 2.72 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥34.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="164">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/165/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/tops/short-frock/thumbnail.webp"
+             data-product-id="165" alt="短款连衣裙 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="../../product/165/">短款连衣裙</a>
+        </h3>
+        <p class="product-desc">短款连衣裙，属于服饰穿搭分类。特色：clothing、dresses。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 805 · 3.23 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥24.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="165">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/166/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/tops/tartan-dress/thumbnail.webp"
+             data-product-id="166" alt="格纹连衣裙 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="../../product/166/">格纹连衣裙</a>
+        </h3>
+        <p class="product-desc">格纹连衣裙，属于服饰穿搭分类。特色：clothing、dresses。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 842 · 4.05 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥39.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="166">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/167/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/vehicle/300-touring/thumbnail.webp"
+             data-product-id="167" alt="300 Touring 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">汽车用品</span>
+        <h3 class="product-name">
+          <a href="../../product/167/">300 Touring</a>
+        </h3>
+        <p class="product-desc">300 Touring，属于汽车用品分类。品牌：Chrysler。特色：sedans、vehicles。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 879 · 4.05 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥28999.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="167">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/168/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/vehicle/charger-sxt-rwd/thumbnail.webp"
+             data-product-id="168" alt="充电器 SXT 后驱 商品图片" loading="lazy">
+        <span class="product-badge">API 实拍</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">汽车用品</span>
+        <h3 class="product-name">
+          <a href="../../product/168/">充电器 SXT 后驱</a>
+        </h3>
+        <p class="product-desc">充电器 SXT 后驱，属于汽车用品分类。品牌：Dodge。特色：sedans、sports cars、vehicles。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 916 · 2.58 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥32999.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="168">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/169/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/vehicle/dodge-hornet-gt-plus/thumbnail.webp"
+             data-product-id="169" alt="道奇 Hornet GT Plus 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">汽车用品</span>
+        <h3 class="product-name">
+          <a href="../../product/169/">道奇 Hornet GT Plus</a>
+        </h3>
+        <p class="product-desc">道奇 Hornet GT Plus，属于汽车用品分类。品牌：Dodge。特色：hatchbacks、compact cars、vehicles。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 953 · 2.65 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥24999.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="169">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/170/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/vehicle/durango-sxt-rwd/thumbnail.webp"
+             data-product-id="170" alt="Durango SXT 后驱 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">汽车用品</span>
+        <h3 class="product-name">
+          <a href="../../product/170/">Durango SXT 后驱</a>
+        </h3>
+        <p class="product-desc">Durango SXT 后驱，属于汽车用品分类。品牌：Dodge。特色：suvs、vehicles。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 990 · 4.07 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥36999.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="170">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/171/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/vehicle/pacifica-touring/thumbnail.webp"
+             data-product-id="171" alt="Pacifica Touring 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">汽车用品</span>
+        <h3 class="product-name">
+          <a href="../../product/171/">Pacifica Touring</a>
+        </h3>
+        <p class="product-desc">Pacifica Touring，属于汽车用品分类。品牌：Chrysler。特色：minivans、vehicles。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 127 · 3.62 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥31999.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="171">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/172/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/womens-bags/blue-women&#39;s-handbag/thumbnail.webp"
+             data-product-id="172" alt="蓝色女士手提包 商品图片" loading="lazy">
+        <span class="product-badge">API 实拍</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="../../product/172/">蓝色女士手提包</a>
+        </h3>
+        <p class="product-desc">蓝色女士手提包，属于服饰穿搭分类。品牌：Fashionista。特色：fashion accessories、handbags。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 164 · 2.92 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥49.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="172">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/173/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/womens-bags/heshe-women&#39;s-leather-bag/thumbnail.webp"
+             data-product-id="173" alt="Heshe 女士皮包 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="../../product/173/">Heshe 女士皮包</a>
+        </h3>
+        <p class="product-desc">Heshe 女士皮包，属于服饰穿搭分类。品牌：Heshe。特色：fashion accessories、leather bags。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 201 · 4.92 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥129.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="173">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/174/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/thumbnail.webp"
+             data-product-id="174" alt="普拉达女士包 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="../../product/174/">普拉达女士包</a>
+        </h3>
+        <p class="product-desc">普拉达女士包，属于服饰穿搭分类。品牌：Prada。特色：fashion accessories、designer bags。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 238 · 2.71 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥599.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="174">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/175/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/thumbnail.webp"
+             data-product-id="175" alt="白色仿皮双肩包 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="../../product/175/">白色仿皮双肩包</a>
+        </h3>
+        <p class="product-desc">白色仿皮双肩包，属于服饰穿搭分类。品牌：Urban Chic。特色：fashion accessories、backpacks。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 275 · 3.36 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥39.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="175">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/176/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/thumbnail.webp"
+             data-product-id="176" alt="女士黑色手提包 商品图片" loading="lazy">
+        <span class="product-badge">API 实拍</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="../../product/176/">女士黑色手提包</a>
+        </h3>
+        <p class="product-desc">女士黑色手提包，属于服饰穿搭分类。品牌：Elegance Collection。特色：fashion accessories、handbags。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 312 · 2.89 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥59.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="176">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/177/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/womens-dresses/black-women&#39;s-gown/thumbnail.webp"
+             data-product-id="177" alt="女士黑色礼服 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="../../product/177/">女士黑色礼服</a>
+        </h3>
+        <p class="product-desc">女士黑色礼服，属于服饰穿搭分类。特色：clothing、gowns。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 349 · 3.64 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥129.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="177">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/178/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/womens-dresses/corset-leather-with-skirt/thumbnail.webp"
+             data-product-id="178" alt="皮革束腰裙装 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="../../product/178/">皮革束腰裙装</a>
+        </h3>
+        <p class="product-desc">皮革束腰裙装，属于服饰穿搭分类。特色：clothing、corsets、skirts。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 386 · 3.05 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥89.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="178">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/179/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/womens-dresses/corset-with-black-skirt/thumbnail.webp"
+             data-product-id="179" alt="束腰黑裙 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="../../product/179/">束腰黑裙</a>
+        </h3>
+        <p class="product-desc">束腰黑裙，属于服饰穿搭分类。特色：clothing、corsets、skirts。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 423 · 4.52 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥79.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="179">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/180/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/womens-dresses/dress-pea/thumbnail.webp"
+             data-product-id="180" alt="连衣裙 Pea 商品图片" loading="lazy">
+        <span class="product-badge">API 实拍</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="../../product/180/">连衣裙 Pea</a>
+        </h3>
+        <p class="product-desc">连衣裙 Pea，属于服饰穿搭分类。特色：clothing、dresses。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 460 · 4.88 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥49.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="180">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+  </div>
+
+  <nav class="pagination" aria-label="商品分页">
+    
+      <a class="page-link" href="../../page/8/#products">← 上一页</a>
+    
+
+    
+      
+        <a class="page-link" href="../../#products">1</a>
+      
+    
+      
+        <a class="page-link" href="../../page/2/#products">2</a>
+      
+    
+      
+        <a class="page-link" href="../../page/3/#products">3</a>
+      
+    
+      
+        <a class="page-link" href="../../page/4/#products">4</a>
+      
+    
+      
+        <a class="page-link" href="../../page/5/#products">5</a>
+      
+    
+      
+        <a class="page-link" href="../../page/6/#products">6</a>
+      
+    
+      
+        <a class="page-link" href="../../page/7/#products">7</a>
+      
+    
+      
+        <a class="page-link" href="../../page/8/#products">8</a>
+      
+    
+      
+        <span class="page-link active" aria-current="page">9</span>
+      
+    
+      
+        <a class="page-link" href="../../page/10/#products">10</a>
+      
+    
+
+    
+      <a class="page-link" href="../../page/10/#products">下一页 →</a>
+    
+  </nav>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>AI 驱动的智能导购与商品推荐平台 · 本地演示项目</p>
+      <p class="footer-note">商品数据来自本地 JSON 文件，购物车数据保存在当前会话中。</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>window.STATIC_SITE = true; window.STATIC_BASE = "../../";</script>
+  <script src="../../static/js/app.js"></script>
+  <script src="../../static/js/static-bridge.js"></script>
+  
+</body>
+</html>

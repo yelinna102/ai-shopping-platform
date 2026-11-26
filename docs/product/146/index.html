@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>羽毛球 - AI 智能导购与商品推荐平台</title>
+  <link rel="stylesheet" href="../../static/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../">
+        <span class="brand-mark">AI</span>
+        <span>智能导购平台</span>
+      </a>
+      <nav class="site-nav">
+        <a href="../../" class="nav-link">首页</a>
+        <a href="../../cart/" class="nav-link cart-link">
+          购物车 <span class="cart-badge" id="cart-count">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    
+<div class="container section">
+  <nav class="breadcrumb">
+    <a href="../../">首页</a>
+    <span>/</span>
+    <span>运动户外</span>
+    <span>/</span>
+    <span class="breadcrumb-current">羽毛球</span>
+  </nav>
+
+  <div class="detail-layout">
+    <div class="detail-image-wrap">
+      <img class="detail-image" src="https://cdn.dummyjson.com/product-images/sports-accessories/feather-shuttlecock/1.webp"
+           data-product-id="146" alt="羽毛球 商品图片">
+    </div>
+
+    <div class="detail-info">
+      <span class="product-category">运动户外</span>
+      <h1 class="detail-title">羽毛球</h1>
+      <span class="detail-badge">真实商品</span>
+      <p class="detail-price">¥5.99</p>
+      <p class="detail-description">羽毛球，属于运动户外分类。特色：sports equipment、badminton。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+
+      <h2 class="detail-subtitle">商品亮点</h2>
+      <ul class="highlight-list">
+        
+        <li><span class="check-mark">✓</span>sports equipment</li>
+        
+        <li><span class="check-mark">✓</span>badminton</li>
+        
+      </ul>
+
+      <p class="stock-info">库存 <strong>95</strong> 件</p>
+
+      <div class="purchase-row">
+        <div class="quantity-control" aria-label="购买数量">
+          <button type="button" data-qty-change="-1" aria-label="减少数量">−</button>
+          <input id="qty-input" type="number" value="1" min="1" max="95" aria-label="购买数量">
+          <button type="button" data-qty-change="1" aria-label="增加数量">+</button>
+        </div>
+        <button class="btn btn-primary btn-lg" type="button"
+                data-add-to-cart="146" data-use-quantity="true">
+          加入购物车
+        </button>
+      </div>
+
+      <a class="back-link" href="../../">← 返回商品列表</a>
+    </div>
+  </div>
+
+  <section class="recommend-section">
+    <div class="section-heading">
+      <div>
+        <h2>智能推荐</h2>
+        <p class="section-subtitle">根据当前商品分类「运动户外」，为你推荐 3 件同类好物</p>
+      </div>
+    </div>
+    <div class="product-grid">
+      
+      <article class="product-card">
+        <a class="product-image-link" href="../../product/151/">
+          <img class="product-image" src="https://cdn.dummyjson.com/product-images/sports-accessories/tennis-ball/thumbnail.webp"
+               data-product-id="151" alt="网球 商品图片" loading="lazy">
+          <span class="product-badge">真实商品</span>
+        </a>
+        <div class="product-card-body">
+          <span class="product-category">同类推荐 · 运动户外</span>
+          <h3 class="product-name">
+            <a href="../../product/151/">网球</a>
+          </h3>
+          <p class="product-desc">网球，属于运动户外分类。特色：sports equipment、tennis。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+          <div class="product-meta">已售 287 · 4.06 分</div>
+          <div class="product-card-footer">
+            <span class="price">¥6.99</span>
+            <button class="btn btn-primary btn-sm add-to-cart"
+                    type="button" data-add-to-cart="151">加入购物车</button>
+          </div>
+        </div>
+      </article>
+      
+      <article class="product-card">
+        <a class="product-image-link" href="../../product/138/">
+          <img class="product-image" src="https://cdn.dummyjson.com/product-images/sports-accessories/baseball-ball/thumbnail.webp"
+               data-product-id="138" alt="棒球 商品图片" loading="lazy">
+          <span class="product-badge">真实商品</span>
+        </a>
+        <div class="product-card-body">
+          <span class="product-category">同类推荐 · 运动户外</span>
+          <h3 class="product-name">
+            <a href="../../product/138/">棒球</a>
+          </h3>
+          <p class="product-desc">棒球，属于运动户外分类。特色：sports equipment、baseball。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+          <div class="product-meta">已售 706 · 2.57 分</div>
+          <div class="product-card-footer">
+            <span class="price">¥8.99</span>
+            <button class="btn btn-primary btn-sm add-to-cart"
+                    type="button" data-add-to-cart="138">加入购物车</button>
+          </div>
+        </div>
+      </article>
+      
+      <article class="product-card">
+        <a class="product-image-link" href="../../product/148/">
+          <img class="product-image" src="https://cdn.dummyjson.com/product-images/sports-accessories/golf-ball/thumbnail.webp"
+               data-product-id="148" alt="高尔夫球 商品图片" loading="lazy">
+          <span class="product-badge">API 实拍</span>
+        </a>
+        <div class="product-card-body">
+          <span class="product-category">同类推荐 · 运动户外</span>
+          <h3 class="product-name">
+            <a href="../../product/148/">高尔夫球</a>
+          </h3>
+          <p class="product-desc">高尔夫球，属于运动户外分类。特色：sports equipment、golf。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+          <div class="product-meta">已售 176 · 4.3 分</div>
+          <div class="product-card-footer">
+            <span class="price">¥9.99</span>
+            <button class="btn btn-primary btn-sm add-to-cart"
+                    type="button" data-add-to-cart="148">加入购物车</button>
+          </div>
+        </div>
+      </article>
+      
+    </div>
+  </section>
+</div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>AI 驱动的智能导购与商品推荐平台 · 本地演示项目</p>
+      <p class="footer-note">商品数据来自本地 JSON 文件，购物车数据保存在当前会话中。</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>window.STATIC_SITE = true; window.STATIC_BASE = "../../";</script>
+  <script src="../../static/js/app.js"></script>
+  <script src="../../static/js/static-bridge.js"></script>
+  
+</body>
+</html>

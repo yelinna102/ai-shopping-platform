@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>首页 - AI 智能导购与商品推荐平台</title>
+  <link rel="stylesheet" href="../../static/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../">
+        <span class="brand-mark">AI</span>
+        <span>智能导购平台</span>
+      </a>
+      <nav class="site-nav">
+        <a href="../../" class="nav-link">首页</a>
+        <a href="../../cart/" class="nav-link cart-link">
+          购物车 <span class="cart-badge" id="cart-count">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="hero">
+  <div class="container hero-inner">
+    <div>
+      <span class="eyebrow">精选好物 · 智能推荐</span>
+      <h1>发现适合你的每一件好物</h1>
+      <p>从数码影音到生活好物，我们为你精选高性价比商品。浏览、收藏、加入购物车，一站完成。</p>
+      <a class="btn btn-primary hero-btn" href="#products">开始逛逛</a>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="hero-card card-one">智能推荐</div>
+      <div class="hero-card card-two">精选好价</div>
+      <div class="hero-card card-three">安心购物</div>
+    </div>
+  </div>
+</section>
+
+<section class="container ai-search-section">
+  <div class="ai-search-panel">
+    <div class="ai-search-heading">
+      <span class="ai-icon">✦</span>
+      <div>
+        <h2>AI 智能导购</h2>
+        <p>用一句话描述你的需求，例如“适合跑步的鞋”或“办公用的降噪耳机”</p>
+      </div>
+    </div>
+    <form id="ai-search-form" class="ai-search-form" autocomplete="off">
+      <input id="ai-search-input" type="search" placeholder="试试：适合跑步的鞋" aria-label="AI 智能导购搜索">
+      <button class="btn btn-primary" type="submit">AI 帮我找</button>
+      <button class="btn btn-ghost" type="button" id="ai-search-reset">显示全部</button>
+    </form>
+    <div id="ai-search-info" class="ai-search-info" hidden></div>
+  </div>
+</section>
+
+<section class="container section" id="products">
+  <div class="section-heading">
+    <div>
+      <h2>全部商品</h2>
+      <p class="section-subtitle" id="products-subtitle">共 194 件商品 · 第 8/10 页 · 每页 20 件</p>
+    </div>
+    <a class="btn btn-ghost" href="../../cart/">查看购物车 →</a>
+  </div>
+
+  <div id="ai-results" class="ai-results" hidden></div>
+
+  <div id="products-grid" class="product-grid">
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/141/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/sports-accessories/basketball-rim/thumbnail.webp"
+             data-product-id="141" alt="篮球框 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">运动户外</span>
+        <h3 class="product-name">
+          <a href="../../product/141/">篮球框</a>
+        </h3>
+        <p class="product-desc">篮球框，属于运动户外分类。特色：sports equipment、basketball。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 817 · 4.6 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥39.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="141">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/142/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/sports-accessories/cricket-ball/thumbnail.webp"
+             data-product-id="142" alt="板球 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">运动户外</span>
+        <h3 class="product-name">
+          <a href="../../product/142/">板球</a>
+        </h3>
+        <p class="product-desc">板球，属于运动户外分类。特色：sports equipment、cricket。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 854 · 3.53 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥12.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="142">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/143/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/sports-accessories/cricket-bat/thumbnail.webp"
+             data-product-id="143" alt="板球球棒 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">运动户外</span>
+        <h3 class="product-name">
+          <a href="../../product/143/">板球球棒</a>
+        </h3>
+        <p class="product-desc">板球球棒，属于运动户外分类。特色：sports equipment、cricket。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 891 · 3.17 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥29.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="143">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/144/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/sports-accessories/cricket-helmet/thumbnail.webp"
+             data-product-id="144" alt="板球头盔 商品图片" loading="lazy">
+        <span class="product-badge">API 实拍</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">运动户外</span>
+        <h3 class="product-name">
+          <a href="../../product/144/">板球头盔</a>
+        </h3>
+        <p class="product-desc">板球头盔，属于运动户外分类。特色：sports equipment、cricket。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 928 · 4.69 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥44.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="144">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/145/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/sports-accessories/cricket-wicket/thumbnail.webp"
+             data-product-id="145" alt="板球门柱 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">运动户外</span>
+        <h3 class="product-name">
+          <a href="../../product/145/">板球门柱</a>
+        </h3>
+        <p class="product-desc">板球门柱，属于运动户外分类。特色：sports equipment、cricket。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 965 · 4.73 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥29.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="145">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/146/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/sports-accessories/feather-shuttlecock/thumbnail.webp"
+             data-product-id="146" alt="羽毛球 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">运动户外</span>
+        <h3 class="product-name">
+          <a href="../../product/146/">羽毛球</a>
+        </h3>
+        <p class="product-desc">羽毛球，属于运动户外分类。特色：sports equipment、badminton。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 102 · 2.85 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥5.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="146">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/147/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/sports-accessories/football/thumbnail.webp"
+             data-product-id="147" alt="橄榄球 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">运动户外</span>
+        <h3 class="product-name">
+          <a href="../../product/147/">橄榄球</a>
+        </h3>
+        <p class="product-desc">橄榄球，属于运动户外分类。特色：sports equipment、football。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 139 · 3.28 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥17.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="147">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/148/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/sports-accessories/golf-ball/thumbnail.webp"
+             data-product-id="148" alt="高尔夫球 商品图片" loading="lazy">
+        <span class="product-badge">API 实拍</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">运动户外</span>
+        <h3 class="product-name">
+          <a href="../../product/148/">高尔夫球</a>
+        </h3>
+        <p class="product-desc">高尔夫球，属于运动户外分类。特色：sports equipment、golf。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 176 · 4.3 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥9.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="148">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/149/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/sports-accessories/iron-golf/thumbnail.webp"
+             data-product-id="149" alt="高尔夫铁杆 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">运动户外</span>
+        <h3 class="product-name">
+          <a href="../../product/149/">高尔夫铁杆</a>
+        </h3>
+        <p class="product-desc">高尔夫铁杆，属于运动户外分类。特色：sports equipment、golf。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 213 · 4.41 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥49.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="149">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/150/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/sports-accessories/metal-baseball-bat/thumbnail.webp"
+             data-product-id="150" alt="金属棒球棒 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">运动户外</span>
+        <h3 class="product-name">
+          <a href="../../product/150/">金属棒球棒</a>
+        </h3>
+        <p class="product-desc">金属棒球棒，属于运动户外分类。特色：sports equipment、baseball。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 250 · 4.66 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥29.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="150">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/151/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/sports-accessories/tennis-ball/thumbnail.webp"
+             data-product-id="151" alt="网球 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">运动户外</span>
+        <h3 class="product-name">
+          <a href="../../product/151/">网球</a>
+        </h3>
+        <p class="product-desc">网球，属于运动户外分类。特色：sports equipment、tennis。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 287 · 4.06 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥6.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="151">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/152/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/sports-accessories/tennis-racket/thumbnail.webp"
+             data-product-id="152" alt="网球拍 商品图片" loading="lazy">
+        <span class="product-badge">API 实拍</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">运动户外</span>
+        <h3 class="product-name">
+          <a href="../../product/152/">网球拍</a>
+        </h3>
+        <p class="product-desc">网球拍，属于运动户外分类。特色：sports equipment、tennis。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 324 · 4.03 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥49.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="152">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/153/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/sports-accessories/volleyball/thumbnail.webp"
+             data-product-id="153" alt="排球 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">运动户外</span>
+        <h3 class="product-name">
+          <a href="../../product/153/">排球</a>
+        </h3>
+        <p class="product-desc">排球，属于运动户外分类。特色：sports equipment、volleyball。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 361 · 3.84 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥11.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="153">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/154/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/thumbnail.webp"
+             data-product-id="154" alt="黑色太阳镜 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="../../product/154/">黑色太阳镜</a>
+        </h3>
+        <p class="product-desc">黑色太阳镜，属于服饰穿搭分类。品牌：Fashion Shades。特色：eyewear、sunglasses。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 398 · 4.41 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥29.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="154">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/155/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/thumbnail.webp"
+             data-product-id="155" alt="经典太阳镜 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="../../product/155/">经典太阳镜</a>
+        </h3>
+        <p class="product-desc">经典太阳镜，属于服饰穿搭分类。品牌：Fashion Shades。特色：eyewear、sunglasses。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 435 · 3.86 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥24.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="155">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/156/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/thumbnail.webp"
+             data-product-id="156" alt="绿黑太阳镜 商品图片" loading="lazy">
+        <span class="product-badge">API 实拍</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="../../product/156/">绿黑太阳镜</a>
+        </h3>
+        <p class="product-desc">绿黑太阳镜，属于服饰穿搭分类。品牌：Fashion Shades。特色：eyewear、sunglasses。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 472 · 4.55 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥34.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="156">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/157/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/sunglasses/party-glasses/thumbnail.webp"
+             data-product-id="157" alt="派对眼镜 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="../../product/157/">派对眼镜</a>
+        </h3>
+        <p class="product-desc">派对眼镜，属于服饰穿搭分类。品牌：Fashion Fun。特色：eyewear、party glasses。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 509 · 2.79 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥19.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="157">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/158/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/thumbnail.webp"
+             data-product-id="158" alt="太阳镜 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="../../product/158/">太阳镜</a>
+        </h3>
+        <p class="product-desc">太阳镜，属于服饰穿搭分类。品牌：Fashion Shades。特色：eyewear、sunglasses。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 546 · 3.02 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥22.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="158">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/159/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/thumbnail.webp"
+             data-product-id="159" alt="iPad mini 2021 星光色 商品图片" loading="lazy">
+        <span class="product-badge">真实商品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="../../product/159/">iPad mini 2021 星光色</a>
+        </h3>
+        <p class="product-desc">iPad mini 2021 星光色，属于数码电子分类。品牌：Apple。特色：electronics、tablets。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 583 · 3.18 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥499.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="159">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="../../product/160/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/thumbnail.webp"
+             data-product-id="160" alt="三星 Galaxy Tab S8+ 灰色 商品图片" loading="lazy">
+        <span class="product-badge">API 实拍</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="../../product/160/">三星 Galaxy Tab S8+ 灰色</a>
+        </h3>
+        <p class="product-desc">三星 Galaxy Tab S8+ 灰色，属于数码电子分类。品牌：Samsung。特色：electronics、tablets。商品信息与图片来自 DummyJSON 公开电商接口。</p>
+        <div class="product-meta">已售 620 · 4.68 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥599.99</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="160">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+  </div>
+
+  <nav class="pagination" aria-label="商品分页">
+    
+      <a class="page-link" href="../../page/7/#products">← 上一页</a>
+    
+
+    
+      
+        <a class="page-link" href="../../#products">1</a>
+      
+    
+      
+        <a class="page-link" href="../../page/2/#products">2</a>
+      
+    
+      
+        <a class="page-link" href="../../page/3/#products">3</a>
+      
+    
+      
+        <a class="page-link" href="../../page/4/#products">4</a>
+      
+    
+      
+        <a class="page-link" href="../../page/5/#products">5</a>
+      
+    
+      
+        <a class="page-link" href="../../page/6/#products">6</a>
+      
+    
+      
+        <a class="page-link" href="../../page/7/#products">7</a>
+      
+    
+      
+        <span class="page-link active" aria-current="page">8</span>
+      
+    
+      
+        <a class="page-link" href="../../page/9/#products">9</a>
+      
+    
+      
+        <a class="page-link" href="../../page/10/#products">10</a>
+      
+    
+
+    
+      <a class="page-link" href="../../page/9/#products">下一页 →</a>
+    
+  </nav>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>AI 驱动的智能导购与商品推荐平台 · 本地演示项目</p>
+      <p class="footer-note">商品数据来自本地 JSON 文件，购物车数据保存在当前会话中。</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>window.STATIC_SITE = true; window.STATIC_BASE = "../../";</script>
+  <script src="../../static/js/app.js"></script>
+  <script src="../../static/js/static-bridge.js"></script>
+  
+</body>
+</html>
