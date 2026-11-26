@@ -179,7 +179,10 @@ def build():
     # 静态资源与数据
     shutil.copytree(ROOT / "static", OUT / "static", dirs_exist_ok=True)
     (OUT / "data").mkdir(exist_ok=True)
-    shutil.copy2(ROOT / "data" / "products.json", OUT / "data" / "products.json")
+    # 写出当前实际使用的数据源（可能是 API 实时数据），保持与预渲染页面一致。
+    (OUT / "data" / "products.json").write_text(
+        json.dumps(products, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
     (OUT / "placeholder").mkdir(exist_ok=True)
     (OUT / "placeholder" / "default.svg").write_text(placeholder_svg(), encoding="utf-8")
     for product in products:

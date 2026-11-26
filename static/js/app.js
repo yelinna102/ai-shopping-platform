@@ -16,6 +16,53 @@ function productUrl(id) {
     : `/product/${encoded}`;
 }
 
+// 简单英文词映射：后端已生成中文，这里兜底处理 API 原文中残留的英文。
+const CN_WORD_MAP = {
+  apple: "苹果", nike: "耐克", puma: "彪马", chanel: "香奈儿", dior: "迪奥",
+  gucci: "古驰", huawei: "华为", lenovo: "联想", asus: "华硕", dell: "戴尔",
+  rolex: "劳力士", longines: "浪琴", amazon: "亚马逊", calvin: "卡尔文",
+  klein: "克莱恩", red: "红色", black: "黑色", green: "绿色", yellow: "黄色",
+  blue: "蓝色", white: "白色", brown: "棕色", silver: "银色", wooden: "木质",
+  leather: "皮革", steel: "钢制", bamboo: "竹制", glass: "玻璃", electric: "电动",
+  sports: "运动", men: "男士", man: "男士", women: "女士", watch: "手表",
+  shirt: "衬衫", tshirt: "T 恤", shoes: "鞋", sneakers: "运动鞋",
+  trainers: "训练鞋", laptop: "笔记本电脑", phone: "手机", mascara: "睫毛膏",
+  lipstick: "口红", powder: "粉", cream: "面霜", lotion: "乳液", serum: "精华",
+  milk: "牛奶", juice: "果汁", water: "饮用水", coffee: "咖啡", rice: "大米",
+  honey: "蜂蜜", oil: "油", meat: "肉类", chicken: "鸡肉", beef: "牛肉",
+  fish: "鱼肉", strawberry: "草莓", kiwi: "猕猴桃", lemon: "柠檬",
+  potatoes: "土豆", onions: "洋葱", mug: "马克杯", cup: "杯子", plate: "盘子",
+  bowl: "碗", spoon: "勺子", fork: "叉子", knife: "刀", pan: "平底锅",
+  pot: "锅", tray: "托盘", chair: "椅子", bed: "床", sofa: "沙发",
+  table: "桌子", lamp: "灯", mirror: "镜子", plant: "植物", frame: "相框",
+  box: "盒", bag: "包", case: "保护壳", charger: "充电器", cable: "数据线",
+  earbuds: "耳机", headphones: "耳机", speaker: "音箱", blender: "搅拌机",
+  whisk: "打蛋器", spatula: "锅铲", wok: "炒锅", stove: "炉灶",
+};
+
+function translateEnglish(text) {
+  return String(text).replace(/[A-Za-z][A-Za-z'&-]*/g, (word) => {
+    return CN_WORD_MAP[word.toLowerCase()] || word;
+  });
+}
+
+function translateTextNodes(node) {
+  if (node.nodeType === Node.TEXT_NODE) {
+    const next = translateEnglish(node.nodeValue);
+    if (next !== node.nodeValue) node.nodeValue = next;
+    return;
+  }
+  Array.from(node.childNodes || []).forEach(translateTextNodes);
+}
+
+function applyCnTranslations(root = document) {
+  const selectors = [
+    ".product-name", ".product-desc", ".product-category", ".cart-item-name",
+    ".cart-item-desc", ".product-description", ".ai-result-summary",
+  ];
+  root.querySelectorAll(selectors).forEach(translateTextNodes);
+}
+
 async function api(url, options = {}) {
   // 纯静态环境（GitHub Pages）没有后端 API，交给静态适配层处理
   if (window.STATIC_SITE && typeof window.staticApi === "function") {
@@ -122,6 +169,7 @@ function renderCart(data) {
       <div class="cart-item-total">¥${formatPrice(item.line_total)}</div>
     </div>
   `).join("");
+  applyCnTranslations(container);
 
   $("#subtotal").textContent = formatPrice(data.total);
   $("#total").textContent = formatPrice(data.total);
@@ -191,6 +239,7 @@ function drawAiResults() {
       ? '<button class="btn btn-ghost ai-more" type="button">显示更多（每次 20 件）</button>'
       : ""}
   `;
+  applyCnTranslations(results);
   const more = results.querySelector(".ai-more");
   if (more) {
     more.addEventListener("click", () => {
@@ -361,4 +410,6 @@ document.addEventListener("DOMContentLoaded", () => {
       showToast("演示项目：结算功能暂未接入支付");
     });
   }
+
+  applyCnTranslations(document);
 });

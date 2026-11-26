@@ -1,9 +1,9 @@
 """AI 驱动的智能导购与商品推荐平台 - Flask 后端。
 
-商品数据来自 data/products.json，购物车数据保存在 Flask session 中。
+商品数据优先来自 DummyJSON 公开 API，失败时回退 data/products.json。
+购物车数据保存在 Flask session 中。
 """
 
-import json
 import os
 from pathlib import Path
 
@@ -19,20 +19,13 @@ from flask import (
 from markupsafe import escape
 
 from ai_service import recommend_similar, semantic_search
+from product_service import catalog_status, load_products
 
-BASE_DIR = Path(__file__).resolve().parent
-PRODUCTS_FILE = BASE_DIR / "data" / "products.json"
 PRODUCTS_PER_PAGE = 20
 
 app = Flask(__name__)
 # 本地演示用固定密钥；部署到生产环境时请通过环境变量设置随机密钥。
 app.secret_key = os.environ.get("SHOP_SECRET_KEY", "local-shopping-demo-secret-key")
-
-
-def load_products():
-    """从本地 JSON 文件读取商品数据。"""
-    with PRODUCTS_FILE.open("r", encoding="utf-8") as fp:
-        return json.load(fp)
 
 
 def find_product(product_id):
@@ -171,6 +164,11 @@ def placeholder(product_id):
 @app.get("/api/products")
 def api_products():
     return jsonify(load_products())
+
+
+@app.get("/api/catalog/status")
+def api_catalog_status():
+    return jsonify(catalog_status())
 
 
 @app.get("/api/products/<product_id>")
