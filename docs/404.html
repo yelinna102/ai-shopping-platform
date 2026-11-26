@@ -4,18 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>页面未找到 - AI 智能导购与商品推荐平台</title>
-  <link rel="stylesheet" href="/static/css/style.css">
+  <link rel="stylesheet" href="static/css/style.css">
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="/">
+      <a class="brand" href="./">
         <span class="brand-mark">AI</span>
         <span>智能导购平台</span>
       </a>
       <nav class="site-nav">
-        <a href="/" class="nav-link">首页</a>
-        <a href="/cart/" class="nav-link cart-link">
+        <a href="./" class="nav-link">首页</a>
+        <a href="cart/" class="nav-link cart-link">
           购物车 <span class="cart-badge" id="cart-count">0</span>
         </a>
       </nav>
@@ -28,7 +28,7 @@
   <div class="empty-icon">🔍</div>
   <h1>404 · 页面未找到</h1>
   <p>你要找的页面或商品不存在。</p>
-  <a class="btn btn-primary" href="/">返回首页</a>
+  <a class="btn btn-primary" href="./">返回首页</a>
 </div>
 
   </main>
@@ -42,9 +42,9 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script>window.STATIC_SITE = true;</script>
-  <script src="/static/js/app.js"></script>
-  <script src="/static/js/static-bridge.js"></script>
+  <script>window.STATIC_SITE = true; window.STATIC_BASE = "";</script>
+  <script src="static/js/app.js"></script>
+  <script src="static/js/static-bridge.js"></script>
   
 </body>
 </html>

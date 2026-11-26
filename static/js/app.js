@@ -2,6 +2,20 @@
 
 const $ = (selector) => document.querySelector(selector);
 
+// 静态站点位于仓库子路径时，站内资源与链接必须使用相对路径。
+function staticPath(path) {
+  const clean = String(path).replace(/^\/+/, "");
+  if (window.STATIC_SITE) return `${window.STATIC_BASE || ""}${clean}`;
+  return `/${clean}`;
+}
+
+function productUrl(id) {
+  const encoded = encodeURIComponent(id);
+  return window.STATIC_SITE
+    ? `${window.STATIC_BASE || ""}product/${encoded}/`
+    : `/product/${encoded}`;
+}
+
 async function api(url, options = {}) {
   // 纯静态环境（GitHub Pages）没有后端 API，交给静态适配层处理
   if (window.STATIC_SITE && typeof window.staticApi === "function") {
@@ -145,14 +159,14 @@ const AI_PAGE_SIZE = 20;
 function aiResultCard(item) {
   return `
     <article class="product-card">
-      <a class="product-image-link" href="/product/${encodeURIComponent(item.id)}">
+      <a class="product-image-link" href="${productUrl(item.id)}">
         <img class="product-image" src="${escapeHtml(item.image)}"
              data-product-id="${escapeHtml(item.id)}" alt="${escapeHtml(item.name)} 商品图片" loading="lazy">
       </a>
       <div class="product-card-body">
         <span class="product-category">匹配度 ${item.score} · ${escapeHtml(item.reason)}</span>
         <h3 class="product-name">
-          <a href="/product/${encodeURIComponent(item.id)}">${escapeHtml(item.name)}</a>
+          <a href="${productUrl(item.id)}">${escapeHtml(item.name)}</a>
         </h3>
         <p class="product-desc">${escapeHtml(item.description)}</p>
         <div class="product-meta">已售 ${item.sales} · ${item.rating} 分</div>
@@ -246,7 +260,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const productId = img.dataset.productId;
     if (!productId) return;
     img.dataset.fallbackApplied = "1";
-    img.src = `/placeholder/${encodeURIComponent(productId)}.svg`;
+    img.src = staticPath(`placeholder/${encodeURIComponent(productId)}.svg`);
   }, true);
 
   const subtitle = $("#products-subtitle");

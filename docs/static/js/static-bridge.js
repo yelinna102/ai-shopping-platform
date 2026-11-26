@@ -4,7 +4,7 @@
   "use strict";
 
   const CART_KEY = "shopping_cart_static";
-  const PRODUCTS_URL = "/data/products.json";
+  const PRODUCTS_URL = `${window.STATIC_BASE || ""}data/products.json`;
 
   let productsCache = null;
   async function getProducts() {

@@ -10,6 +10,7 @@ localStorage 购物车 + 本地语义搜索，功能与 Flask 版本保持一致
 """
 
 import json
+import re
 import shutil
 from pathlib import Path
 
@@ -21,44 +22,69 @@ ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "docs"
 
 
+# 当前页面相对于 docs/ 根目录的深度前缀，例如 ""、".."、"../.."。
+# GitHub Pages 项目站点带仓库名子路径，根路径 /static/... 会指向错误位置，
+# 因此所有站内链接都按页面深度生成相对路径。
+_CURRENT_PREFIX = ""
+
+
+def _prefix_for(relative_path):
+    depth = len(Path(relative_path).parts) - 1
+    return "/".join([".."] * depth)
+
+
+def _href(path):
+    path = str(path).lstrip("/")
+    if _CURRENT_PREFIX:
+        return f"{_CURRENT_PREFIX}/{path}" if path else f"{_CURRENT_PREFIX}/"
+    return path if path else "./"
+
+
 def static_url_for(endpoint, **values):
-    """把 Flask 的 url_for 替换为静态站点路径。"""
+    """把 Flask 的 url_for 替换为相对静态站点路径。"""
     if endpoint == "static":
-        return "/static/" + str(values.get("filename", "")).lstrip("/")
+        return _href("static/" + str(values.get("filename", "")).lstrip("/"))
     if endpoint == "index":
         page = values.get("page", 1)
-        return "/" if not page or page == 1 else f"/page/{page}/"
+        return _href("" if not page or page == 1 else f"page/{page}/")
     if endpoint == "product_detail":
-        return f"/product/{values.get('product_id')}/"
+        return _href(f"product/{values.get('product_id')}/")
     if endpoint == "cart_page":
-        return "/cart/"
+        return _href("cart/")
     if endpoint == "placeholder":
-        return f"/placeholder/{values.get('product_id')}.svg"
-    return "/"
+        return _href(f"placeholder/{values.get('product_id')}.svg")
+    return _href("")
 
 
-def inject_static_flag(html):
-    """注入标记与静态适配层，让前端在无后端时也能工作。"""
-    tag = '<script src="/static/js/app.js"></script>'
-    replacement = (
-        '<script>window.STATIC_SITE = true;</script>\n  '
-        + tag
-        + '\n  <script src="/static/js/static-bridge.js"></script>'
-    )
-    if tag not in html:
+def inject_static_flag(html, prefix):
+    """注入静态标记、基础路径与适配层，让前端在无后端时也能工作。"""
+    app_script = re.search(r'<script[^>]*src="([^"]*js/app\.js)"[^>]*></script>', html)
+    if not app_script:
         raise RuntimeError("模板中未找到 app.js 脚本标签，无法注入静态标记")
-    return html.replace(tag, replacement, 1)
+    base = f"{prefix}/" if prefix else ""
+    replacement = (
+        '<script>window.STATIC_SITE = true; '
+        f'window.STATIC_BASE = "{base}";</script>\n  '
+        + app_script.group(0)
+        + f'\n  <script src="{base}static/js/static-bridge.js"></script>'
+    )
+    return html.replace(app_script.group(0), replacement, 1)
 
 
 def write_page(relative_path, html):
     target = OUT / relative_path
     target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(inject_static_flag(html), encoding="utf-8")
+    target.write_text(
+        inject_static_flag(html, _prefix_for(relative_path)), encoding="utf-8"
+    )
 
 
-def render(template, **context):
+def render_at(relative_path, template, **context):
+    global _CURRENT_PREFIX
+    _CURRENT_PREFIX = _prefix_for(relative_path)
     with app.test_request_context("/"):
-        return render_template(template, **context)
+        html = render_template(template, **context)
+    write_page(relative_path, html)
 
 
 def placeholder_svg(product=None):
@@ -112,8 +138,8 @@ def clean_output():
 
 
 def build():
-    clean_output()
-    OUT.mkdir(parents=True)
+    # 直接覆盖生成，不清理旧目录：避免在某些环境触发批量删除限制。
+    OUT.mkdir(parents=True, exist_ok=True)
 
     products = load_products()
     total_pages = max(1, (len(products) + PRODUCTS_PER_PAGE - 1) // PRODUCTS_PER_PAGE)
@@ -124,7 +150,9 @@ def build():
         # 首页分页
         for page in range(1, total_pages + 1):
             start = (page - 1) * PRODUCTS_PER_PAGE
-            html = render(
+            relative_path = "index.html" if page == 1 else f"page/{page}/index.html"
+            render_at(
+                relative_path,
                 "index.html",
                 products=products[start:start + PRODUCTS_PER_PAGE],
                 page=page,
@@ -132,25 +160,24 @@ def build():
                 total_count=len(products),
                 per_page=PRODUCTS_PER_PAGE,
             )
-            write_page("index.html" if page == 1 else f"page/{page}/index.html", html)
 
         # 商品详情页
         for product in products:
-            html = render(
+            render_at(
+                f"product/{product['id']}/index.html",
                 "product.html",
                 product=product,
                 recommendations=recommend_similar(product, products),
             )
-            write_page(f"product/{product['id']}/index.html", html)
 
         # 购物车页与 404 页
-        write_page("cart/index.html", render("cart.html"))
-        write_page("404.html", render("404.html"))
+        render_at("cart/index.html", "cart.html")
+        render_at("404.html", "404.html")
     finally:
         app.jinja_env.globals["url_for"] = original_url_for
 
     # 静态资源与数据
-    shutil.copytree(ROOT / "static", OUT / "static")
+    shutil.copytree(ROOT / "static", OUT / "static", dirs_exist_ok=True)
     (OUT / "data").mkdir(exist_ok=True)
     shutil.copy2(ROOT / "data" / "products.json", OUT / "data" / "products.json")
     (OUT / "placeholder").mkdir(exist_ok=True)
