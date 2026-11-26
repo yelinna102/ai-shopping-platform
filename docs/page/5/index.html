@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>首页 - AI 智能导购与商品推荐平台</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark">AI</span>
+        <span>智能导购平台</span>
+      </a>
+      <nav class="site-nav">
+        <a href="/" class="nav-link">首页</a>
+        <a href="/cart/" class="nav-link cart-link">
+          购物车 <span class="cart-badge" id="cart-count">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="hero">
+  <div class="container hero-inner">
+    <div>
+      <span class="eyebrow">精选好物 · 智能推荐</span>
+      <h1>发现适合你的每一件好物</h1>
+      <p>从数码影音到生活好物，我们为你精选高性价比商品。浏览、收藏、加入购物车，一站完成。</p>
+      <a class="btn btn-primary hero-btn" href="#products">开始逛逛</a>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="hero-card card-one">智能推荐</div>
+      <div class="hero-card card-two">精选好价</div>
+      <div class="hero-card card-three">安心购物</div>
+    </div>
+  </div>
+</section>
+
+<section class="container ai-search-section">
+  <div class="ai-search-panel">
+    <div class="ai-search-heading">
+      <span class="ai-icon">✦</span>
+      <div>
+        <h2>AI 智能导购</h2>
+        <p>用一句话描述你的需求，例如“适合跑步的鞋”或“办公用的降噪耳机”</p>
+      </div>
+    </div>
+    <form id="ai-search-form" class="ai-search-form" autocomplete="off">
+      <input id="ai-search-input" type="search" placeholder="试试：适合跑步的鞋" aria-label="AI 智能导购搜索">
+      <button class="btn btn-primary" type="submit">AI 帮我找</button>
+      <button class="btn btn-ghost" type="button" id="ai-search-reset">显示全部</button>
+    </form>
+    <div id="ai-search-info" class="ai-search-info" hidden></div>
+  </div>
+</section>
+
+<section class="container section" id="products">
+  <div class="section-heading">
+    <div>
+      <h2>全部商品</h2>
+      <p class="section-subtitle" id="products-subtitle">共 100 件商品 · 第 5/5 页 · 每页 20 件</p>
+    </div>
+    <a class="btn btn-ghost" href="/cart/">查看购物车 →</a>
+  </div>
+
+  <div id="ai-results" class="ai-results" hidden></div>
+
+  <div id="products-grid" class="product-grid">
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p081/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/beauty/red-lipstick/thumbnail.webp?keyword=lipstick&amp;sig=p081"
+             data-product-id="p081" alt="星云 经典口红 Pro 商品图片" loading="lazy">
+        <span class="product-badge">新品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">美妆个护</span>
+        <h3 class="product-name">
+          <a href="/product/p081/">星云 经典口红 Pro</a>
+        </h3>
+        <p class="product-desc">经典口红主打显色持久，配合滋润不干与精致外壳设计，适合日常妆容使用。</p>
+        <div class="product-meta">已售 2397 · 4.8 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥199.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p081">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p082/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/beauty/red-lipstick/1.webp?keyword=lipstick&amp;sig=p082"
+             data-product-id="p082" alt="轻羽 经典口红 Lite 商品图片" loading="lazy">
+        <span class="product-badge">推荐</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">美妆个护</span>
+        <h3 class="product-name">
+          <a href="/product/p082/">轻羽 经典口红 Lite</a>
+        </h3>
+        <p class="product-desc">经典口红主打显色持久，配合滋润不干与精致外壳设计，适合日常妆容使用。</p>
+        <div class="product-meta">已售 2534 · 4.9 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥239.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p082">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p083/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/thumbnail.webp?keyword=lipstick&amp;sig=p083"
+             data-product-id="p083" alt="云感 经典口红 Max 商品图片" loading="lazy">
+        
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">美妆个护</span>
+        <h3 class="product-name">
+          <a href="/product/p083/">云感 经典口红 Max</a>
+        </h3>
+        <p class="product-desc">经典口红主打显色持久，配合滋润不干与精致外壳设计，适合日常妆容使用。</p>
+        <div class="product-meta">已售 2671 · 5.0 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥279.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p083">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p084/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/1.webp?keyword=lipstick&amp;sig=p084"
+             data-product-id="p084" alt="极简 经典口红 Air 商品图片" loading="lazy">
+        <span class="product-badge">热销</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">美妆个护</span>
+        <h3 class="product-name">
+          <a href="/product/p084/">极简 经典口红 Air</a>
+        </h3>
+        <p class="product-desc">经典口红主打显色持久，配合滋润不干与精致外壳设计，适合日常妆容使用。</p>
+        <div class="product-meta">已售 2808 · 4.5 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥279.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p084">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p085/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/thumbnail.webp?keyword=lipstick&amp;sig=p085"
+             data-product-id="p085" alt="悦享 经典口红 2026 商品图片" loading="lazy">
+        <span class="product-badge">新品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">美妆个护</span>
+        <h3 class="product-name">
+          <a href="/product/p085/">悦享 经典口红 2026</a>
+        </h3>
+        <p class="product-desc">经典口红主打显色持久，配合滋润不干与精致外壳设计，适合日常妆容使用。</p>
+        <div class="product-meta">已售 2945 · 4.6 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥319.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p085">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p086/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/fragrances/dior-j&#39;adore/thumbnail.webp?keyword=perfume&amp;sig=p086"
+             data-product-id="p086" alt="极简 香水 Pro 商品图片" loading="lazy">
+        <span class="product-badge">推荐</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">美妆个护</span>
+        <h3 class="product-name">
+          <a href="/product/p086/">极简 香水 Pro</a>
+        </h3>
+        <p class="product-desc">香水主打留香持久，配合前调清新与瓶身精致设计，适合通勤约会使用。</p>
+        <div class="product-meta">已售 3082 · 4.7 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥619.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p086">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p087/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/fragrances/dior-j&#39;adore/1.webp?keyword=perfume&amp;sig=p087"
+             data-product-id="p087" alt="悦享 香水 Lite 商品图片" loading="lazy">
+        
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">美妆个护</span>
+        <h3 class="product-name">
+          <a href="/product/p087/">悦享 香水 Lite</a>
+        </h3>
+        <p class="product-desc">香水主打留香持久，配合前调清新与瓶身精致设计，适合通勤约会使用。</p>
+        <div class="product-meta">已售 3219 · 4.8 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥659.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p087">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p088/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/fragrances/dior-j&#39;adore/2.webp?keyword=perfume&amp;sig=p088"
+             data-product-id="p088" alt="疾风 香水 Max 商品图片" loading="lazy">
+        <span class="product-badge">热销</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">美妆个护</span>
+        <h3 class="product-name">
+          <a href="/product/p088/">疾风 香水 Max</a>
+        </h3>
+        <p class="product-desc">香水主打留香持久，配合前调清新与瓶身精致设计，适合通勤约会使用。</p>
+        <div class="product-meta">已售 3356 · 4.9 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥659.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p088">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p089/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/fragrances/dior-j&#39;adore/3.webp?keyword=perfume&amp;sig=p089"
+             data-product-id="p089" alt="北欧 香水 Air 商品图片" loading="lazy">
+        <span class="product-badge">新品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">美妆个护</span>
+        <h3 class="product-name">
+          <a href="/product/p089/">北欧 香水 Air</a>
+        </h3>
+        <p class="product-desc">香水主打留香持久，配合前调清新与瓶身精致设计，适合通勤约会使用。</p>
+        <div class="product-meta">已售 3493 · 5.0 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥699.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p089">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p090/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/thumbnail.webp?keyword=perfume&amp;sig=p090"
+             data-product-id="p090" alt="静音 香水 2026 商品图片" loading="lazy">
+        <span class="product-badge">推荐</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">美妆个护</span>
+        <h3 class="product-name">
+          <a href="/product/p090/">静音 香水 2026</a>
+        </h3>
+        <p class="product-desc">香水主打留香持久，配合前调清新与瓶身精致设计，适合通勤约会使用。</p>
+        <div class="product-meta">已售 3630 · 4.5 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥739.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p090">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p091/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/thumbnail.webp?keyword=skincare&amp;sig=p091"
+             data-product-id="p091" alt="北欧 保湿护肤品 Pro 商品图片" loading="lazy">
+        
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">美妆个护</span>
+        <h3 class="product-name">
+          <a href="/product/p091/">北欧 保湿护肤品 Pro</a>
+        </h3>
+        <p class="product-desc">保湿护肤品主打深层保湿，配合温和不刺激与清爽吸收设计，适合日常护理使用。</p>
+        <div class="product-meta">已售 3767 · 4.6 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥229.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p091">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p092/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/1.webp?keyword=skincare&amp;sig=p092"
+             data-product-id="p092" alt="静音 保湿护肤品 Lite 商品图片" loading="lazy">
+        <span class="product-badge">热销</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">美妆个护</span>
+        <h3 class="product-name">
+          <a href="/product/p092/">静音 保湿护肤品 Lite</a>
+        </h3>
+        <p class="product-desc">保湿护肤品主打深层保湿，配合温和不刺激与清爽吸收设计，适合日常护理使用。</p>
+        <div class="product-meta">已售 3904 · 4.7 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥229.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p092">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p093/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/2.webp?keyword=skincare&amp;sig=p093"
+             data-product-id="p093" alt="轻享 保湿护肤品 Max 商品图片" loading="lazy">
+        <span class="product-badge">新品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">美妆个护</span>
+        <h3 class="product-name">
+          <a href="/product/p093/">轻享 保湿护肤品 Max</a>
+        </h3>
+        <p class="product-desc">保湿护肤品主打深层保湿，配合温和不刺激与清爽吸收设计，适合日常护理使用。</p>
+        <div class="product-meta">已售 4041 · 4.8 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥269.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p093">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p094/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/3.webp?keyword=skincare&amp;sig=p094"
+             data-product-id="p094" alt="知物 保湿护肤品 Air 商品图片" loading="lazy">
+        <span class="product-badge">推荐</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">美妆个护</span>
+        <h3 class="product-name">
+          <a href="/product/p094/">知物 保湿护肤品 Air</a>
+        </h3>
+        <p class="product-desc">保湿护肤品主打深层保湿，配合温和不刺激与清爽吸收设计，适合日常护理使用。</p>
+        <div class="product-meta">已售 4178 · 4.9 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥309.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p094">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p095/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/skin-care/vaseline-men-body-and-face-lotion/thumbnail.webp?keyword=skincare&amp;sig=p095"
+             data-product-id="p095" alt="锋度 保湿护肤品 2026 商品图片" loading="lazy">
+        
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">美妆个护</span>
+        <h3 class="product-name">
+          <a href="/product/p095/">锋度 保湿护肤品 2026</a>
+        </h3>
+        <p class="product-desc">保湿护肤品主打深层保湿，配合温和不刺激与清爽吸收设计，适合日常护理使用。</p>
+        <div class="product-meta">已售 4315 · 5.0 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥349.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p095">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p096/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/1.webp?keyword=nail%20polish&amp;sig=p096"
+             data-product-id="p096" alt="知物 指甲油 Pro 商品图片" loading="lazy">
+        <span class="product-badge">热销</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">美妆个护</span>
+        <h3 class="product-name">
+          <a href="/product/p096/">知物 指甲油 Pro</a>
+        </h3>
+        <p class="product-desc">指甲油主打色泽饱满，配合快干持久与细致刷头设计，适合美甲DIY使用。</p>
+        <div class="product-meta">已售 4452 · 4.5 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥89.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p096">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p097/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/beauty/powder-canister/thumbnail.webp?keyword=nail%20polish&amp;sig=p097"
+             data-product-id="p097" alt="锋度 指甲油 Lite 商品图片" loading="lazy">
+        <span class="product-badge">新品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">美妆个护</span>
+        <h3 class="product-name">
+          <a href="/product/p097/">锋度 指甲油 Lite</a>
+        </h3>
+        <p class="product-desc">指甲油主打色泽饱满，配合快干持久与细致刷头设计，适合美甲DIY使用。</p>
+        <div class="product-meta">已售 4589 · 4.6 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥129.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p097">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p098/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/beauty/powder-canister/1.webp?keyword=nail%20polish&amp;sig=p098"
+             data-product-id="p098" alt="沐光 指甲油 Max 商品图片" loading="lazy">
+        <span class="product-badge">推荐</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">美妆个护</span>
+        <h3 class="product-name">
+          <a href="/product/p098/">沐光 指甲油 Max</a>
+        </h3>
+        <p class="product-desc">指甲油主打色泽饱满，配合快干持久与细致刷头设计，适合美甲DIY使用。</p>
+        <div class="product-meta">已售 4726 · 4.7 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥169.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p098">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p099/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp?keyword=nail%20polish&amp;sig=p099"
+             data-product-id="p099" alt="悦动 指甲油 Air 商品图片" loading="lazy">
+        
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">美妆个护</span>
+        <h3 class="product-name">
+          <a href="/product/p099/">悦动 指甲油 Air</a>
+        </h3>
+        <p class="product-desc">指甲油主打色泽饱满，配合快干持久与细致刷头设计，适合美甲DIY使用。</p>
+        <div class="product-meta">已售 4863 · 4.8 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥209.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p099">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p100/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/1.webp?keyword=nail%20polish&amp;sig=p100"
+             data-product-id="p100" alt="睿科 指甲油 2026 商品图片" loading="lazy">
+        <span class="product-badge">热销</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">美妆个护</span>
+        <h3 class="product-name">
+          <a href="/product/p100/">睿科 指甲油 2026</a>
+        </h3>
+        <p class="product-desc">指甲油主打色泽饱满，配合快干持久与细致刷头设计，适合美甲DIY使用。</p>
+        <div class="product-meta">已售 5000 · 4.9 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥209.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p100">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+  </div>
+
+  <nav class="pagination" aria-label="商品分页">
+    
+      <a class="page-link" href="/page/4/#products">← 上一页</a>
+    
+
+    
+      
+        <a class="page-link" href="/#products">1</a>
+      
+    
+      
+        <a class="page-link" href="/page/2/#products">2</a>
+      
+    
+      
+        <a class="page-link" href="/page/3/#products">3</a>
+      
+    
+      
+        <a class="page-link" href="/page/4/#products">4</a>
+      
+    
+      
+        <span class="page-link active" aria-current="page">5</span>
+      
+    
+
+    
+      <span class="page-link disabled">下一页 →</span>
+    
+  </nav>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>AI 驱动的智能导购与商品推荐平台 · 本地演示项目</p>
+      <p class="footer-note">商品数据来自本地 JSON 文件，购物车数据保存在当前会话中。</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>window.STATIC_SITE = true;</script>
+  <script src="/static/js/app.js"></script>
+  <script src="/static/js/static-bridge.js"></script>
+  
+</body>
+</html>

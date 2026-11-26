@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480">
+  <rect width="600" height="480" fill="#eef2ff"/>
+  <circle cx="300" cy="210" r="96" fill="#c7d2fe"/>
+  <text x="300" y="232" text-anchor="middle" font-family="sans-serif"
+        font-size="30" fill="#4338ca">商品图片</text>
+  <text x="300" y="330" text-anchor="middle" font-family="sans-serif"
+        font-size="18" fill="#64748b">图片加载失败时的占位图</text>
+</svg>

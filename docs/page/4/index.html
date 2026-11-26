@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>首页 - AI 智能导购与商品推荐平台</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark">AI</span>
+        <span>智能导购平台</span>
+      </a>
+      <nav class="site-nav">
+        <a href="/" class="nav-link">首页</a>
+        <a href="/cart/" class="nav-link cart-link">
+          购物车 <span class="cart-badge" id="cart-count">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="hero">
+  <div class="container hero-inner">
+    <div>
+      <span class="eyebrow">精选好物 · 智能推荐</span>
+      <h1>发现适合你的每一件好物</h1>
+      <p>从数码影音到生活好物，我们为你精选高性价比商品。浏览、收藏、加入购物车，一站完成。</p>
+      <a class="btn btn-primary hero-btn" href="#products">开始逛逛</a>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="hero-card card-one">智能推荐</div>
+      <div class="hero-card card-two">精选好价</div>
+      <div class="hero-card card-three">安心购物</div>
+    </div>
+  </div>
+</section>
+
+<section class="container ai-search-section">
+  <div class="ai-search-panel">
+    <div class="ai-search-heading">
+      <span class="ai-icon">✦</span>
+      <div>
+        <h2>AI 智能导购</h2>
+        <p>用一句话描述你的需求，例如“适合跑步的鞋”或“办公用的降噪耳机”</p>
+      </div>
+    </div>
+    <form id="ai-search-form" class="ai-search-form" autocomplete="off">
+      <input id="ai-search-input" type="search" placeholder="试试：适合跑步的鞋" aria-label="AI 智能导购搜索">
+      <button class="btn btn-primary" type="submit">AI 帮我找</button>
+      <button class="btn btn-ghost" type="button" id="ai-search-reset">显示全部</button>
+    </form>
+    <div id="ai-search-info" class="ai-search-info" hidden></div>
+  </div>
+</section>
+
+<section class="container section" id="products">
+  <div class="section-heading">
+    <div>
+      <h2>全部商品</h2>
+      <p class="section-subtitle" id="products-subtitle">共 100 件商品 · 第 4/5 页 · 每页 20 件</p>
+    </div>
+    <a class="btn btn-ghost" href="/cart/">查看购物车 →</a>
+  </div>
+
+  <div id="ai-results" class="ai-results" hidden></div>
+
+  <div id="products-grid" class="product-grid">
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p061/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/home-decoration/table-lamp/thumbnail.webp?keyword=desk%20lamp&amp;sig=p061"
+             data-product-id="p061" alt="星云 护眼台灯 Pro 商品图片" loading="lazy">
+        <span class="product-badge">新品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">家居生活</span>
+        <h3 class="product-name">
+          <a href="/product/p061/">星云 护眼台灯 Pro</a>
+        </h3>
+        <p class="product-desc">护眼台灯主打无频闪，配合三档色温与灵活灯臂设计，适合阅读学习使用。</p>
+        <div class="product-meta">已售 8657 · 4.6 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥229.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p061">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p062/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/home-decoration/table-lamp/1.webp?keyword=desk%20lamp&amp;sig=p062"
+             data-product-id="p062" alt="轻羽 护眼台灯 Lite 商品图片" loading="lazy">
+        <span class="product-badge">推荐</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">家居生活</span>
+        <h3 class="product-name">
+          <a href="/product/p062/">轻羽 护眼台灯 Lite</a>
+        </h3>
+        <p class="product-desc">护眼台灯主打无频闪，配合三档色温与灵活灯臂设计，适合阅读学习使用。</p>
+        <div class="product-meta">已售 8794 · 4.7 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥269.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p062">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p063/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-lamp-with-iphone/thumbnail.webp?keyword=desk%20lamp&amp;sig=p063"
+             data-product-id="p063" alt="云感 护眼台灯 Max 商品图片" loading="lazy">
+        
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">家居生活</span>
+        <h3 class="product-name">
+          <a href="/product/p063/">云感 护眼台灯 Max</a>
+        </h3>
+        <p class="product-desc">护眼台灯主打无频闪，配合三档色温与灵活灯臂设计，适合阅读学习使用。</p>
+        <div class="product-meta">已售 8931 · 4.8 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥309.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p063">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p064/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-lamp-with-iphone/1.webp?keyword=desk%20lamp&amp;sig=p064"
+             data-product-id="p064" alt="极简 护眼台灯 Air 商品图片" loading="lazy">
+        <span class="product-badge">热销</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">家居生活</span>
+        <h3 class="product-name">
+          <a href="/product/p064/">极简 护眼台灯 Air</a>
+        </h3>
+        <p class="product-desc">护眼台灯主打无频闪，配合三档色温与灵活灯臂设计，适合阅读学习使用。</p>
+        <div class="product-meta">已售 9068 · 4.9 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥309.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p064">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p065/">
+        <img class="product-image" src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=400&amp;h=400&amp;fit=crop&amp;auto=format&amp;q=80&amp;keyword=desk%20lamp&amp;sig=p065"
+             data-product-id="p065" alt="悦享 护眼台灯 2026 商品图片" loading="lazy">
+        <span class="product-badge">新品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">家居生活</span>
+        <h3 class="product-name">
+          <a href="/product/p065/">悦享 护眼台灯 2026</a>
+        </h3>
+        <p class="product-desc">护眼台灯主打无频闪，配合三档色温与灵活灯臂设计，适合阅读学习使用。</p>
+        <div class="product-meta">已售 9205 · 5.0 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥349.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p065">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p066/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/thumbnail.webp?keyword=coffee%20mug&amp;sig=p066"
+             data-product-id="p066" alt="极简 陶瓷马克杯 Pro 商品图片" loading="lazy">
+        <span class="product-badge">推荐</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">家居生活</span>
+        <h3 class="product-name">
+          <a href="/product/p066/">极简 陶瓷马克杯 Pro</a>
+        </h3>
+        <p class="product-desc">陶瓷马克杯主打陶瓷材质，配合手感舒适与易清洗设计，适合办公居家使用。</p>
+        <div class="product-meta">已售 342 · 4.5 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥149.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p066">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p067/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/1.webp?keyword=coffee%20mug&amp;sig=p067"
+             data-product-id="p067" alt="悦享 陶瓷马克杯 Lite 商品图片" loading="lazy">
+        
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">家居生活</span>
+        <h3 class="product-name">
+          <a href="/product/p067/">悦享 陶瓷马克杯 Lite</a>
+        </h3>
+        <p class="product-desc">陶瓷马克杯主打陶瓷材质，配合手感舒适与易清洗设计，适合办公居家使用。</p>
+        <div class="product-meta">已售 479 · 4.6 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥189.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p067">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p068/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/2.webp?keyword=coffee%20mug&amp;sig=p068"
+             data-product-id="p068" alt="疾风 陶瓷马克杯 Max 商品图片" loading="lazy">
+        <span class="product-badge">热销</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">家居生活</span>
+        <h3 class="product-name">
+          <a href="/product/p068/">疾风 陶瓷马克杯 Max</a>
+        </h3>
+        <p class="product-desc">陶瓷马克杯主打陶瓷材质，配合手感舒适与易清洗设计，适合办公居家使用。</p>
+        <div class="product-meta">已售 616 · 4.7 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥189.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p068">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p069/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/kitchen-accessories/mug-tree-stand/thumbnail.webp?keyword=coffee%20mug&amp;sig=p069"
+             data-product-id="p069" alt="北欧 陶瓷马克杯 Air 商品图片" loading="lazy">
+        <span class="product-badge">新品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">家居生活</span>
+        <h3 class="product-name">
+          <a href="/product/p069/">北欧 陶瓷马克杯 Air</a>
+        </h3>
+        <p class="product-desc">陶瓷马克杯主打陶瓷材质，配合手感舒适与易清洗设计，适合办公居家使用。</p>
+        <div class="product-meta">已售 753 · 4.8 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥229.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p069">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p070/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/kitchen-accessories/mug-tree-stand/1.webp?keyword=coffee%20mug&amp;sig=p070"
+             data-product-id="p070" alt="静音 陶瓷马克杯 2026 商品图片" loading="lazy">
+        <span class="product-badge">推荐</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">家居生活</span>
+        <h3 class="product-name">
+          <a href="/product/p070/">静音 陶瓷马克杯 2026</a>
+        </h3>
+        <p class="product-desc">陶瓷马克杯主打陶瓷材质，配合手感舒适与易清洗设计，适合办公居家使用。</p>
+        <div class="product-meta">已售 890 · 4.9 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥269.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p070">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p071/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/thumbnail.webp?keyword=office%20chair&amp;sig=p071"
+             data-product-id="p071" alt="北欧 人体工学椅 Pro 商品图片" loading="lazy">
+        
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">家居生活</span>
+        <h3 class="product-name">
+          <a href="/product/p071/">北欧 人体工学椅 Pro</a>
+        </h3>
+        <p class="product-desc">人体工学椅主打腰托可调，配合透气网布与久坐支撑设计，适合居家办公使用。</p>
+        <div class="product-meta">已售 1027 · 5.0 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥1329.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p071">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p072/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/1.webp?keyword=office%20chair&amp;sig=p072"
+             data-product-id="p072" alt="静音 人体工学椅 Lite 商品图片" loading="lazy">
+        <span class="product-badge">热销</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">家居生活</span>
+        <h3 class="product-name">
+          <a href="/product/p072/">静音 人体工学椅 Lite</a>
+        </h3>
+        <p class="product-desc">人体工学椅主打腰托可调，配合透气网布与久坐支撑设计，适合居家办公使用。</p>
+        <div class="product-meta">已售 1164 · 4.5 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥1329.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p072">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p073/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/2.webp?keyword=office%20chair&amp;sig=p073"
+             data-product-id="p073" alt="轻享 人体工学椅 Max 商品图片" loading="lazy">
+        <span class="product-badge">新品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">家居生活</span>
+        <h3 class="product-name">
+          <a href="/product/p073/">轻享 人体工学椅 Max</a>
+        </h3>
+        <p class="product-desc">人体工学椅主打腰托可调，配合透气网布与久坐支撑设计，适合居家办公使用。</p>
+        <div class="product-meta">已售 1301 · 4.6 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥1369.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p073">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p074/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/3.webp?keyword=office%20chair&amp;sig=p074"
+             data-product-id="p074" alt="知物 人体工学椅 Air 商品图片" loading="lazy">
+        <span class="product-badge">推荐</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">家居生活</span>
+        <h3 class="product-name">
+          <a href="/product/p074/">知物 人体工学椅 Air</a>
+        </h3>
+        <p class="product-desc">人体工学椅主打腰托可调，配合透气网布与久坐支撑设计，适合居家办公使用。</p>
+        <div class="product-meta">已售 1438 · 4.7 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥1409.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p074">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p075/">
+        <img class="product-image" src="https://images.unsplash.com/photo-1592078615290-033ee584e267?w=400&amp;h=400&amp;fit=crop&amp;auto=format&amp;q=80&amp;keyword=office%20chair&amp;sig=p075"
+             data-product-id="p075" alt="锋度 人体工学椅 2026 商品图片" loading="lazy">
+        
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">家居生活</span>
+        <h3 class="product-name">
+          <a href="/product/p075/">锋度 人体工学椅 2026</a>
+        </h3>
+        <p class="product-desc">人体工学椅主打腰托可调，配合透气网布与久坐支撑设计，适合居家办公使用。</p>
+        <div class="product-meta">已售 1575 · 4.8 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥1449.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p075">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p076/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/thumbnail.webp?keyword=potted%20plant&amp;sig=p076"
+             data-product-id="p076" alt="知物 桌面绿植 Pro 商品图片" loading="lazy">
+        <span class="product-badge">热销</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">家居生活</span>
+        <h3 class="product-name">
+          <a href="/product/p076/">知物 桌面绿植 Pro</a>
+        </h3>
+        <p class="product-desc">桌面绿植主打易于养护，配合净化空气与桌面装饰设计，适合桌面装饰使用。</p>
+        <div class="product-meta">已售 1712 · 4.9 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥89.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p076">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p077/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/1.webp?keyword=potted%20plant&amp;sig=p077"
+             data-product-id="p077" alt="锋度 桌面绿植 Lite 商品图片" loading="lazy">
+        <span class="product-badge">新品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">家居生活</span>
+        <h3 class="product-name">
+          <a href="/product/p077/">锋度 桌面绿植 Lite</a>
+        </h3>
+        <p class="product-desc">桌面绿植主打易于养护，配合净化空气与桌面装饰设计，适合桌面装饰使用。</p>
+        <div class="product-meta">已售 1849 · 5.0 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥129.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p077">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p078/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/2.webp?keyword=potted%20plant&amp;sig=p078"
+             data-product-id="p078" alt="沐光 桌面绿植 Max 商品图片" loading="lazy">
+        <span class="product-badge">推荐</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">家居生活</span>
+        <h3 class="product-name">
+          <a href="/product/p078/">沐光 桌面绿植 Max</a>
+        </h3>
+        <p class="product-desc">桌面绿植主打易于养护，配合净化空气与桌面装饰设计，适合桌面装饰使用。</p>
+        <div class="product-meta">已售 1986 · 4.5 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥169.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p078">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p079/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/3.webp?keyword=potted%20plant&amp;sig=p079"
+             data-product-id="p079" alt="悦动 桌面绿植 Air 商品图片" loading="lazy">
+        
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">家居生活</span>
+        <h3 class="product-name">
+          <a href="/product/p079/">悦动 桌面绿植 Air</a>
+        </h3>
+        <p class="product-desc">桌面绿植主打易于养护，配合净化空气与桌面装饰设计，适合桌面装饰使用。</p>
+        <div class="product-meta">已售 2123 · 4.6 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥209.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p079">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p080/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/4.webp?keyword=potted%20plant&amp;sig=p080"
+             data-product-id="p080" alt="睿科 桌面绿植 2026 商品图片" loading="lazy">
+        <span class="product-badge">热销</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">家居生活</span>
+        <h3 class="product-name">
+          <a href="/product/p080/">睿科 桌面绿植 2026</a>
+        </h3>
+        <p class="product-desc">桌面绿植主打易于养护，配合净化空气与桌面装饰设计，适合桌面装饰使用。</p>
+        <div class="product-meta">已售 2260 · 4.7 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥209.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p080">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+  </div>
+
+  <nav class="pagination" aria-label="商品分页">
+    
+      <a class="page-link" href="/page/3/#products">← 上一页</a>
+    
+
+    
+      
+        <a class="page-link" href="/#products">1</a>
+      
+    
+      
+        <a class="page-link" href="/page/2/#products">2</a>
+      
+    
+      
+        <a class="page-link" href="/page/3/#products">3</a>
+      
+    
+      
+        <span class="page-link active" aria-current="page">4</span>
+      
+    
+      
+        <a class="page-link" href="/page/5/#products">5</a>
+      
+    
+
+    
+      <a class="page-link" href="/page/5/#products">下一页 →</a>
+    
+  </nav>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>AI 驱动的智能导购与商品推荐平台 · 本地演示项目</p>
+      <p class="footer-note">商品数据来自本地 JSON 文件，购物车数据保存在当前会话中。</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>window.STATIC_SITE = true;</script>
+  <script src="/static/js/app.js"></script>
+  <script src="/static/js/static-bridge.js"></script>
+  
+</body>
+</html>

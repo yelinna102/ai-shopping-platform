@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>首页 - AI 智能导购与商品推荐平台</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark">AI</span>
+        <span>智能导购平台</span>
+      </a>
+      <nav class="site-nav">
+        <a href="/" class="nav-link">首页</a>
+        <a href="/cart/" class="nav-link cart-link">
+          购物车 <span class="cart-badge" id="cart-count">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="hero">
+  <div class="container hero-inner">
+    <div>
+      <span class="eyebrow">精选好物 · 智能推荐</span>
+      <h1>发现适合你的每一件好物</h1>
+      <p>从数码影音到生活好物，我们为你精选高性价比商品。浏览、收藏、加入购物车，一站完成。</p>
+      <a class="btn btn-primary hero-btn" href="#products">开始逛逛</a>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="hero-card card-one">智能推荐</div>
+      <div class="hero-card card-two">精选好价</div>
+      <div class="hero-card card-three">安心购物</div>
+    </div>
+  </div>
+</section>
+
+<section class="container ai-search-section">
+  <div class="ai-search-panel">
+    <div class="ai-search-heading">
+      <span class="ai-icon">✦</span>
+      <div>
+        <h2>AI 智能导购</h2>
+        <p>用一句话描述你的需求，例如“适合跑步的鞋”或“办公用的降噪耳机”</p>
+      </div>
+    </div>
+    <form id="ai-search-form" class="ai-search-form" autocomplete="off">
+      <input id="ai-search-input" type="search" placeholder="试试：适合跑步的鞋" aria-label="AI 智能导购搜索">
+      <button class="btn btn-primary" type="submit">AI 帮我找</button>
+      <button class="btn btn-ghost" type="button" id="ai-search-reset">显示全部</button>
+    </form>
+    <div id="ai-search-info" class="ai-search-info" hidden></div>
+  </div>
+</section>
+
+<section class="container section" id="products">
+  <div class="section-heading">
+    <div>
+      <h2>全部商品</h2>
+      <p class="section-subtitle" id="products-subtitle">共 100 件商品 · 第 3/5 页 · 每页 20 件</p>
+    </div>
+    <a class="btn btn-ghost" href="/cart/">查看购物车 →</a>
+  </div>
+
+  <div id="ai-results" class="ai-results" hidden></div>
+
+  <div id="products-grid" class="product-grid">
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p041/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/thumbnail.webp?keyword=cotton%20tshirt&amp;sig=p041"
+             data-product-id="p041" alt="星云 纯棉T恤 Pro 商品图片" loading="lazy">
+        <span class="product-badge">新品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="/product/p041/">星云 纯棉T恤 Pro</a>
+        </h3>
+        <p class="product-desc">纯棉T恤主打纯棉亲肤，配合透气吸汗与简约百搭设计，适合日常穿搭使用。</p>
+        <div class="product-meta">已售 5917 · 5.0 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥139.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p041">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p042/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/1.webp?keyword=cotton%20tshirt&amp;sig=p042"
+             data-product-id="p042" alt="轻羽 纯棉T恤 Lite 商品图片" loading="lazy">
+        <span class="product-badge">推荐</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="/product/p042/">轻羽 纯棉T恤 Lite</a>
+        </h3>
+        <p class="product-desc">纯棉T恤主打纯棉亲肤，配合透气吸汗与简约百搭设计，适合日常穿搭使用。</p>
+        <div class="product-meta">已售 6054 · 4.5 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥179.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p042">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p043/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/2.webp?keyword=cotton%20tshirt&amp;sig=p043"
+             data-product-id="p043" alt="云感 纯棉T恤 Max 商品图片" loading="lazy">
+        
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="/product/p043/">云感 纯棉T恤 Max</a>
+        </h3>
+        <p class="product-desc">纯棉T恤主打纯棉亲肤，配合透气吸汗与简约百搭设计，适合日常穿搭使用。</p>
+        <div class="product-meta">已售 6191 · 4.6 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥219.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p043">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p044/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/3.webp?keyword=cotton%20tshirt&amp;sig=p044"
+             data-product-id="p044" alt="极简 纯棉T恤 Air 商品图片" loading="lazy">
+        <span class="product-badge">热销</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="/product/p044/">极简 纯棉T恤 Air</a>
+        </h3>
+        <p class="product-desc">纯棉T恤主打纯棉亲肤，配合透气吸汗与简约百搭设计，适合日常穿搭使用。</p>
+        <div class="product-meta">已售 6328 · 4.7 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥219.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p044">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p045/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/4.webp?keyword=cotton%20tshirt&amp;sig=p045"
+             data-product-id="p045" alt="悦享 纯棉T恤 2026 商品图片" loading="lazy">
+        <span class="product-badge">新品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="/product/p045/">悦享 纯棉T恤 2026</a>
+        </h3>
+        <p class="product-desc">纯棉T恤主打纯棉亲肤，配合透气吸汗与简约百搭设计，适合日常穿搭使用。</p>
+        <div class="product-meta">已售 6465 · 4.8 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥259.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p045">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p046/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/tops/girl-summer-dress/thumbnail.webp?keyword=summer%20dress&amp;sig=p046"
+             data-product-id="p046" alt="极简 夏季连衣裙 Pro 商品图片" loading="lazy">
+        <span class="product-badge">推荐</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="/product/p046/">极简 夏季连衣裙 Pro</a>
+        </h3>
+        <p class="product-desc">夏季连衣裙主打轻薄面料，配合版型显瘦与清爽配色设计，适合夏日出行使用。</p>
+        <div class="product-meta">已售 6602 · 4.9 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥319.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p046">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p047/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/tops/girl-summer-dress/1.webp?keyword=summer%20dress&amp;sig=p047"
+             data-product-id="p047" alt="悦享 夏季连衣裙 Lite 商品图片" loading="lazy">
+        
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="/product/p047/">悦享 夏季连衣裙 Lite</a>
+        </h3>
+        <p class="product-desc">夏季连衣裙主打轻薄面料，配合版型显瘦与清爽配色设计，适合夏日出行使用。</p>
+        <div class="product-meta">已售 6739 · 5.0 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥359.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p047">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p048/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/tops/girl-summer-dress/2.webp?keyword=summer%20dress&amp;sig=p048"
+             data-product-id="p048" alt="疾风 夏季连衣裙 Max 商品图片" loading="lazy">
+        <span class="product-badge">热销</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="/product/p048/">疾风 夏季连衣裙 Max</a>
+        </h3>
+        <p class="product-desc">夏季连衣裙主打轻薄面料，配合版型显瘦与清爽配色设计，适合夏日出行使用。</p>
+        <div class="product-meta">已售 6876 · 4.5 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥359.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p048">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p049/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/tops/girl-summer-dress/3.webp?keyword=summer%20dress&amp;sig=p049"
+             data-product-id="p049" alt="北欧 夏季连衣裙 Air 商品图片" loading="lazy">
+        <span class="product-badge">新品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="/product/p049/">北欧 夏季连衣裙 Air</a>
+        </h3>
+        <p class="product-desc">夏季连衣裙主打轻薄面料，配合版型显瘦与清爽配色设计，适合夏日出行使用。</p>
+        <div class="product-meta">已售 7013 · 4.6 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥399.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p049">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p050/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/tops/girl-summer-dress/4.webp?keyword=summer%20dress&amp;sig=p050"
+             data-product-id="p050" alt="静音 夏季连衣裙 2026 商品图片" loading="lazy">
+        <span class="product-badge">推荐</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="/product/p050/">静音 夏季连衣裙 2026</a>
+        </h3>
+        <p class="product-desc">夏季连衣裙主打轻薄面料，配合版型显瘦与清爽配色设计，适合夏日出行使用。</p>
+        <div class="product-meta">已售 7150 · 4.7 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥439.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p050">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p051/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/thumbnail.webp?keyword=sunglasses&amp;sig=p051"
+             data-product-id="p051" alt="北欧 太阳镜 Pro 商品图片" loading="lazy">
+        
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="/product/p051/">北欧 太阳镜 Pro</a>
+        </h3>
+        <p class="product-desc">太阳镜主打UV400防护，配合轻盈镜框与高清镜片设计，适合户外出行使用。</p>
+        <div class="product-meta">已售 7287 · 4.8 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥229.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p051">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p052/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/1.webp?keyword=sunglasses&amp;sig=p052"
+             data-product-id="p052" alt="静音 太阳镜 Lite 商品图片" loading="lazy">
+        <span class="product-badge">热销</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="/product/p052/">静音 太阳镜 Lite</a>
+        </h3>
+        <p class="product-desc">太阳镜主打UV400防护，配合轻盈镜框与高清镜片设计，适合户外出行使用。</p>
+        <div class="product-meta">已售 7424 · 4.9 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥229.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p052">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p053/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/2.webp?keyword=sunglasses&amp;sig=p053"
+             data-product-id="p053" alt="轻享 太阳镜 Max 商品图片" loading="lazy">
+        <span class="product-badge">新品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="/product/p053/">轻享 太阳镜 Max</a>
+        </h3>
+        <p class="product-desc">太阳镜主打UV400防护，配合轻盈镜框与高清镜片设计，适合户外出行使用。</p>
+        <div class="product-meta">已售 7561 · 5.0 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥269.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p053">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p054/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/3.webp?keyword=sunglasses&amp;sig=p054"
+             data-product-id="p054" alt="知物 太阳镜 Air 商品图片" loading="lazy">
+        <span class="product-badge">推荐</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="/product/p054/">知物 太阳镜 Air</a>
+        </h3>
+        <p class="product-desc">太阳镜主打UV400防护，配合轻盈镜框与高清镜片设计，适合户外出行使用。</p>
+        <div class="product-meta">已售 7698 · 4.5 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥309.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p054">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p055/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/thumbnail.webp?keyword=sunglasses&amp;sig=p055"
+             data-product-id="p055" alt="锋度 太阳镜 2026 商品图片" loading="lazy">
+        
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="/product/p055/">锋度 太阳镜 2026</a>
+        </h3>
+        <p class="product-desc">太阳镜主打UV400防护，配合轻盈镜框与高清镜片设计，适合户外出行使用。</p>
+        <div class="product-meta">已售 7835 · 4.6 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥349.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p055">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p056/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/thumbnail.webp?keyword=leather%20watch&amp;sig=p056"
+             data-product-id="p056" alt="知物 皮带手表 Pro 商品图片" loading="lazy">
+        <span class="product-badge">热销</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="/product/p056/">知物 皮带手表 Pro</a>
+        </h3>
+        <p class="product-desc">皮带手表主打真皮表带，配合简约表盘与生活防水设计，适合商务休闲使用。</p>
+        <div class="product-meta">已售 7972 · 4.7 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥699.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p056">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p057/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/1.webp?keyword=leather%20watch&amp;sig=p057"
+             data-product-id="p057" alt="锋度 皮带手表 Lite 商品图片" loading="lazy">
+        <span class="product-badge">新品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="/product/p057/">锋度 皮带手表 Lite</a>
+        </h3>
+        <p class="product-desc">皮带手表主打真皮表带，配合简约表盘与生活防水设计，适合商务休闲使用。</p>
+        <div class="product-meta">已售 8109 · 4.8 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥739.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p057">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p058/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/2.webp?keyword=leather%20watch&amp;sig=p058"
+             data-product-id="p058" alt="沐光 皮带手表 Max 商品图片" loading="lazy">
+        <span class="product-badge">推荐</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="/product/p058/">沐光 皮带手表 Max</a>
+        </h3>
+        <p class="product-desc">皮带手表主打真皮表带，配合简约表盘与生活防水设计，适合商务休闲使用。</p>
+        <div class="product-meta">已售 8246 · 4.9 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥779.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p058">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p059/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/3.webp?keyword=leather%20watch&amp;sig=p059"
+             data-product-id="p059" alt="悦动 皮带手表 Air 商品图片" loading="lazy">
+        
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="/product/p059/">悦动 皮带手表 Air</a>
+        </h3>
+        <p class="product-desc">皮带手表主打真皮表带，配合简约表盘与生活防水设计，适合商务休闲使用。</p>
+        <div class="product-meta">已售 8383 · 5.0 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥819.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p059">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p060/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mens-watches/longines-master-collection/thumbnail.webp?keyword=leather%20watch&amp;sig=p060"
+             data-product-id="p060" alt="睿科 皮带手表 2026 商品图片" loading="lazy">
+        <span class="product-badge">热销</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">服饰穿搭</span>
+        <h3 class="product-name">
+          <a href="/product/p060/">睿科 皮带手表 2026</a>
+        </h3>
+        <p class="product-desc">皮带手表主打真皮表带，配合简约表盘与生活防水设计，适合商务休闲使用。</p>
+        <div class="product-meta">已售 8520 · 4.5 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥819.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p060">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+  </div>
+
+  <nav class="pagination" aria-label="商品分页">
+    
+      <a class="page-link" href="/page/2/#products">← 上一页</a>
+    
+
+    
+      
+        <a class="page-link" href="/#products">1</a>
+      
+    
+      
+        <a class="page-link" href="/page/2/#products">2</a>
+      
+    
+      
+        <span class="page-link active" aria-current="page">3</span>
+      
+    
+      
+        <a class="page-link" href="/page/4/#products">4</a>
+      
+    
+      
+        <a class="page-link" href="/page/5/#products">5</a>
+      
+    
+
+    
+      <a class="page-link" href="/page/4/#products">下一页 →</a>
+    
+  </nav>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>AI 驱动的智能导购与商品推荐平台 · 本地演示项目</p>
+      <p class="footer-note">商品数据来自本地 JSON 文件，购物车数据保存在当前会话中。</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>window.STATIC_SITE = true;</script>
+  <script src="/static/js/app.js"></script>
+  <script src="/static/js/static-bridge.js"></script>
+  
+</body>
+</html>

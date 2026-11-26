@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>首页 - AI 智能导购与商品推荐平台</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark">AI</span>
+        <span>智能导购平台</span>
+      </a>
+      <nav class="site-nav">
+        <a href="/" class="nav-link">首页</a>
+        <a href="/cart/" class="nav-link cart-link">
+          购物车 <span class="cart-badge" id="cart-count">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    
+<section class="hero">
+  <div class="container hero-inner">
+    <div>
+      <span class="eyebrow">精选好物 · 智能推荐</span>
+      <h1>发现适合你的每一件好物</h1>
+      <p>从数码影音到生活好物，我们为你精选高性价比商品。浏览、收藏、加入购物车，一站完成。</p>
+      <a class="btn btn-primary hero-btn" href="#products">开始逛逛</a>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="hero-card card-one">智能推荐</div>
+      <div class="hero-card card-two">精选好价</div>
+      <div class="hero-card card-three">安心购物</div>
+    </div>
+  </div>
+</section>
+
+<section class="container ai-search-section">
+  <div class="ai-search-panel">
+    <div class="ai-search-heading">
+      <span class="ai-icon">✦</span>
+      <div>
+        <h2>AI 智能导购</h2>
+        <p>用一句话描述你的需求，例如“适合跑步的鞋”或“办公用的降噪耳机”</p>
+      </div>
+    </div>
+    <form id="ai-search-form" class="ai-search-form" autocomplete="off">
+      <input id="ai-search-input" type="search" placeholder="试试：适合跑步的鞋" aria-label="AI 智能导购搜索">
+      <button class="btn btn-primary" type="submit">AI 帮我找</button>
+      <button class="btn btn-ghost" type="button" id="ai-search-reset">显示全部</button>
+    </form>
+    <div id="ai-search-info" class="ai-search-info" hidden></div>
+  </div>
+</section>
+
+<section class="container section" id="products">
+  <div class="section-heading">
+    <div>
+      <h2>全部商品</h2>
+      <p class="section-subtitle" id="products-subtitle">共 100 件商品 · 第 1/5 页 · 每页 20 件</p>
+    </div>
+    <a class="btn btn-ghost" href="/cart/">查看购物车 →</a>
+  </div>
+
+  <div id="ai-results" class="ai-results" hidden></div>
+
+  <div id="products-grid" class="product-grid">
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p001/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/thumbnail.webp?keyword=bluetooth%20earbuds&amp;sig=p001"
+             data-product-id="p001" alt="星云 蓝牙耳机 Pro 商品图片" loading="lazy">
+        <span class="product-badge">新品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="/product/p001/">星云 蓝牙耳机 Pro</a>
+        </h3>
+        <p class="product-desc">蓝牙耳机主打主动降噪，配合蓝牙多点连接与长续航设计，适合通勤办公使用。</p>
+        <div class="product-meta">已售 437 · 4.6 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥409.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p001">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p002/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/1.webp?keyword=bluetooth%20earbuds&amp;sig=p002"
+             data-product-id="p002" alt="轻羽 蓝牙耳机 Lite 商品图片" loading="lazy">
+        <span class="product-badge">推荐</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="/product/p002/">轻羽 蓝牙耳机 Lite</a>
+        </h3>
+        <p class="product-desc">蓝牙耳机主打主动降噪，配合蓝牙多点连接与长续航设计，适合通勤办公使用。</p>
+        <div class="product-meta">已售 574 · 4.7 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥449.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p002">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p003/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/2.webp?keyword=bluetooth%20earbuds&amp;sig=p003"
+             data-product-id="p003" alt="云感 蓝牙耳机 Max 商品图片" loading="lazy">
+        
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="/product/p003/">云感 蓝牙耳机 Max</a>
+        </h3>
+        <p class="product-desc">蓝牙耳机主打主动降噪，配合蓝牙多点连接与长续航设计，适合通勤办公使用。</p>
+        <div class="product-meta">已售 711 · 4.8 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥489.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p003">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p004/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/3.webp?keyword=bluetooth%20earbuds&amp;sig=p004"
+             data-product-id="p004" alt="极简 蓝牙耳机 Air 商品图片" loading="lazy">
+        <span class="product-badge">热销</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="/product/p004/">极简 蓝牙耳机 Air</a>
+        </h3>
+        <p class="product-desc">蓝牙耳机主打主动降噪，配合蓝牙多点连接与长续航设计，适合通勤办公使用。</p>
+        <div class="product-meta">已售 848 · 4.9 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥489.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p004">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p005/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/thumbnail.webp?keyword=bluetooth%20earbuds&amp;sig=p005"
+             data-product-id="p005" alt="悦享 蓝牙耳机 2026 商品图片" loading="lazy">
+        <span class="product-badge">新品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="/product/p005/">悦享 蓝牙耳机 2026</a>
+        </h3>
+        <p class="product-desc">蓝牙耳机主打主动降噪，配合蓝牙多点连接与长续航设计，适合通勤办公使用。</p>
+        <div class="product-meta">已售 985 · 5.0 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥529.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p005">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p006/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/thumbnail.webp?keyword=smart%20watch&amp;sig=p006"
+             data-product-id="p006" alt="极简 智能手表 Pro 商品图片" loading="lazy">
+        <span class="product-badge">推荐</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="/product/p006/">极简 智能手表 Pro</a>
+        </h3>
+        <p class="product-desc">智能手表主打健康监测，配合运动模式与高清屏幕设计，适合运动日常使用。</p>
+        <div class="product-meta">已售 1122 · 4.5 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥919.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p006">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p007/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/1.webp?keyword=smart%20watch&amp;sig=p007"
+             data-product-id="p007" alt="悦享 智能手表 Lite 商品图片" loading="lazy">
+        
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="/product/p007/">悦享 智能手表 Lite</a>
+        </h3>
+        <p class="product-desc">智能手表主打健康监测，配合运动模式与高清屏幕设计，适合运动日常使用。</p>
+        <div class="product-meta">已售 1259 · 4.6 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥959.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p007">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p008/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/2.webp?keyword=smart%20watch&amp;sig=p008"
+             data-product-id="p008" alt="疾风 智能手表 Max 商品图片" loading="lazy">
+        <span class="product-badge">热销</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="/product/p008/">疾风 智能手表 Max</a>
+        </h3>
+        <p class="product-desc">智能手表主打健康监测，配合运动模式与高清屏幕设计，适合运动日常使用。</p>
+        <div class="product-meta">已售 1396 · 4.7 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥959.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p008">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p009/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/3.webp?keyword=smart%20watch&amp;sig=p009"
+             data-product-id="p009" alt="北欧 智能手表 Air 商品图片" loading="lazy">
+        <span class="product-badge">新品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="/product/p009/">北欧 智能手表 Air</a>
+        </h3>
+        <p class="product-desc">智能手表主打健康监测，配合运动模式与高清屏幕设计，适合运动日常使用。</p>
+        <div class="product-meta">已售 1533 · 4.8 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥999.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p009">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p010/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mens-watches/rolex-submariner-watch/thumbnail.webp?keyword=smart%20watch&amp;sig=p010"
+             data-product-id="p010" alt="静音 智能手表 2026 商品图片" loading="lazy">
+        <span class="product-badge">推荐</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="/product/p010/">静音 智能手表 2026</a>
+        </h3>
+        <p class="product-desc">智能手表主打健康监测，配合运动模式与高清屏幕设计，适合运动日常使用。</p>
+        <div class="product-meta">已售 1670 · 4.9 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥1039.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p010">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p011/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp?keyword=laptop&amp;sig=p011"
+             data-product-id="p011" alt="北欧 笔记本电脑 Pro 商品图片" loading="lazy">
+        
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="/product/p011/">北欧 笔记本电脑 Pro</a>
+        </h3>
+        <p class="product-desc">笔记本电脑主打轻薄机身，配合高分屏与长续航设计，适合办公学习使用。</p>
+        <div class="product-meta">已售 1807 · 5.0 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥4629.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p011">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p012/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/1.webp?keyword=laptop&amp;sig=p012"
+             data-product-id="p012" alt="静音 笔记本电脑 Lite 商品图片" loading="lazy">
+        <span class="product-badge">热销</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="/product/p012/">静音 笔记本电脑 Lite</a>
+        </h3>
+        <p class="product-desc">笔记本电脑主打轻薄机身，配合高分屏与长续航设计，适合办公学习使用。</p>
+        <div class="product-meta">已售 1944 · 4.5 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥4629.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p012">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p013/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/2.webp?keyword=laptop&amp;sig=p013"
+             data-product-id="p013" alt="轻享 笔记本电脑 Max 商品图片" loading="lazy">
+        <span class="product-badge">新品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="/product/p013/">轻享 笔记本电脑 Max</a>
+        </h3>
+        <p class="product-desc">笔记本电脑主打轻薄机身，配合高分屏与长续航设计，适合办公学习使用。</p>
+        <div class="product-meta">已售 2081 · 4.6 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥4669.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p013">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p014/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/3.webp?keyword=laptop&amp;sig=p014"
+             data-product-id="p014" alt="知物 笔记本电脑 Air 商品图片" loading="lazy">
+        <span class="product-badge">推荐</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="/product/p014/">知物 笔记本电脑 Air</a>
+        </h3>
+        <p class="product-desc">笔记本电脑主打轻薄机身，配合高分屏与长续航设计，适合办公学习使用。</p>
+        <div class="product-meta">已售 2218 · 4.7 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥4709.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p014">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p015/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/thumbnail.webp?keyword=laptop&amp;sig=p015"
+             data-product-id="p015" alt="锋度 笔记本电脑 2026 商品图片" loading="lazy">
+        
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="/product/p015/">锋度 笔记本电脑 2026</a>
+        </h3>
+        <p class="product-desc">笔记本电脑主打轻薄机身，配合高分屏与长续航设计，适合办公学习使用。</p>
+        <div class="product-meta">已售 2355 · 4.8 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥4749.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p015">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p016/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/thumbnail.webp?keyword=bluetooth%20speaker&amp;sig=p016"
+             data-product-id="p016" alt="知物 蓝牙音箱 Pro 商品图片" loading="lazy">
+        <span class="product-badge">热销</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="/product/p016/">知物 蓝牙音箱 Pro</a>
+        </h3>
+        <p class="product-desc">蓝牙音箱主打便携设计，配合重低音与语音助手设计，适合居家户外使用。</p>
+        <div class="product-meta">已售 2492 · 4.9 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥399.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p016">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p017/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/1.webp?keyword=bluetooth%20speaker&amp;sig=p017"
+             data-product-id="p017" alt="锋度 蓝牙音箱 Lite 商品图片" loading="lazy">
+        <span class="product-badge">新品</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="/product/p017/">锋度 蓝牙音箱 Lite</a>
+        </h3>
+        <p class="product-desc">蓝牙音箱主打便携设计，配合重低音与语音助手设计，适合居家户外使用。</p>
+        <div class="product-meta">已售 2629 · 5.0 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥439.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p017">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p018/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/2.webp?keyword=bluetooth%20speaker&amp;sig=p018"
+             data-product-id="p018" alt="沐光 蓝牙音箱 Max 商品图片" loading="lazy">
+        <span class="product-badge">推荐</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="/product/p018/">沐光 蓝牙音箱 Max</a>
+        </h3>
+        <p class="product-desc">蓝牙音箱主打便携设计，配合重低音与语音助手设计，适合居家户外使用。</p>
+        <div class="product-meta">已售 2766 · 4.5 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥479.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p018">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p019/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/thumbnail.webp?keyword=bluetooth%20speaker&amp;sig=p019"
+             data-product-id="p019" alt="悦动 蓝牙音箱 Air 商品图片" loading="lazy">
+        
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="/product/p019/">悦动 蓝牙音箱 Air</a>
+        </h3>
+        <p class="product-desc">蓝牙音箱主打便携设计，配合重低音与语音助手设计，适合居家户外使用。</p>
+        <div class="product-meta">已售 2903 · 4.6 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥519.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p019">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+    <article class="product-card">
+      <a class="product-image-link" href="/product/p020/">
+        <img class="product-image" src="https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/1.webp?keyword=bluetooth%20speaker&amp;sig=p020"
+             data-product-id="p020" alt="睿科 蓝牙音箱 2026 商品图片" loading="lazy">
+        <span class="product-badge">热销</span>
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">数码电子</span>
+        <h3 class="product-name">
+          <a href="/product/p020/">睿科 蓝牙音箱 2026</a>
+        </h3>
+        <p class="product-desc">蓝牙音箱主打便携设计，配合重低音与语音助手设计，适合居家户外使用。</p>
+        <div class="product-meta">已售 3040 · 4.7 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥519.00</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="p020">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    
+  </div>
+
+  <nav class="pagination" aria-label="商品分页">
+    
+      <span class="page-link disabled">← 上一页</span>
+    
+
+    
+      
+        <span class="page-link active" aria-current="page">1</span>
+      
+    
+      
+        <a class="page-link" href="/page/2/#products">2</a>
+      
+    
+      
+        <a class="page-link" href="/page/3/#products">3</a>
+      
+    
+      
+        <a class="page-link" href="/page/4/#products">4</a>
+      
+    
+      
+        <a class="page-link" href="/page/5/#products">5</a>
+      
+    
+
+    
+      <a class="page-link" href="/page/2/#products">下一页 →</a>
+    
+  </nav>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>AI 驱动的智能导购与商品推荐平台 · 本地演示项目</p>
+      <p class="footer-note">商品数据来自本地 JSON 文件，购物车数据保存在当前会话中。</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>window.STATIC_SITE = true;</script>
+  <script src="/static/js/app.js"></script>
+  <script src="/static/js/static-bridge.js"></script>
+  
+</body>
+</html>

@@ -1,0 +1,98 @@
+{% extends "base.html" %}
+
+{% block title %}首页 - AI 智能导购与商品推荐平台{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <div class="container hero-inner">
+    <div>
+      <span class="eyebrow">精选好物 · 智能推荐</span>
+      <h1>发现适合你的每一件好物</h1>
+      <p>从数码影音到生活好物，我们为你精选高性价比商品。浏览、收藏、加入购物车，一站完成。</p>
+      <a class="btn btn-primary hero-btn" href="#products">开始逛逛</a>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="hero-card card-one">智能推荐</div>
+      <div class="hero-card card-two">精选好价</div>
+      <div class="hero-card card-three">安心购物</div>
+    </div>
+  </div>
+</section>
+
+<section class="container ai-search-section">
+  <div class="ai-search-panel">
+    <div class="ai-search-heading">
+      <span class="ai-icon">✦</span>
+      <div>
+        <h2>AI 智能导购</h2>
+        <p>用一句话描述你的需求，例如“适合跑步的鞋”或“办公用的降噪耳机”</p>
+      </div>
+    </div>
+    <form id="ai-search-form" class="ai-search-form" autocomplete="off">
+      <input id="ai-search-input" type="search" placeholder="试试：适合跑步的鞋" aria-label="AI 智能导购搜索">
+      <button class="btn btn-primary" type="submit">AI 帮我找</button>
+      <button class="btn btn-ghost" type="button" id="ai-search-reset">显示全部</button>
+    </form>
+    <div id="ai-search-info" class="ai-search-info" hidden></div>
+  </div>
+</section>
+
+<section class="container section" id="products">
+  <div class="section-heading">
+    <div>
+      <h2>全部商品</h2>
+      <p class="section-subtitle" id="products-subtitle">共 {{ total_count }} 件商品 · 第 {{ page }}/{{ total_pages }} 页 · 每页 {{ per_page }} 件</p>
+    </div>
+    <a class="btn btn-ghost" href="{{ url_for('cart_page') }}">查看购物车 →</a>
+  </div>
+
+  <div id="ai-results" class="ai-results" hidden></div>
+
+  <div id="products-grid" class="product-grid">
+    {% for product in products %}
+    <article class="product-card">
+      <a class="product-image-link" href="{{ url_for('product_detail', product_id=product.id) }}">
+        <img class="product-image" src="{{ product.image }}"
+             data-product-id="{{ product.id }}" alt="{{ product.name }} 商品图片" loading="lazy">
+        {% if product.badge %}<span class="product-badge">{{ product.badge }}</span>{% endif %}
+      </a>
+      <div class="product-card-body">
+        <span class="product-category">{{ product.category }}</span>
+        <h3 class="product-name">
+          <a href="{{ url_for('product_detail', product_id=product.id) }}">{{ product.name }}</a>
+        </h3>
+        <p class="product-desc">{{ product.description }}</p>
+        <div class="product-meta">已售 {{ product.sales }} · {{ product.rating }} 分</div>
+        <div class="product-card-footer">
+          <span class="price">¥{{ '%.2f'|format(product.price) }}</span>
+          <button class="btn btn-primary btn-sm add-to-cart"
+                  type="button" data-add-to-cart="{{ product.id }}">加入购物车</button>
+        </div>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+
+  <nav class="pagination" aria-label="商品分页">
+    {% if page > 1 %}
+      <a class="page-link" href="{{ url_for('index', page=page - 1) }}#products">← 上一页</a>
+    {% else %}
+      <span class="page-link disabled">← 上一页</span>
+    {% endif %}
+
+    {% for number in range(1, total_pages + 1) %}
+      {% if number == page %}
+        <span class="page-link active" aria-current="page">{{ number }}</span>
+      {% else %}
+        <a class="page-link" href="{{ url_for('index', page=number) }}#products">{{ number }}</a>
+      {% endif %}
+    {% endfor %}
+
+    {% if page < total_pages %}
+      <a class="page-link" href="{{ url_for('index', page=page + 1) }}#products">下一页 →</a>
+    {% else %}
+      <span class="page-link disabled">下一页 →</span>
+    {% endif %}
+  </nav>
+</section>
+{% endblock %}

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>购物车 - AI 智能导购与商品推荐平台</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark">AI</span>
+        <span>智能导购平台</span>
+      </a>
+      <nav class="site-nav">
+        <a href="/" class="nav-link">首页</a>
+        <a href="/cart/" class="nav-link cart-link">
+          购物车 <span class="cart-badge" id="cart-count">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    
+<div class="container section">
+  <div class="section-heading">
+    <div>
+      <h1 class="page-title">我的购物车</h1>
+      <p class="section-subtitle">修改数量或移除商品，总价会自动更新</p>
+    </div>
+    <a class="btn btn-ghost" href="/">继续购物 →</a>
+  </div>
+
+  <div id="cart-empty" class="empty-state" hidden>
+    <div class="empty-icon">🛒</div>
+    <h2>购物车还是空的</h2>
+    <p>去首页挑几件喜欢的商品吧。</p>
+    <a class="btn btn-primary" href="/">去逛逛</a>
+  </div>
+
+  <div class="cart-layout" id="cart-layout">
+    <div class="cart-panel">
+      <div class="cart-panel-header">
+        <span>商品清单</span>
+        <button type="button" class="text-button" id="clear-cart">清空购物车</button>
+      </div>
+      <div id="cart-items" class="cart-items"></div>
+    </div>
+
+    <aside class="summary-panel" id="cart-summary">
+      <h2>订单摘要</h2>
+      <div class="summary-row"><span>商品小计</span><span>¥<span id="subtotal">0.00</span></span></div>
+      <div class="summary-row"><span>运费</span><span class="free-shipping">免费</span></div>
+      <div class="summary-divider"></div>
+      <div class="summary-row summary-total">
+        <span>合计</span><strong>¥<span id="total">0.00</span></strong>
+      </div>
+      <button class="btn btn-primary btn-block" type="button" id="checkout-btn">去结算</button>
+      <p class="summary-note">演示项目，结算功能暂未接入支付。</p>
+    </aside>
+  </div>
+</div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>AI 驱动的智能导购与商品推荐平台 · 本地演示项目</p>
+      <p class="footer-note">商品数据来自本地 JSON 文件，购物车数据保存在当前会话中。</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>window.STATIC_SITE = true;</script>
+  <script src="/static/js/app.js"></script>
+  <script src="/static/js/static-bridge.js"></script>
+  
+</body>
+</html>

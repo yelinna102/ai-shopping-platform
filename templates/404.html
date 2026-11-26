@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block title %}页面未找到 - AI 智能导购与商品推荐平台{% endblock %}
+
+{% block content %}
+<div class="container section empty-state">
+  <div class="empty-icon">🔍</div>
+  <h1>404 · 页面未找到</h1>
+  <p>你要找的页面或商品不存在。</p>
+  <a class="btn btn-primary" href="{{ url_for('index') }}">返回首页</a>
+</div>
+{% endblock %}

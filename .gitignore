@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+
+# 本地缓存与临时文件
+.cache/
+.cookie_*.txt
+*.log
+
+# WorkBuddy 项目数据
+.workbuddy/

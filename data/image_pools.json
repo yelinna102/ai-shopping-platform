@@ -1,0 +1,882 @@
+{
+  "降噪耳机": [
+    {
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=400&fit=crop&auto=format&q=80&sig=1",
+      "image_large": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=400&fit=crop&auto=format&q=80&sig=1"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/4.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/2.webp"
+    }
+  ],
+  "头戴式耳机": [
+    {
+      "image": "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=400&h=400&fit=crop&auto=format&q=80&sig=1",
+      "image_large": "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=400&h=400&fit=crop&auto=format&q=80&sig=1"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/2.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/3.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/3.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/2.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-stick-monopod/thumbnail.webp"
+    }
+  ],
+  "蓝牙音箱": [
+    {
+      "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&h=400&fit=crop&auto=format&q=80&sig=1",
+      "image_large": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&h=400&fit=crop&auto=format&q=80&sig=1"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/thumbnail.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/2.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/thumbnail.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/1.webp"
+    }
+  ],
+  "智能手表": [
+    {
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=400&fit=crop&auto=format&q=80&sig=1",
+      "image_large": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=400&fit=crop&auto=format&q=80&sig=1"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/2.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/2.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/3.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/3.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-submariner-watch/thumbnail.webp"
+    }
+  ],
+  "机械键盘": [
+    {
+      "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=400&h=400&fit=crop&auto=format&q=80&sig=1",
+      "image_large": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=400&h=400&fit=crop&auto=format&q=80&sig=1"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/tv-studio-camera-pedestal/thumbnail.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-iphone-charger/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-iphone-charger/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-iphone-charger/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-iphone-charger/2.webp"
+    }
+  ],
+  "轻薄笔记本": [
+    {
+      "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400&h=400&fit=crop&auto=format&q=80&sig=1",
+      "image_large": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400&h=400&fit=crop&auto=format&q=80&sig=1"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/2.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/2.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/3.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/3.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/1.webp"
+    }
+  ],
+  "数码相机": [
+    {
+      "image": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=400&h=400&fit=crop&auto=format&q=80&sig=1",
+      "image_large": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=400&h=400&fit=crop&auto=format&q=80&sig=1"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-stick-monopod/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-stick-monopod/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-stick-monopod/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/thumbnail.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/tv-studio-camera-pedestal/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/tv-studio-camera-pedestal/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/tv-studio-camera-pedestal/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-lamp-with-iphone/1.webp"
+    }
+  ],
+  "智能音箱": [
+    {
+      "image": "https://images.unsplash.com/photo-1589003077984-894e133dabab?w=400&h=400&fit=crop&auto=format&q=80&sig=1",
+      "image_large": "https://images.unsplash.com/photo-1589003077984-894e133dabab?w=400&h=400&fit=crop&auto=format&q=80&sig=1"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/monopod/thumbnail.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-iphone-charger/2.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-lamp-with-iphone/thumbnail.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/vehicle/charger-sxt-rwd/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/vehicle/charger-sxt-rwd/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/vehicle/charger-sxt-rwd/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/vehicle/charger-sxt-rwd/2.webp"
+    }
+  ],
+  "无线键盘": [
+    {
+      "image": "https://images.unsplash.com/photo-1595225476474-87563907a212?w=400&h=400&fit=crop&auto=format&q=80&sig=1",
+      "image_large": "https://images.unsplash.com/photo-1595225476474-87563907a212?w=400&h=400&fit=crop&auto=format&q=80&sig=1"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/2.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/2.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/1.webp"
+    }
+  ],
+  "运动相机": [
+    {
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=400&h=400&fit=crop&auto=format&q=80&sig=1",
+      "image_large": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=400&h=400&fit=crop&auto=format&q=80&sig=1"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/monopod/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/monopod/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/monopod/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/monopod/2.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/monopod/2.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/thumbnail.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-lamp-with-iphone/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/2.webp"
+    }
+  ],
+  "人体工学椅": [
+    {
+      "image": "https://images.unsplash.com/photo-1592078615290-033ee584e267?w=400&h=400&fit=crop&auto=format&q=80&sig=1",
+      "image_large": "https://images.unsplash.com/photo-1592078615290-033ee584e267?w=400&h=400&fit=crop&auto=format&q=80&sig=1"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/2.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/2.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/3.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/3.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/2.webp"
+    }
+  ],
+  "恒温马克杯": [
+    {
+      "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=400&h=400&fit=crop&auto=format&q=80&sig=1",
+      "image_large": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=400&h=400&fit=crop&auto=format&q=80&sig=1"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/groceries/potatoes/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/groceries/potatoes/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/groceries/potatoes/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/groceries/water/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/2.webp"
+    }
+  ],
+  "陶瓷咖啡杯": [
+    {
+      "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400&h=400&fit=crop&auto=format&q=80&sig=1",
+      "image_large": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400&h=400&fit=crop&auto=format&q=80&sig=1"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/groceries/nescafe-coffee/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/groceries/nescafe-coffee/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/groceries/nescafe-coffee/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/groceries/mulberry/thumbnail.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/2.webp"
+    }
+  ],
+  "桌面绿植": [
+    {
+      "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=400&h=400&fit=crop&auto=format&q=80&sig=1",
+      "image_large": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=400&h=400&fit=crop&auto=format&q=80&sig=1"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/2.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/3.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/3.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/4.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/4.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/home-decoration/family-tree-photo-frame/thumbnail.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/1.webp"
+    }
+  ],
+  "书架收纳架": [
+    {
+      "image": "https://images.unsplash.com/photo-1594620302200-9a762244a156?w=400&h=400&fit=crop&auto=format&q=80&sig=1",
+      "image_large": "https://images.unsplash.com/photo-1594620302200-9a762244a156?w=400&h=400&fit=crop&auto=format&q=80&sig=1"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/2.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/2.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/3.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/3.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/3.webp"
+    }
+  ],
+  "棉麻床品": [
+    {
+      "image": "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=400&h=400&fit=crop&auto=format&q=80&sig=1",
+      "image_large": "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=400&h=400&fit=crop&auto=format&q=80&sig=1"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/thumbnail.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/2.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/thumbnail.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/3.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/2.webp"
+    }
+  ],
+  "卧室台灯": [
+    {
+      "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=400&h=400&fit=crop&auto=format&q=80&sig=1",
+      "image_large": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=400&h=400&fit=crop&auto=format&q=80&sig=1"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/home-decoration/table-lamp/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/home-decoration/table-lamp/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/home-decoration/table-lamp/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/home-decoration/table-lamp/thumbnail.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-lamp-with-iphone/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/thumbnail.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/1.webp"
+    }
+  ],
+  "软包餐椅": [
+    {
+      "image": "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=400&h=400&fit=crop&auto=format&q=80&sig=1",
+      "image_large": "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=400&h=400&fit=crop&auto=format&q=80&sig=1"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/2.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/2.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/3.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/3.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/thumbnail.webp"
+    }
+  ],
+  "玻璃水杯": [
+    {
+      "image": "https://images.unsplash.com/photo-1521133573892-e44906baee46?w=400&h=400&fit=crop&auto=format&q=80&sig=1",
+      "image_large": "https://images.unsplash.com/photo-1521133573892-e44906baee46?w=400&h=400&fit=crop&auto=format&q=80&sig=1"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/groceries/water/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/groceries/water/thumbnail.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/groceries/water/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/groceries/green-bell-pepper/thumbnail.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/2.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/fork/thumbnail.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/glass/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/glass/1.webp"
+    }
+  ],
+  "桌面阅读灯": [
+    {
+      "image": "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/2.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/2.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/3.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/3.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/4.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/4.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/4.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/1.webp"
+    }
+  ],
+  "轻弹跑步鞋": [
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/2.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/2.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/3.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/3.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/4.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/4.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/1.webp"
+    }
+  ],
+  "越野跑鞋": [
+    {
+      "image": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=400&h=400&fit=crop&auto=format&q=80&sig=1",
+      "image_large": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=400&h=400&fit=crop&auto=format&q=80&sig=1"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/2.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/2.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/3.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/3.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/4.webp"
+    }
+  ],
+  "健身训练鞋": [
+    {
+      "image": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=400&h=400&fit=crop&auto=format&q=80&sig=1",
+      "image_large": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=400&h=400&fit=crop&auto=format&q=80&sig=1"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/2.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/3.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/2.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/4.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/3.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/2.webp"
+    }
+  ],
+  "轻量运动鞋": [
+    {
+      "image": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=400&h=400&fit=crop&auto=format&q=80&sig=1",
+      "image_large": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=400&h=400&fit=crop&auto=format&q=80&sig=1"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/3.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/2.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/4.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/3.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/2.webp"
+    }
+  ],
+  "缓震跑鞋": [
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/4.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/3.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/4.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/2.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/thumbnail.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/3.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp"
+    }
+  ],
+  "户外双肩包": [
+    {
+      "image": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/2.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/2.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/3.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/3.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/1.webp"
+    }
+  ],
+  "运动水壶": [
+    {
+      "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400&h=400&fit=crop&auto=format&q=80&sig=1",
+      "image_large": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400&h=400&fit=crop&auto=format&q=80&sig=1"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/groceries/apple/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/groceries/apple/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/groceries/apple/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/groceries/soft-drinks/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/groceries/beef-steak/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/groceries/beef-steak/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/groceries/beef-steak/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/groceries/ice-cream/4.webp"
+    }
+  ],
+  "休闲板鞋": [
+    {
+      "image": "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=400&h=400&fit=crop&auto=format&q=80&sig=1",
+      "image_large": "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=400&h=400&fit=crop&auto=format&q=80&sig=1"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/4.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/thumbnail.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/womens-shoes/black-&-brown-slipper/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/womens-shoes/black-&-brown-slipper/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/womens-shoes/black-&-brown-slipper/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/womens-shoes/black-&-brown-slipper/2.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/womens-shoes/black-&-brown-slipper/2.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/womens-shoes/black-&-brown-slipper/3.webp"
+    }
+  ],
+  "篮球鞋": [
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/4.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/thumbnail.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/4.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/thumbnail.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/womens-shoes/black-&-brown-slipper/3.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/womens-shoes/black-&-brown-slipper/4.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/womens-shoes/black-&-brown-slipper/4.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/2.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/1.webp"
+    }
+  ],
+  "轻量晨跑鞋": [
+    {
+      "image": "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=400&h=400&fit=crop&auto=format&q=80&sig=1",
+      "image_large": "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=400&h=400&fit=crop&auto=format&q=80&sig=1"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/3.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/2.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/4.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/3.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/womens-shoes/golden-shoes-woman/3.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/4.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/womens-shoes/golden-shoes-woman/2.webp"
+    }
+  ],
+  "护眼台灯": [
+    {
+      "image": "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/3.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/2.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/thumbnail.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/3.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/thumbnail.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/2.webp"
+    }
+  ],
+  "游戏笔记本": [
+    {
+      "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400&h=400&fit=crop&auto=format&q=80&sig=1",
+      "image_large": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400&h=400&fit=crop&auto=format&q=80&sig=1"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/2.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/2.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/3.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/3.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/1.webp"
+    }
+  ],
+  "团队办公桌": [
+    {
+      "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=400&h=400&fit=crop&auto=format&q=80&sig=1",
+      "image_large": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=400&h=400&fit=crop&auto=format&q=80&sig=1"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/2.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/2.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/3.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/3.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/4.webp"
+    }
+  ],
+  "帆布手提袋": [
+    {
+      "image": "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/2.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/2.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/3.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/3.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/thumbnail.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/2.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/3.webp"
+    }
+  ],
+  "中性笔套装": [
+    {
+      "image": "https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?w=400&h=400&fit=crop&auto=format&q=80&sig=1",
+      "image_large": "https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?w=400&h=400&fit=crop&auto=format&q=80&sig=1"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/spice-rack/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/spice-rack/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/spice-rack/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/4.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/ice-cube-tray/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/ice-cube-tray/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/ice-cube-tray/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/chopping-board/thumbnail.webp"
+    }
+  ],
+  "办公会议桌": [
+    {
+      "image": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/4.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/thumbnail.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/2.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/2.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/3.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/3.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/thumbnail.webp"
+    }
+  ],
+  "办公休闲椅": [
+    {
+      "image": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=400&h=400&fit=crop&auto=format&q=80&sig=1",
+      "image_large": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=400&h=400&fit=crop&auto=format&q=80&sig=1"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/2.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/3.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/3.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/3.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/home-decoration/family-tree-photo-frame/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/home-decoration/family-tree-photo-frame/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/home-decoration/family-tree-photo-frame/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/thumbnail.webp"
+    }
+  ],
+  "开放办公桌": [
+    {
+      "image": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/4.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/thumbnail.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/2.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/2.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/thumbnail.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/3.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/thumbnail.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/bamboo-spatula/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/bamboo-spatula/1.webp"
+    }
+  ],
+  "商务双肩包": [
+    {
+      "image": "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/2.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/2.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/3.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/3.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/2.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/1.webp"
+    }
+  ],
+  "桌面绿植盆栽": [
+    {
+      "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/silver-pot-with-glass-cap/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/silver-pot-with-glass-cap/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/silver-pot-with-glass-cap/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/yellow-peeler/thumbnail.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/bamboo-spatula/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/microwave-oven/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-whisk/thumbnail.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-whisk/1.webp"
+    },
+    {
+      "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-whisk/1.webp",
+      "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/carbon-steel-wok/1.webp"
+    }
+  ]
+}
