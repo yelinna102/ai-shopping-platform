@@ -6,13 +6,9 @@ API 数据会被归一化为项目原有字段结构，并覆盖中文名称、�
 
 import json
 import os
-import re
 import time
 import urllib.request
 from pathlib import Path
-from urllib.parse import quote
-
-from pypinyin import lazy_pinyin
 
 BASE_DIR = Path(__file__).resolve().parent
 LOCAL_PRODUCTS_FILE = BASE_DIR / "data" / "products.json"
@@ -428,19 +424,6 @@ def _translate_title(title):
     return result or str(title or "未命名商品")
 
 
-def pinyin_slug(text):
-    """把中文商品名转成纯拼音 slug，用于灰底占位图文字。"""
-    parts = lazy_pinyin(str(text or ""), errors=lambda _: "")
-    slug = re.sub(r"[^A-Za-z0-9]+", "", "".join(parts)).lower()
-    return slug[:32] or "product"
-
-
-def plain_placeholder(product_id, name):
-    """生成干净的灰底商品占位图，避免真实照片与商品不匹配。"""
-    text = quote(pinyin_slug(name))
-    return f"https://placehold.co/400x400/eeeeee/333333?text={text}"
-
-
 def translate_tag(tag):
     """把 API 标签转成简短中文，未命中时保留原文。"""
     text = str(tag or "").strip()
@@ -461,8 +444,9 @@ def normalize_product(raw):
         if value and value not in keywords:
             keywords.append(value)
 
-    image = plain_placeholder(product_id, name)
-    image_large = image
+    image = raw.get("thumbnail") or ""
+    images = raw.get("images") or []
+    image_large = images[0] if images else image
     description_cn = (
         f"{name}，属于{category_cn}分类。"
         + (f"品牌：{brand}。" if brand else "")
@@ -481,13 +465,13 @@ def normalize_product(raw):
         "image": image,
         "image_large": image_large,
         "image_keyword": category_key,
-        "image_source_url": raw.get("thumbnail") or "",
+        "image_source_url": image,
         "description": description_cn,
         "description_en": str(raw.get("description") or ""),
         "keywords": keywords,
         "brand": brand,
         "tags": tags,
-        "badge": "智能精选" if numeric_id % 4 == 0 else "优选好物",
+        "badge": "API 实拍" if numeric_id % 4 == 0 else "真实商品",
         "highlights": [translate_tag(tag) for tag in tags[:4]] or [
             f"分类：{category_cn}",
             "来自 DummyJSON 公开电商接口",
@@ -501,12 +485,7 @@ def normalize_product(raw):
 
 def _load_local_products():
     with LOCAL_PRODUCTS_FILE.open("r", encoding="utf-8") as fp:
-        products = json.load(fp)
-    for product in products:
-        placeholder = plain_placeholder(product.get("id", ""), product.get("name", ""))
-        product["image"] = placeholder
-        product["image_large"] = placeholder
-    return products
+        return json.load(fp)
 
 
 def fetch_products(force=False):

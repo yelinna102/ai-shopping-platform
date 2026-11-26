@@ -6,8 +6,8 @@
     "category": "美妆个护",
     "category_key": "beauty",
     "price": 9.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=gongzhujiemaogao",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=gongzhujiemaogao",
+    "image": "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/1.webp",
     "image_keyword": "beauty",
     "image_source_url": "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp",
     "description": "Essence 公主睫毛膏，属于美妆个护分类。品牌：Essence。特色：beauty、mascara。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -24,7 +24,7 @@
       "beauty",
       "mascara"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "beauty",
       "睫毛膏"
@@ -41,8 +41,8 @@
     "category": "美妆个护",
     "category_key": "beauty",
     "price": 19.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=daijingyanyingpan",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=daijingyanyingpan",
+    "image": "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/1.webp",
     "image_keyword": "beauty",
     "image_source_url": "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/thumbnail.webp",
     "description": "带镜眼影盘，属于美妆个护分类。品牌：Glamour Beauty。特色：beauty、eyeshadow。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -59,7 +59,7 @@
       "beauty",
       "eyeshadow"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "beauty",
       "eyeshadow"
@@ -76,8 +76,8 @@
     "category": "美妆个护",
     "category_key": "beauty",
     "price": 14.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=sanfenguan",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=sanfenguan",
+    "image": "https://cdn.dummyjson.com/product-images/beauty/powder-canister/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/beauty/powder-canister/1.webp",
     "image_keyword": "beauty",
     "image_source_url": "https://cdn.dummyjson.com/product-images/beauty/powder-canister/thumbnail.webp",
     "description": "散粉罐，属于美妆个护分类。品牌：Velvet Touch。特色：beauty、face powder。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -94,7 +94,7 @@
       "beauty",
       "face powder"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "beauty",
       "face powder"
@@ -111,8 +111,8 @@
     "category": "美妆个护",
     "category_key": "beauty",
     "price": 12.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=hongsekouhong",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=hongsekouhong",
+    "image": "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/1.webp",
     "image_keyword": "beauty",
     "image_source_url": "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/thumbnail.webp",
     "description": "红色口红，属于美妆个护分类。品牌：Chic Cosmetics。特色：beauty、lipstick。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -129,7 +129,7 @@
       "beauty",
       "lipstick"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "beauty",
       "口红"
@@ -146,8 +146,8 @@
     "category": "美妆个护",
     "category_key": "beauty",
     "price": 8.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=hongsezhijiayou",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=hongsezhijiayou",
+    "image": "https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/1.webp",
     "image_keyword": "beauty",
     "image_source_url": "https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/thumbnail.webp",
     "description": "红色指甲油，属于美妆个护分类。品牌：Nail Couture。特色：beauty、nail polish。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -164,7 +164,7 @@
       "beauty",
       "nail polish"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "beauty",
       "nail polish"
@@ -181,8 +181,8 @@
     "category": "香水香氛",
     "category_key": "fragrances",
     "price": 49.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=kaerwenkelaien",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=kaerwenkelaien",
+    "image": "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/1.webp",
     "image_keyword": "fragrances",
     "image_source_url": "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/thumbnail.webp",
     "description": "卡尔文·克莱恩 CK One，属于香水香氛分类。品牌：Calvin Klein。特色：fragrances、perfumes。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -199,7 +199,7 @@
       "fragrances",
       "perfumes"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "fragrances",
       "perfumes"
@@ -216,8 +216,8 @@
     "category": "香水香氛",
     "category_key": "fragrances",
     "price": 129.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=xiangnaierkekexiaojieheidanxiang",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=xiangnaierkekexiaojieheidanxiang",
+    "image": "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/1.webp",
     "image_keyword": "fragrances",
     "image_source_url": "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/thumbnail.webp",
     "description": "香奈儿可可小姐黑 淡香水，属于香水香氛分类。品牌：Chanel。特色：fragrances、perfumes。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -234,7 +234,7 @@
       "fragrances",
       "perfumes"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "fragrances",
       "perfumes"
@@ -251,8 +251,8 @@
     "category": "香水香氛",
     "category_key": "fragrances",
     "price": 89.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=diaozhenwo",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=diaozhenwo",
+    "image": "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/1.webp",
     "image_keyword": "fragrances",
     "image_source_url": "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/thumbnail.webp",
     "description": "迪奥真我，属于香水香氛分类。品牌：Dior。特色：fragrances、perfumes。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -269,7 +269,7 @@
       "fragrances",
       "perfumes"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "fragrances",
       "perfumes"
@@ -286,8 +286,8 @@
     "category": "香水香氛",
     "category_key": "fragrances",
     "price": 69.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=dujiabannadanxiangshui",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=dujiabannadanxiangshui",
+    "image": "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/1.webp",
     "image_keyword": "fragrances",
     "image_source_url": "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/thumbnail.webp",
     "description": "杜嘉班纳 Shine 淡香水，属于香水香氛分类。品牌：Dolce & Gabbana。特色：fragrances、perfumes。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -304,7 +304,7 @@
       "fragrances",
       "perfumes"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "fragrances",
       "perfumes"
@@ -321,8 +321,8 @@
     "category": "香水香氛",
     "category_key": "fragrances",
     "price": 79.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=guchidanxiangshui",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=guchidanxiangshui",
+    "image": "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/1.webp",
     "image_keyword": "fragrances",
     "image_source_url": "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/thumbnail.webp",
     "description": "古驰 Bloom 淡香水，属于香水香氛分类。品牌：Gucci。特色：fragrances、perfumes。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -339,7 +339,7 @@
       "fragrances",
       "perfumes"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "fragrances",
       "perfumes"
@@ -356,8 +356,8 @@
     "category": "家居家具",
     "category_key": "furniture",
     "price": 1899.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=chuang",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=chuang",
+    "image": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/1.webp",
     "image_keyword": "furniture",
     "image_source_url": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/thumbnail.webp",
     "description": "Annibale Colombo 床，属于家居家具分类。品牌：Annibale Colombo。特色：furniture、beds。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -374,7 +374,7 @@
       "furniture",
       "beds"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "furniture",
       "beds"
@@ -391,8 +391,8 @@
     "category": "家居家具",
     "category_key": "furniture",
     "price": 2499.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=shafa",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=shafa",
+    "image": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/1.webp",
     "image_keyword": "furniture",
     "image_source_url": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/thumbnail.webp",
     "description": "Annibale Colombo 沙发，属于家居家具分类。品牌：Annibale Colombo。特色：furniture、sofas。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -409,7 +409,7 @@
       "furniture",
       "sofas"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "furniture",
       "sofas"
@@ -426,8 +426,8 @@
     "category": "家居家具",
     "category_key": "furniture",
     "price": 299.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=feizhouyingtaomuchuangtougui",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=feizhouyingtaomuchuangtougui",
+    "image": "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/1.webp",
     "image_keyword": "furniture",
     "image_source_url": "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/thumbnail.webp",
     "description": "非洲樱桃木床头柜，属于家居家具分类。品牌：Furniture Co.。特色：furniture、bedside tables。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -444,7 +444,7 @@
       "furniture",
       "bedside tables"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "furniture",
       "bedside tables"
@@ -461,8 +461,8 @@
     "category": "家居家具",
     "category_key": "furniture",
     "price": 499.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=bangongyi",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=bangongyi",
+    "image": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/1.webp",
     "image_keyword": "furniture",
     "image_source_url": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/thumbnail.webp",
     "description": "Knoll Saarinen 办公椅，属于家居家具分类。品牌：Knoll。特色：furniture、office chairs。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -479,7 +479,7 @@
       "furniture",
       "office chairs"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "furniture",
       "office chairs"
@@ -496,8 +496,8 @@
     "category": "家居家具",
     "category_key": "furniture",
     "price": 799.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=muzhiyushixishoupendaijing",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=muzhiyushixishoupendaijing",
+    "image": "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/1.webp",
     "image_keyword": "furniture",
     "image_source_url": "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/thumbnail.webp",
     "description": "木质浴室洗手盆带镜，属于家居家具分类。品牌：Bath Trends。特色：furniture、bathroom。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -514,7 +514,7 @@
       "furniture",
       "bathroom"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "furniture",
       "bathroom"
@@ -531,8 +531,8 @@
     "category": "食品生鲜",
     "category_key": "groceries",
     "price": 1.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=pingguo",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=pingguo",
+    "image": "https://cdn.dummyjson.com/product-images/groceries/apple/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/groceries/apple/1.webp",
     "image_keyword": "groceries",
     "image_source_url": "https://cdn.dummyjson.com/product-images/groceries/apple/thumbnail.webp",
     "description": "苹果，属于食品生鲜分类。特色：fruits。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -547,7 +547,7 @@
     "tags": [
       "fruits"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "fruits"
     ],
@@ -563,8 +563,8 @@
     "category": "食品生鲜",
     "category_key": "groceries",
     "price": 12.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=niupai",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=niupai",
+    "image": "https://cdn.dummyjson.com/product-images/groceries/beef-steak/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/groceries/beef-steak/1.webp",
     "image_keyword": "groceries",
     "image_source_url": "https://cdn.dummyjson.com/product-images/groceries/beef-steak/thumbnail.webp",
     "description": "牛排，属于食品生鲜分类。特色：meat。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -579,7 +579,7 @@
     "tags": [
       "meat"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "肉类"
     ],
@@ -595,8 +595,8 @@
     "category": "食品生鲜",
     "category_key": "groceries",
     "price": 8.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=maoliang",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=maoliang",
+    "image": "https://cdn.dummyjson.com/product-images/groceries/cat-food/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/groceries/cat-food/1.webp",
     "image_keyword": "groceries",
     "image_source_url": "https://cdn.dummyjson.com/product-images/groceries/cat-food/thumbnail.webp",
     "description": "猫粮，属于食品生鲜分类。特色：pet supplies、cat food。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -613,7 +613,7 @@
       "pet supplies",
       "cat food"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "pet supplies",
       "cat food"
@@ -630,8 +630,8 @@
     "category": "食品生鲜",
     "category_key": "groceries",
     "price": 9.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=jirou",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=jirou",
+    "image": "https://cdn.dummyjson.com/product-images/groceries/chicken-meat/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/groceries/chicken-meat/1.webp",
     "image_keyword": "groceries",
     "image_source_url": "https://cdn.dummyjson.com/product-images/groceries/chicken-meat/thumbnail.webp",
     "description": "鸡肉，属于食品生鲜分类。特色：meat。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -646,7 +646,7 @@
     "tags": [
       "meat"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "肉类"
     ],
@@ -662,8 +662,8 @@
     "category": "食品生鲜",
     "category_key": "groceries",
     "price": 4.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=shiyongyou",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=shiyongyou",
+    "image": "https://cdn.dummyjson.com/product-images/groceries/cooking-oil/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/groceries/cooking-oil/1.webp",
     "image_keyword": "groceries",
     "image_source_url": "https://cdn.dummyjson.com/product-images/groceries/cooking-oil/thumbnail.webp",
     "description": "食用油，属于食品生鲜分类。特色：cooking essentials。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -678,7 +678,7 @@
     "tags": [
       "cooking essentials"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "cooking essentials"
     ],
@@ -694,8 +694,8 @@
     "category": "食品生鲜",
     "category_key": "groceries",
     "price": 1.49,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=product",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=product",
+    "image": "https://cdn.dummyjson.com/product-images/groceries/cucumber/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/groceries/cucumber/1.webp",
     "image_keyword": "groceries",
     "image_source_url": "https://cdn.dummyjson.com/product-images/groceries/cucumber/thumbnail.webp",
     "description": "Cucumber，属于食品生鲜分类。特色：vegetables。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -710,7 +710,7 @@
     "tags": [
       "vegetables"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "vegetables"
     ],
@@ -726,8 +726,8 @@
     "category": "食品生鲜",
     "category_key": "groceries",
     "price": 10.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=gouliang",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=gouliang",
+    "image": "https://cdn.dummyjson.com/product-images/groceries/dog-food/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/groceries/dog-food/1.webp",
     "image_keyword": "groceries",
     "image_source_url": "https://cdn.dummyjson.com/product-images/groceries/dog-food/thumbnail.webp",
     "description": "狗粮，属于食品生鲜分类。特色：pet supplies、dog food。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -744,7 +744,7 @@
       "pet supplies",
       "dog food"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "pet supplies",
       "dog food"
@@ -761,8 +761,8 @@
     "category": "食品生鲜",
     "category_key": "groceries",
     "price": 2.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=product",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=product",
+    "image": "https://cdn.dummyjson.com/product-images/groceries/eggs/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/groceries/eggs/1.webp",
     "image_keyword": "groceries",
     "image_source_url": "https://cdn.dummyjson.com/product-images/groceries/eggs/thumbnail.webp",
     "description": "Eggs，属于食品生鲜分类。特色：dairy。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -777,7 +777,7 @@
     "tags": [
       "dairy"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "dairy"
     ],
@@ -793,8 +793,8 @@
     "category": "食品生鲜",
     "category_key": "groceries",
     "price": 14.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=yupai",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=yupai",
+    "image": "https://cdn.dummyjson.com/product-images/groceries/fish-steak/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/groceries/fish-steak/1.webp",
     "image_keyword": "groceries",
     "image_source_url": "https://cdn.dummyjson.com/product-images/groceries/fish-steak/thumbnail.webp",
     "description": "鱼排，属于食品生鲜分类。特色：seafood。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -809,7 +809,7 @@
     "tags": [
       "seafood"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "seafood"
     ],
@@ -825,8 +825,8 @@
     "category": "食品生鲜",
     "category_key": "groceries",
     "price": 1.29,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=qingjiao",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=qingjiao",
+    "image": "https://cdn.dummyjson.com/product-images/groceries/green-bell-pepper/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/groceries/green-bell-pepper/1.webp",
     "image_keyword": "groceries",
     "image_source_url": "https://cdn.dummyjson.com/product-images/groceries/green-bell-pepper/thumbnail.webp",
     "description": "青椒，属于食品生鲜分类。特色：vegetables。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -841,7 +841,7 @@
     "tags": [
       "vegetables"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "vegetables"
     ],
@@ -857,8 +857,8 @@
     "category": "食品生鲜",
     "category_key": "groceries",
     "price": 0.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=qinglajiao",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=qinglajiao",
+    "image": "https://cdn.dummyjson.com/product-images/groceries/green-chili-pepper/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/groceries/green-chili-pepper/1.webp",
     "image_keyword": "groceries",
     "image_source_url": "https://cdn.dummyjson.com/product-images/groceries/green-chili-pepper/thumbnail.webp",
     "description": "青辣椒，属于食品生鲜分类。特色：vegetables。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -873,7 +873,7 @@
     "tags": [
       "vegetables"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "vegetables"
     ],
@@ -889,8 +889,8 @@
     "category": "食品生鲜",
     "category_key": "groceries",
     "price": 6.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=fengmiguan",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=fengmiguan",
+    "image": "https://cdn.dummyjson.com/product-images/groceries/honey-jar/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/groceries/honey-jar/1.webp",
     "image_keyword": "groceries",
     "image_source_url": "https://cdn.dummyjson.com/product-images/groceries/honey-jar/thumbnail.webp",
     "description": "蜂蜜罐，属于食品生鲜分类。特色：condiments。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -905,7 +905,7 @@
     "tags": [
       "condiments"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "condiments"
     ],
@@ -921,8 +921,8 @@
     "category": "食品生鲜",
     "category_key": "groceries",
     "price": 5.49,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=bingqilin",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=bingqilin",
+    "image": "https://cdn.dummyjson.com/product-images/groceries/ice-cream/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/groceries/ice-cream/1.webp",
     "image_keyword": "groceries",
     "image_source_url": "https://cdn.dummyjson.com/product-images/groceries/ice-cream/thumbnail.webp",
     "description": "冰淇淋，属于食品生鲜分类。特色：desserts。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -937,7 +937,7 @@
     "tags": [
       "desserts"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "desserts"
     ],
@@ -953,8 +953,8 @@
     "category": "食品生鲜",
     "category_key": "groceries",
     "price": 3.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=guozhi",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=guozhi",
+    "image": "https://cdn.dummyjson.com/product-images/groceries/juice/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/groceries/juice/1.webp",
     "image_keyword": "groceries",
     "image_source_url": "https://cdn.dummyjson.com/product-images/groceries/juice/thumbnail.webp",
     "description": "果汁，属于食品生鲜分类。特色：beverages。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -969,7 +969,7 @@
     "tags": [
       "beverages"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "beverages"
     ],
@@ -985,8 +985,8 @@
     "category": "食品生鲜",
     "category_key": "groceries",
     "price": 2.49,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=mihoutao",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=mihoutao",
+    "image": "https://cdn.dummyjson.com/product-images/groceries/kiwi/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/groceries/kiwi/1.webp",
     "image_keyword": "groceries",
     "image_source_url": "https://cdn.dummyjson.com/product-images/groceries/kiwi/thumbnail.webp",
     "description": "猕猴桃，属于食品生鲜分类。特色：fruits。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -1001,7 +1001,7 @@
     "tags": [
       "fruits"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "fruits"
     ],
@@ -1017,8 +1017,8 @@
     "category": "食品生鲜",
     "category_key": "groceries",
     "price": 0.79,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=ningmeng",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=ningmeng",
+    "image": "https://cdn.dummyjson.com/product-images/groceries/lemon/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/groceries/lemon/1.webp",
     "image_keyword": "groceries",
     "image_source_url": "https://cdn.dummyjson.com/product-images/groceries/lemon/thumbnail.webp",
     "description": "柠檬，属于食品生鲜分类。特色：fruits。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -1033,7 +1033,7 @@
     "tags": [
       "fruits"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "fruits"
     ],
@@ -1049,8 +1049,8 @@
     "category": "食品生鲜",
     "category_key": "groceries",
     "price": 3.49,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=niunai",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=niunai",
+    "image": "https://cdn.dummyjson.com/product-images/groceries/milk/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/groceries/milk/1.webp",
     "image_keyword": "groceries",
     "image_source_url": "https://cdn.dummyjson.com/product-images/groceries/milk/thumbnail.webp",
     "description": "牛奶，属于食品生鲜分类。特色：dairy。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -1065,7 +1065,7 @@
     "tags": [
       "dairy"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "dairy"
     ],
@@ -1081,8 +1081,8 @@
     "category": "食品生鲜",
     "category_key": "groceries",
     "price": 4.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=product",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=product",
+    "image": "https://cdn.dummyjson.com/product-images/groceries/mulberry/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/groceries/mulberry/1.webp",
     "image_keyword": "groceries",
     "image_source_url": "https://cdn.dummyjson.com/product-images/groceries/mulberry/thumbnail.webp",
     "description": "Mulberry，属于食品生鲜分类。特色：fruits。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -1097,7 +1097,7 @@
     "tags": [
       "fruits"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "fruits"
     ],
@@ -1113,8 +1113,8 @@
     "category": "食品生鲜",
     "category_key": "groceries",
     "price": 7.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=quechaokafei",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=quechaokafei",
+    "image": "https://cdn.dummyjson.com/product-images/groceries/nescafe-coffee/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/groceries/nescafe-coffee/1.webp",
     "image_keyword": "groceries",
     "image_source_url": "https://cdn.dummyjson.com/product-images/groceries/nescafe-coffee/thumbnail.webp",
     "description": "雀巢咖啡，属于食品生鲜分类。特色：beverages、coffee。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -1131,7 +1131,7 @@
       "beverages",
       "coffee"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "beverages",
       "咖啡"
@@ -1148,8 +1148,8 @@
     "category": "食品生鲜",
     "category_key": "groceries",
     "price": 2.29,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=tudou",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=tudou",
+    "image": "https://cdn.dummyjson.com/product-images/groceries/potatoes/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/groceries/potatoes/1.webp",
     "image_keyword": "groceries",
     "image_source_url": "https://cdn.dummyjson.com/product-images/groceries/potatoes/thumbnail.webp",
     "description": "土豆，属于食品生鲜分类。特色：vegetables。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -1164,7 +1164,7 @@
     "tags": [
       "vegetables"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "vegetables"
     ],
@@ -1180,8 +1180,8 @@
     "category": "食品生鲜",
     "category_key": "groceries",
     "price": 19.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=danbaifen",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=danbaifen",
+    "image": "https://cdn.dummyjson.com/product-images/groceries/protein-powder/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/groceries/protein-powder/1.webp",
     "image_keyword": "groceries",
     "image_source_url": "https://cdn.dummyjson.com/product-images/groceries/protein-powder/thumbnail.webp",
     "description": "蛋白粉，属于食品生鲜分类。特色：health supplements。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -1196,7 +1196,7 @@
     "tags": [
       "health supplements"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "health supplements"
     ],
@@ -1212,8 +1212,8 @@
     "category": "食品生鲜",
     "category_key": "groceries",
     "price": 1.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=hongyangcong",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=hongyangcong",
+    "image": "https://cdn.dummyjson.com/product-images/groceries/red-onions/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/groceries/red-onions/1.webp",
     "image_keyword": "groceries",
     "image_source_url": "https://cdn.dummyjson.com/product-images/groceries/red-onions/thumbnail.webp",
     "description": "红洋葱，属于食品生鲜分类。特色：vegetables。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -1228,7 +1228,7 @@
     "tags": [
       "vegetables"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "vegetables"
     ],
@@ -1244,8 +1244,8 @@
     "category": "食品生鲜",
     "category_key": "groceries",
     "price": 5.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=dami",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=dami",
+    "image": "https://cdn.dummyjson.com/product-images/groceries/rice/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/groceries/rice/1.webp",
     "image_keyword": "groceries",
     "image_source_url": "https://cdn.dummyjson.com/product-images/groceries/rice/thumbnail.webp",
     "description": "大米，属于食品生鲜分类。特色：grains。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -1260,7 +1260,7 @@
     "tags": [
       "grains"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "grains"
     ],
@@ -1276,8 +1276,8 @@
     "category": "食品生鲜",
     "category_key": "groceries",
     "price": 1.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=ruanyinliao",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=ruanyinliao",
+    "image": "https://cdn.dummyjson.com/product-images/groceries/soft-drinks/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/groceries/soft-drinks/1.webp",
     "image_keyword": "groceries",
     "image_source_url": "https://cdn.dummyjson.com/product-images/groceries/soft-drinks/thumbnail.webp",
     "description": "软饮料，属于食品生鲜分类。特色：beverages。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -1292,7 +1292,7 @@
     "tags": [
       "beverages"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "beverages"
     ],
@@ -1308,8 +1308,8 @@
     "category": "食品生鲜",
     "category_key": "groceries",
     "price": 3.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=caomei",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=caomei",
+    "image": "https://cdn.dummyjson.com/product-images/groceries/strawberry/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/groceries/strawberry/1.webp",
     "image_keyword": "groceries",
     "image_source_url": "https://cdn.dummyjson.com/product-images/groceries/strawberry/thumbnail.webp",
     "description": "草莓，属于食品生鲜分类。特色：fruits。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -1324,7 +1324,7 @@
     "tags": [
       "fruits"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "fruits"
     ],
@@ -1340,8 +1340,8 @@
     "category": "食品生鲜",
     "category_key": "groceries",
     "price": 2.49,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=zhijinhe",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=zhijinhe",
+    "image": "https://cdn.dummyjson.com/product-images/groceries/tissue-paper-box/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/groceries/tissue-paper-box/1.webp",
     "image_keyword": "groceries",
     "image_source_url": "https://cdn.dummyjson.com/product-images/groceries/tissue-paper-box/thumbnail.webp",
     "description": "纸巾盒，属于食品生鲜分类。特色：household essentials。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -1356,7 +1356,7 @@
     "tags": [
       "household essentials"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "household essentials"
     ],
@@ -1372,8 +1372,8 @@
     "category": "食品生鲜",
     "category_key": "groceries",
     "price": 0.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=yinyongshui",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=yinyongshui",
+    "image": "https://cdn.dummyjson.com/product-images/groceries/water/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/groceries/water/1.webp",
     "image_keyword": "groceries",
     "image_source_url": "https://cdn.dummyjson.com/product-images/groceries/water/thumbnail.webp",
     "description": "饮用水，属于食品生鲜分类。特色：beverages。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -1388,7 +1388,7 @@
     "tags": [
       "beverages"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "beverages"
     ],
@@ -1404,8 +1404,8 @@
     "category": "家居装饰",
     "category_key": "home-decoration",
     "price": 59.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=zhuangshiqiuqian",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=zhuangshiqiuqian",
+    "image": "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/1.webp",
     "image_keyword": "home-decoration",
     "image_source_url": "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/thumbnail.webp",
     "description": "装饰秋千，属于家居装饰分类。特色：home decor、swing。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -1422,7 +1422,7 @@
       "home decor",
       "swing"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "home decor",
       "swing"
@@ -1439,8 +1439,8 @@
     "category": "家居装饰",
     "category_key": "home-decoration",
     "price": 29.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=jiatingshuxiangkuang",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=jiatingshuxiangkuang",
+    "image": "https://cdn.dummyjson.com/product-images/home-decoration/family-tree-photo-frame/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/home-decoration/family-tree-photo-frame/1.webp",
     "image_keyword": "home-decoration",
     "image_source_url": "https://cdn.dummyjson.com/product-images/home-decoration/family-tree-photo-frame/thumbnail.webp",
     "description": "家庭树相框，属于家居装饰分类。特色：home decor、photo frame。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -1457,7 +1457,7 @@
       "home decor",
       "photo frame"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "home decor",
       "photo frame"
@@ -1474,8 +1474,8 @@
     "category": "家居装饰",
     "category_key": "home-decoration",
     "price": 39.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=shineiguanshangzhiwu",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=shineiguanshangzhiwu",
+    "image": "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/1.webp",
     "image_keyword": "home-decoration",
     "image_source_url": "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/thumbnail.webp",
     "description": "室内观赏植物，属于家居装饰分类。特色：home decor、artificial plants。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -1492,7 +1492,7 @@
       "home decor",
       "artificial plants"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "home decor",
       "artificial plants"
@@ -1509,8 +1509,8 @@
     "category": "家居装饰",
     "category_key": "home-decoration",
     "price": 14.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=huapen",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=huapen",
+    "image": "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/1.webp",
     "image_keyword": "home-decoration",
     "image_source_url": "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/thumbnail.webp",
     "description": "花盆，属于家居装饰分类。特色：home decor、plant accessories。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -1527,7 +1527,7 @@
       "home decor",
       "plant accessories"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "home decor",
       "plant accessories"
@@ -1544,8 +1544,8 @@
     "category": "家居装饰",
     "category_key": "home-decoration",
     "price": 49.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=taideng",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=taideng",
+    "image": "https://cdn.dummyjson.com/product-images/home-decoration/table-lamp/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/home-decoration/table-lamp/1.webp",
     "image_keyword": "home-decoration",
     "image_source_url": "https://cdn.dummyjson.com/product-images/home-decoration/table-lamp/thumbnail.webp",
     "description": "台灯，属于家居装饰分类。特色：home decor、lighting。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -1562,7 +1562,7 @@
       "home decor",
       "lighting"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "home decor",
       "lighting"
@@ -1579,8 +1579,8 @@
     "category": "厨房用品",
     "category_key": "kitchen-accessories",
     "price": 7.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=zhuzhiguochan",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=zhuzhiguochan",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/bamboo-spatula/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/bamboo-spatula/1.webp",
     "image_keyword": "kitchen-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/bamboo-spatula/thumbnail.webp",
     "description": "竹制锅铲，属于厨房用品分类。特色：kitchen tools、utensils。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -1597,7 +1597,7 @@
       "kitchen tools",
       "utensils"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "kitchen tools",
       "utensils"
@@ -1614,8 +1614,8 @@
     "category": "厨房用品",
     "category_key": "kitchen-accessories",
     "price": 5.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=heiselvbei",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=heiselvbei",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/1.webp",
     "image_keyword": "kitchen-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/thumbnail.webp",
     "description": "黑色铝杯，属于厨房用品分类。特色：drinkware、cups。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -1632,7 +1632,7 @@
       "drinkware",
       "cups"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "drinkware",
       "cups"
@@ -1649,8 +1649,8 @@
     "category": "厨房用品",
     "category_key": "kitchen-accessories",
     "price": 9.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=heisedadanqi",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=heisedadanqi",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-whisk/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-whisk/1.webp",
     "image_keyword": "kitchen-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-whisk/thumbnail.webp",
     "description": "黑色打蛋器，属于厨房用品分类。特色：kitchen tools、utensils。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -1667,7 +1667,7 @@
       "kitchen tools",
       "utensils"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "kitchen tools",
       "utensils"
@@ -1684,8 +1684,8 @@
     "category": "厨房用品",
     "category_key": "kitchen-accessories",
     "price": 39.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=hezhuangjiaobanji",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=hezhuangjiaobanji",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/1.webp",
     "image_keyword": "kitchen-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/thumbnail.webp",
     "description": "盒装搅拌机，属于厨房用品分类。特色：kitchen appliances、blenders。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -1702,7 +1702,7 @@
       "kitchen appliances",
       "blenders"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "kitchen appliances",
       "blenders"
@@ -1719,8 +1719,8 @@
     "category": "厨房用品",
     "category_key": "kitchen-accessories",
     "price": 29.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=tangangchaoguo",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=tangangchaoguo",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/carbon-steel-wok/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/carbon-steel-wok/1.webp",
     "image_keyword": "kitchen-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/carbon-steel-wok/thumbnail.webp",
     "description": "碳钢炒锅，属于厨房用品分类。特色：cookware、woks。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -1737,7 +1737,7 @@
       "cookware",
       "woks"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "cookware",
       "woks"
@@ -1754,8 +1754,8 @@
     "category": "厨房用品",
     "category_key": "kitchen-accessories",
     "price": 12.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=zhenban",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=zhenban",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/chopping-board/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/chopping-board/1.webp",
     "image_keyword": "kitchen-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/chopping-board/thumbnail.webp",
     "description": "砧板，属于厨房用品分类。特色：kitchen tools、cutting boards。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -1772,7 +1772,7 @@
       "kitchen tools",
       "cutting boards"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "kitchen tools",
       "cutting boards"
@@ -1789,8 +1789,8 @@
     "category": "厨房用品",
     "category_key": "kitchen-accessories",
     "price": 8.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=ganjuzhazhiqihuangse",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=ganjuzhazhiqihuangse",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/citrus-squeezer-yellow/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/citrus-squeezer-yellow/1.webp",
     "image_keyword": "kitchen-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/citrus-squeezer-yellow/thumbnail.webp",
     "description": "柑橘榨汁器 黄色，属于厨房用品分类。特色：kitchen tools、juicers。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -1807,7 +1807,7 @@
       "kitchen tools",
       "juicers"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "kitchen tools",
       "juicers"
@@ -1824,8 +1824,8 @@
     "category": "厨房用品",
     "category_key": "kitchen-accessories",
     "price": 6.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=qiedanqi",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=qiedanqi",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/egg-slicer/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/egg-slicer/1.webp",
     "image_keyword": "kitchen-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/egg-slicer/thumbnail.webp",
     "description": "切蛋器，属于厨房用品分类。特色：kitchen tools、slicers。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -1842,7 +1842,7 @@
       "kitchen tools",
       "slicers"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "kitchen tools",
       "slicers"
@@ -1859,8 +1859,8 @@
     "category": "厨房用品",
     "category_key": "kitchen-accessories",
     "price": 49.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=dianluzao",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=dianluzao",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/electric-stove/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/electric-stove/1.webp",
     "image_keyword": "kitchen-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/electric-stove/thumbnail.webp",
     "description": "电炉灶，属于厨房用品分类。特色：kitchen appliances、cooktops。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -1877,7 +1877,7 @@
       "kitchen appliances",
       "cooktops"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "kitchen appliances",
       "cooktops"
@@ -1894,8 +1894,8 @@
     "category": "厨房用品",
     "category_key": "kitchen-accessories",
     "price": 9.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=xiwanglvshao",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=xiwanglvshao",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/fine-mesh-strainer/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/fine-mesh-strainer/1.webp",
     "image_keyword": "kitchen-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/fine-mesh-strainer/thumbnail.webp",
     "description": "细网滤勺，属于厨房用品分类。特色：kitchen tools、strainers。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -1912,7 +1912,7 @@
       "kitchen tools",
       "strainers"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "kitchen tools",
       "strainers"
@@ -1929,8 +1929,8 @@
     "category": "厨房用品",
     "category_key": "kitchen-accessories",
     "price": 3.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=chazi",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=chazi",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/fork/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/fork/1.webp",
     "image_keyword": "kitchen-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/fork/thumbnail.webp",
     "description": "叉子，属于厨房用品分类。特色：kitchen tools、utensils。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -1947,7 +1947,7 @@
       "kitchen tools",
       "utensils"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "kitchen tools",
       "utensils"
@@ -1964,8 +1964,8 @@
     "category": "厨房用品",
     "category_key": "kitchen-accessories",
     "price": 4.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=boli",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=boli",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/glass/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/glass/1.webp",
     "image_keyword": "kitchen-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/glass/thumbnail.webp",
     "description": "玻璃，属于厨房用品分类。特色：drinkware、glasses。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -1982,7 +1982,7 @@
       "drinkware",
       "glasses"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "drinkware",
       "眼镜"
@@ -1999,8 +1999,8 @@
     "category": "厨房用品",
     "category_key": "kitchen-accessories",
     "price": 10.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=heise",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=heise",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/grater-black/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/grater-black/1.webp",
     "image_keyword": "kitchen-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/grater-black/thumbnail.webp",
     "description": "Grater 黑色，属于厨房用品分类。特色：kitchen tools、graters。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -2017,7 +2017,7 @@
       "kitchen tools",
       "graters"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "kitchen tools",
       "graters"
@@ -2034,8 +2034,8 @@
     "category": "厨房用品",
     "category_key": "kitchen-accessories",
     "price": 34.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=shouchijiaobanqi",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=shouchijiaobanqi",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/hand-blender/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/hand-blender/1.webp",
     "image_keyword": "kitchen-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/hand-blender/thumbnail.webp",
     "description": "手持搅拌器，属于厨房用品分类。特色：kitchen appliances、blenders。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -2052,7 +2052,7 @@
       "kitchen appliances",
       "blenders"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "kitchen appliances",
       "blenders"
@@ -2069,8 +2069,8 @@
     "category": "厨房用品",
     "category_key": "kitchen-accessories",
     "price": 5.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=binggemuju",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=binggemuju",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/ice-cube-tray/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/ice-cube-tray/1.webp",
     "image_keyword": "kitchen-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/ice-cube-tray/thumbnail.webp",
     "description": "冰格模具，属于厨房用品分类。特色：kitchen tools、ice cube trays。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -2087,7 +2087,7 @@
       "kitchen tools",
       "ice cube trays"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "kitchen tools",
       "ice cube trays"
@@ -2104,8 +2104,8 @@
     "category": "厨房用品",
     "category_key": "kitchen-accessories",
     "price": 7.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=chufanglvwang",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=chufanglvwang",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/kitchen-sieve/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/kitchen-sieve/1.webp",
     "image_keyword": "kitchen-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/kitchen-sieve/thumbnail.webp",
     "description": "厨房滤网，属于厨房用品分类。特色：kitchen tools、strainers。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -2122,7 +2122,7 @@
       "kitchen tools",
       "strainers"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "kitchen tools",
       "strainers"
@@ -2139,8 +2139,8 @@
     "category": "厨房用品",
     "category_key": "kitchen-accessories",
     "price": 14.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=dao",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=dao",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/knife/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/knife/1.webp",
     "image_keyword": "kitchen-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/knife/thumbnail.webp",
     "description": "刀，属于厨房用品分类。特色：kitchen tools、cutlery。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -2157,7 +2157,7 @@
       "kitchen tools",
       "cutlery"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "kitchen tools",
       "cutlery"
@@ -2174,8 +2174,8 @@
     "category": "厨房用品",
     "category_key": "kitchen-accessories",
     "price": 12.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=biandanghe",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=biandanghe",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/lunch-box/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/lunch-box/1.webp",
     "image_keyword": "kitchen-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/lunch-box/thumbnail.webp",
     "description": "便当盒，属于厨房用品分类。特色：kitchen tools、storage。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -2192,7 +2192,7 @@
       "kitchen tools",
       "storage"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "kitchen tools",
       "storage"
@@ -2209,8 +2209,8 @@
     "category": "厨房用品",
     "category_key": "kitchen-accessories",
     "price": 89.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=weibolu",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=weibolu",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/microwave-oven/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/microwave-oven/1.webp",
     "image_keyword": "kitchen-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/microwave-oven/thumbnail.webp",
     "description": "微波炉，属于厨房用品分类。特色：kitchen appliances、microwaves。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -2227,7 +2227,7 @@
       "kitchen appliances",
       "microwaves"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "kitchen appliances",
       "microwaves"
@@ -2244,8 +2244,8 @@
     "category": "厨房用品",
     "category_key": "kitchen-accessories",
     "price": 15.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=makebeijia",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=makebeijia",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/mug-tree-stand/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/mug-tree-stand/1.webp",
     "image_keyword": "kitchen-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/mug-tree-stand/thumbnail.webp",
     "description": "马克杯架，属于厨房用品分类。特色：kitchen tools、organization。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -2262,7 +2262,7 @@
       "kitchen tools",
       "organization"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "kitchen tools",
       "organization"
@@ -2279,8 +2279,8 @@
     "category": "厨房用品",
     "category_key": "kitchen-accessories",
     "price": 24.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=pingdiguo",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=pingdiguo",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/pan/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/pan/1.webp",
     "image_keyword": "kitchen-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/pan/thumbnail.webp",
     "description": "平底锅，属于厨房用品分类。特色：cookware、pans。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -2297,7 +2297,7 @@
       "cookware",
       "pans"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "cookware",
       "pans"
@@ -2314,8 +2314,8 @@
     "category": "厨房用品",
     "category_key": "kitchen-accessories",
     "price": 3.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=panzi",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=panzi",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/plate/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/plate/1.webp",
     "image_keyword": "kitchen-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/plate/thumbnail.webp",
     "description": "盘子，属于厨房用品分类。特色：dinnerware、plates。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -2332,7 +2332,7 @@
       "dinnerware",
       "plates"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "dinnerware",
       "plates"
@@ -2349,8 +2349,8 @@
     "category": "厨房用品",
     "category_key": "kitchen-accessories",
     "price": 6.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=hongse",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=hongse",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/red-tongs/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/red-tongs/1.webp",
     "image_keyword": "kitchen-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/red-tongs/thumbnail.webp",
     "description": "红色 Tongs，属于厨房用品分类。特色：kitchen tools、tongs。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -2367,7 +2367,7 @@
       "kitchen tools",
       "tongs"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "kitchen tools",
       "tongs"
@@ -2384,8 +2384,8 @@
     "category": "厨房用品",
     "category_key": "kitchen-accessories",
     "price": 39.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=daiboligaiyinguo",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=daiboligaiyinguo",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/silver-pot-with-glass-cap/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/silver-pot-with-glass-cap/1.webp",
     "image_keyword": "kitchen-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/silver-pot-with-glass-cap/thumbnail.webp",
     "description": "带玻璃盖银锅，属于厨房用品分类。特色：cookware、pots。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -2402,7 +2402,7 @@
       "cookware",
       "pots"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "cookware",
       "pots"
@@ -2419,8 +2419,8 @@
     "category": "厨房用品",
     "category_key": "kitchen-accessories",
     "price": 8.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=louchan",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=louchan",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/slotted-turner/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/slotted-turner/1.webp",
     "image_keyword": "kitchen-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/slotted-turner/thumbnail.webp",
     "description": "漏铲，属于厨房用品分类。特色：kitchen tools、turners。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -2437,7 +2437,7 @@
       "kitchen tools",
       "turners"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "kitchen tools",
       "turners"
@@ -2454,8 +2454,8 @@
     "category": "厨房用品",
     "category_key": "kitchen-accessories",
     "price": 19.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=xiangliaojia",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=xiangliaojia",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/spice-rack/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/spice-rack/1.webp",
     "image_keyword": "kitchen-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/spice-rack/thumbnail.webp",
     "description": "香料架，属于厨房用品分类。特色：kitchen tools、organization。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -2472,7 +2472,7 @@
       "kitchen tools",
       "organization"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "kitchen tools",
       "organization"
@@ -2489,8 +2489,8 @@
     "category": "厨房用品",
     "category_key": "kitchen-accessories",
     "price": 4.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=shaozi",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=shaozi",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/spoon/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/spoon/1.webp",
     "image_keyword": "kitchen-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/spoon/thumbnail.webp",
     "description": "勺子，属于厨房用品分类。特色：kitchen tools、utensils。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -2507,7 +2507,7 @@
       "kitchen tools",
       "utensils"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "kitchen tools",
       "utensils"
@@ -2524,8 +2524,8 @@
     "category": "厨房用品",
     "category_key": "kitchen-accessories",
     "price": 16.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=tuopan",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=tuopan",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/tray/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/tray/1.webp",
     "image_keyword": "kitchen-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/tray/thumbnail.webp",
     "description": "托盘，属于厨房用品分类。特色：serveware、trays。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -2542,7 +2542,7 @@
       "serveware",
       "trays"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "serveware",
       "trays"
@@ -2559,8 +2559,8 @@
     "category": "厨房用品",
     "category_key": "kitchen-accessories",
     "price": 11.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=muzhiganmianzhang",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=muzhiganmianzhang",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/wooden-rolling-pin/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/wooden-rolling-pin/1.webp",
     "image_keyword": "kitchen-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/wooden-rolling-pin/thumbnail.webp",
     "description": "木质擀面杖，属于厨房用品分类。特色：kitchen tools、baking。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -2577,7 +2577,7 @@
       "kitchen tools",
       "baking"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "kitchen tools",
       "baking"
@@ -2594,8 +2594,8 @@
     "category": "厨房用品",
     "category_key": "kitchen-accessories",
     "price": 5.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=huangsexiaopiqi",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=huangsexiaopiqi",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/yellow-peeler/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/kitchen-accessories/yellow-peeler/1.webp",
     "image_keyword": "kitchen-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/kitchen-accessories/yellow-peeler/thumbnail.webp",
     "description": "黄色削皮器，属于厨房用品分类。特色：kitchen tools、peelers。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -2612,7 +2612,7 @@
       "kitchen tools",
       "peelers"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "kitchen tools",
       "peelers"
@@ -2629,8 +2629,8 @@
     "category": "数码电子",
     "category_key": "laptops",
     "price": 1999.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=pingguohuise",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=pingguohuise",
+    "image": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/1.webp",
     "image_keyword": "laptops",
     "image_source_url": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp",
     "description": "苹果 MacBook Pro 14 Inch Space 灰色，属于数码电子分类。品牌：Apple。特色：laptops、apple。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -2647,7 +2647,7 @@
       "laptops",
       "apple"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "laptops",
       "苹果"
@@ -2664,8 +2664,8 @@
     "category": "数码电子",
     "category_key": "laptops",
     "price": 1799.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=huashuobijibendiannao",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=huashuobijibendiannao",
+    "image": "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/1.webp",
     "image_keyword": "laptops",
     "image_source_url": "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/thumbnail.webp",
     "description": "华硕 Zenbook Pro Dual Screen 笔记本电脑，属于数码电子分类。品牌：Asus。特色：laptops。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -2680,7 +2680,7 @@
     "tags": [
       "laptops"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "laptops"
     ],
@@ -2696,8 +2696,8 @@
     "category": "数码电子",
     "category_key": "laptops",
     "price": 1399.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=huawei",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=huawei",
+    "image": "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/1.webp",
     "image_keyword": "laptops",
     "image_source_url": "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/thumbnail.webp",
     "description": "华为 MateBook X Pro，属于数码电子分类。品牌：Huawei。特色：laptops。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -2712,7 +2712,7 @@
     "tags": [
       "laptops"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "laptops"
     ],
@@ -2728,8 +2728,8 @@
     "category": "数码电子",
     "category_key": "laptops",
     "price": 1099.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=lianxiang",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=lianxiang",
+    "image": "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/1.webp",
     "image_keyword": "laptops",
     "image_source_url": "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/thumbnail.webp",
     "description": "联想 Yoga 920，属于数码电子分类。品牌：Lenovo。特色：laptops。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -2744,7 +2744,7 @@
     "tags": [
       "laptops"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "laptops"
     ],
@@ -2760,8 +2760,8 @@
     "category": "数码电子",
     "category_key": "laptops",
     "price": 1499.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=daierbijibendiannao",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=daierbijibendiannao",
+    "image": "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/1.webp",
     "image_keyword": "laptops",
     "image_source_url": "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/thumbnail.webp",
     "description": "New 戴尔 XPS 13 9300 笔记本电脑，属于数码电子分类。品牌：Dell。特色：laptops。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -2776,7 +2776,7 @@
     "tags": [
       "laptops"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "laptops"
     ],
@@ -2792,8 +2792,8 @@
     "category": "男士服饰",
     "category_key": "mens-shirts",
     "price": 29.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=lanheigewenchenshan",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=lanheigewenchenshan",
+    "image": "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/1.webp",
     "image_keyword": "mens-shirts",
     "image_source_url": "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/thumbnail.webp",
     "description": "蓝黑格纹衬衫，属于男士服饰分类。品牌：Fashion Trends。特色：clothing、men's shirts。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -2811,7 +2811,7 @@
       "clothing",
       "men's shirts"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "clothing",
       "men's shirts"
@@ -2828,8 +2828,8 @@
     "category": "男士服饰",
     "category_key": "mens-shirts",
     "price": 24.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=jijiananshixu",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=jijiananshixu",
+    "image": "https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/1.webp",
     "image_keyword": "mens-shirts",
     "image_source_url": "https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/thumbnail.webp",
     "description": "技嘉 Aorus 男士 T 恤，属于男士服饰分类。品牌：Gigabyte。特色：clothing、men's t-shirts。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -2847,7 +2847,7 @@
       "clothing",
       "men's t-shirts"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "clothing",
       "men's t-shirts"
@@ -2864,8 +2864,8 @@
     "category": "男士服饰",
     "category_key": "mens-shirts",
     "price": 34.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=nanshigewenchenshan",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=nanshigewenchenshan",
+    "image": "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/1.webp",
     "image_keyword": "mens-shirts",
     "image_source_url": "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/thumbnail.webp",
     "description": "男士格纹衬衫，属于男士服饰分类。品牌：Classic Wear。特色：clothing、men's shirts。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -2883,7 +2883,7 @@
       "clothing",
       "men's shirts"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "clothing",
       "men's shirts"
@@ -2900,8 +2900,8 @@
     "category": "男士服饰",
     "category_key": "mens-shirts",
     "price": 19.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=nanshiduanxiuchenshan",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=nanshiduanxiuchenshan",
+    "image": "https://cdn.dummyjson.com/product-images/mens-shirts/man-short-sleeve-shirt/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mens-shirts/man-short-sleeve-shirt/1.webp",
     "image_keyword": "mens-shirts",
     "image_source_url": "https://cdn.dummyjson.com/product-images/mens-shirts/man-short-sleeve-shirt/thumbnail.webp",
     "description": "男士短袖衬衫，属于男士服饰分类。品牌：Casual Comfort。特色：clothing、men's shirts。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -2919,7 +2919,7 @@
       "clothing",
       "men's shirts"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "clothing",
       "men's shirts"
@@ -2936,8 +2936,8 @@
     "category": "男士服饰",
     "category_key": "mens-shirts",
     "price": 27.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=nanshigewenchenshan",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=nanshigewenchenshan",
+    "image": "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/1.webp",
     "image_keyword": "mens-shirts",
     "image_source_url": "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/thumbnail.webp",
     "description": "男士格纹衬衫，属于男士服饰分类。品牌：Urban Chic。特色：clothing、men's shirts。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -2955,7 +2955,7 @@
       "clothing",
       "men's shirts"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "clothing",
       "men's shirts"
@@ -2972,8 +2972,8 @@
     "category": "运动户外",
     "category_key": "mens-shoes",
     "price": 149.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=naikehongseheise",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=naikehongseheise",
+    "image": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/1.webp",
     "image_keyword": "mens-shoes",
     "image_source_url": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/thumbnail.webp",
     "description": "耐克 Air Jordan 1 红色 And 黑色，属于运动户外分类。品牌：Nike。特色：footwear、athletic shoes。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -2991,7 +2991,7 @@
       "footwear",
       "athletic shoes"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "footwear",
       "athletic shoes"
@@ -3008,8 +3008,8 @@
     "category": "运动户外",
     "category_key": "mens-shoes",
     "price": 79.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=naikebangqiudingxie",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=naikebangqiudingxie",
+    "image": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/1.webp",
     "image_keyword": "mens-shoes",
     "image_source_url": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/thumbnail.webp",
     "description": "耐克棒球钉鞋，属于运动户外分类。品牌：Nike。特色：footwear、sports cleats。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -3027,7 +3027,7 @@
       "footwear",
       "sports cleats"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "footwear",
       "sports cleats"
@@ -3044,8 +3044,8 @@
     "category": "运动户外",
     "category_key": "mens-shoes",
     "price": 89.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=biaomayundongxie",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=biaomayundongxie",
+    "image": "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/1.webp",
     "image_keyword": "mens-shoes",
     "image_source_url": "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/thumbnail.webp",
     "description": "彪马 Future Rider 运动鞋，属于运动户外分类。品牌：Puma。特色：footwear、casual shoes。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -3063,7 +3063,7 @@
       "footwear",
       "casual shoes"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "footwear",
       "casual shoes"
@@ -3080,8 +3080,8 @@
     "category": "运动户外",
     "category_key": "mens-shoes",
     "price": 119.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=mibaihongyundongxie",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=mibaihongyundongxie",
+    "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/1.webp",
     "image_keyword": "mens-shoes",
     "image_source_url": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp",
     "description": "米白红运动鞋，属于运动户外分类。品牌：Off White。特色：footwear、athletic shoes。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -3099,7 +3099,7 @@
       "footwear",
       "athletic shoes"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "footwear",
       "athletic shoes"
@@ -3116,8 +3116,8 @@
     "category": "运动户外",
     "category_key": "mens-shoes",
     "price": 109.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=mibaihongyundongxie",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=mibaihongyundongxie",
+    "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/1.webp",
     "image_keyword": "mens-shoes",
     "image_source_url": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/thumbnail.webp",
     "description": "米白红运动鞋，属于运动户外分类。品牌：Off White。特色：footwear、casual shoes。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -3135,7 +3135,7 @@
       "footwear",
       "casual shoes"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "footwear",
       "casual shoes"
@@ -3152,8 +3152,8 @@
     "category": "钟表配饰",
     "category_key": "mens-watches",
     "price": 89.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=zongsepidaishoubiao",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=zongsepidaishoubiao",
+    "image": "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/1.webp",
     "image_keyword": "mens-watches",
     "image_source_url": "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/thumbnail.webp",
     "description": "棕色皮带手表，属于钟表配饰分类。品牌：Fashion Timepieces。特色：watches、leather watches。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -3171,7 +3171,7 @@
       "watches",
       "leather watches"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "watches",
       "leather watches"
@@ -3188,8 +3188,8 @@
     "category": "钟表配饰",
     "category_key": "mens-watches",
     "price": 1499.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=langqinmingjiangxilie",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=langqinmingjiangxilie",
+    "image": "https://cdn.dummyjson.com/product-images/mens-watches/longines-master-collection/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mens-watches/longines-master-collection/1.webp",
     "image_keyword": "mens-watches",
     "image_source_url": "https://cdn.dummyjson.com/product-images/mens-watches/longines-master-collection/thumbnail.webp",
     "description": "浪琴名匠系列，属于钟表配饰分类。品牌：Longines。特色：watches、luxury watches。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -3207,7 +3207,7 @@
       "watches",
       "luxury watches"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "watches",
       "luxury watches"
@@ -3224,8 +3224,8 @@
     "category": "钟表配饰",
     "category_key": "mens-watches",
     "price": 8999.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=laolishiheipanrili",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=laolishiheipanrili",
+    "image": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/1.webp",
     "image_keyword": "mens-watches",
     "image_source_url": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/thumbnail.webp",
     "description": "劳力士 Cellini 黑盘日历，属于钟表配饰分类。品牌：Rolex。特色：watches、luxury watches。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -3243,7 +3243,7 @@
       "watches",
       "luxury watches"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "watches",
       "luxury watches"
@@ -3260,8 +3260,8 @@
     "category": "钟表配饰",
     "category_key": "mens-watches",
     "price": 12999.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=laolishiyuexiang",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=laolishiyuexiang",
+    "image": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-moonphase/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-moonphase/1.webp",
     "image_keyword": "mens-watches",
     "image_source_url": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-moonphase/thumbnail.webp",
     "description": "劳力士 Cellini 月相，属于钟表配饰分类。品牌：Rolex。特色：watches、luxury watches。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -3279,7 +3279,7 @@
       "watches",
       "luxury watches"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "watches",
       "luxury watches"
@@ -3296,8 +3296,8 @@
     "category": "钟表配饰",
     "category_key": "mens-watches",
     "price": 10999.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=laolishirizhixing",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=laolishirizhixing",
+    "image": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-datejust/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-datejust/1.webp",
     "image_keyword": "mens-watches",
     "image_source_url": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-datejust/thumbnail.webp",
     "description": "劳力士日志型，属于钟表配饰分类。品牌：Rolex。特色：watches、luxury watches。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -3315,7 +3315,7 @@
       "watches",
       "luxury watches"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "watches",
       "luxury watches"
@@ -3332,8 +3332,8 @@
     "category": "钟表配饰",
     "category_key": "mens-watches",
     "price": 13999.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=laolishiqianhangzhe",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=laolishiqianhangzhe",
+    "image": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-submariner-watch/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-submariner-watch/1.webp",
     "image_keyword": "mens-watches",
     "image_source_url": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-submariner-watch/thumbnail.webp",
     "description": "劳力士潜航者，属于钟表配饰分类。品牌：Rolex。特色：watches、luxury watches。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -3351,7 +3351,7 @@
       "watches",
       "luxury watches"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "watches",
       "luxury watches"
@@ -3368,8 +3368,8 @@
     "category": "数码电子",
     "category_key": "mobile-accessories",
     "price": 99.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=yamaxun",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=yamaxun",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/1.webp",
     "image_keyword": "mobile-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/thumbnail.webp",
     "description": "亚马逊 Echo Plus，属于数码电子分类。品牌：Amazon。特色：electronics、smart speakers。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -3387,7 +3387,7 @@
       "electronics",
       "smart speakers"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "electronics",
       "smart speakers"
@@ -3404,8 +3404,8 @@
     "category": "数码电子",
     "category_key": "mobile-accessories",
     "price": 129.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=pingguo",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=pingguo",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/1.webp",
     "image_keyword": "mobile-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/thumbnail.webp",
     "description": "苹果 AirPods，属于数码电子分类。品牌：Apple。特色：electronics、wireless earphones。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -3423,7 +3423,7 @@
       "electronics",
       "wireless earphones"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "electronics",
       "wireless earphones"
@@ -3440,8 +3440,8 @@
     "category": "数码电子",
     "category_key": "mobile-accessories",
     "price": 549.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=pingguoyinse",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=pingguoyinse",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/1.webp",
     "image_keyword": "mobile-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/thumbnail.webp",
     "description": "苹果 AirPods Max 银色，属于数码电子分类。品牌：Apple。特色：electronics、over-ear headphones。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -3459,7 +3459,7 @@
       "electronics",
       "over-ear headphones"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "electronics",
       "over-ear headphones"
@@ -3476,8 +3476,8 @@
     "category": "数码电子",
     "category_key": "mobile-accessories",
     "price": 79.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=pingguowuxianchongdianqi",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=pingguowuxianchongdianqi",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/1.webp",
     "image_keyword": "mobile-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/thumbnail.webp",
     "description": "苹果 AirPower 无线充电器，属于数码电子分类。品牌：Apple。特色：electronics、wireless chargers。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -3495,7 +3495,7 @@
       "electronics",
       "wireless chargers"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "electronics",
       "wireless chargers"
@@ -3512,8 +3512,8 @@
     "category": "数码电子",
     "category_key": "mobile-accessories",
     "price": 99.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=pingguoshenkonghui",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=pingguoshenkonghui",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/1.webp",
     "image_keyword": "mobile-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/thumbnail.webp",
     "description": "苹果 HomePod Mini 深空灰，属于数码电子分类。品牌：Apple。特色：electronics、smart speakers。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -3531,7 +3531,7 @@
       "electronics",
       "smart speakers"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "electronics",
       "smart speakers"
@@ -3548,8 +3548,8 @@
     "category": "数码电子",
     "category_key": "mobile-accessories",
     "price": 19.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=pingguochongdianqi",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=pingguochongdianqi",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-iphone-charger/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-iphone-charger/1.webp",
     "image_keyword": "mobile-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-iphone-charger/thumbnail.webp",
     "description": "苹果 iPhone 充电器，属于数码电子分类。品牌：Apple。特色：electronics、chargers。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -3567,7 +3567,7 @@
       "electronics",
       "chargers"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "electronics",
       "chargers"
@@ -3584,8 +3584,8 @@
     "category": "数码电子",
     "category_key": "mobile-accessories",
     "price": 99.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=pingguodianchibao",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=pingguodianchibao",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/1.webp",
     "image_keyword": "mobile-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/thumbnail.webp",
     "description": "苹果 MagSafe 电池包，属于数码电子分类。品牌：Apple。特色：electronics、power banks。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -3603,7 +3603,7 @@
       "electronics",
       "power banks"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "electronics",
       "power banks"
@@ -3620,8 +3620,8 @@
     "category": "数码电子",
     "category_key": "mobile-accessories",
     "price": 349.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=pingguoshoubiaojinse",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=pingguoshoubiaojinse",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/1.webp",
     "image_keyword": "mobile-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/thumbnail.webp",
     "description": "苹果 手表 Series 4 金色，属于数码电子分类。品牌：Apple。特色：electronics、smartwatches。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -3639,7 +3639,7 @@
       "electronics",
       "smartwatches"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "electronics",
       "smartwatches"
@@ -3656,8 +3656,8 @@
     "category": "数码电子",
     "category_key": "mobile-accessories",
     "price": 49.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=wuxianerji",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=wuxianerji",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/1.webp",
     "image_keyword": "mobile-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/thumbnail.webp",
     "description": "Beats Flex 无线耳机，属于数码电子分类。品牌：Beats。特色：electronics、wireless earphones。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -3675,7 +3675,7 @@
       "electronics",
       "wireless earphones"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "electronics",
       "wireless earphones"
@@ -3692,8 +3692,8 @@
     "category": "数码电子",
     "category_key": "mobile-accessories",
     "price": 29.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=guijiaobaohukemeizise",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=guijiaobaohukemeizise",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/1.webp",
     "image_keyword": "mobile-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/thumbnail.webp",
     "description": "iPhone 12 MagSafe 硅胶保护壳 梅子色，属于数码电子分类。品牌：Apple。特色：electronics、phone accessories。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -3711,7 +3711,7 @@
       "electronics",
       "phone accessories"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "electronics",
       "phone accessories"
@@ -3728,8 +3728,8 @@
     "category": "数码电子",
     "category_key": "mobile-accessories",
     "price": 19.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=zipaigan",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=zipaigan",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/monopod/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/monopod/1.webp",
     "image_keyword": "mobile-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/monopod/thumbnail.webp",
     "description": "自拍杆，属于数码电子分类。品牌：TechGear。特色：electronics、camera accessories。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -3747,7 +3747,7 @@
       "electronics",
       "camera accessories"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "electronics",
       "camera accessories"
@@ -3764,8 +3764,8 @@
     "category": "数码电子",
     "category_key": "mobile-accessories",
     "price": 14.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=zipaibuguangdeng",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=zipaibuguangdeng",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-lamp-with-iphone/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-lamp-with-iphone/1.webp",
     "image_keyword": "mobile-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-lamp-with-iphone/thumbnail.webp",
     "description": "iPhone 自拍补光灯，属于数码电子分类。品牌：GadgetMaster。特色：electronics、selfie accessories。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -3783,7 +3783,7 @@
       "electronics",
       "selfie accessories"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "electronics",
       "selfie accessories"
@@ -3800,8 +3800,8 @@
     "category": "数码电子",
     "category_key": "mobile-accessories",
     "price": 12.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=zipaigan",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=zipaigan",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-stick-monopod/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-stick-monopod/1.webp",
     "image_keyword": "mobile-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-stick-monopod/thumbnail.webp",
     "description": "自拍杆，属于数码电子分类。品牌：SnapTech。特色：electronics、selfie accessories。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -3819,7 +3819,7 @@
       "electronics",
       "selfie accessories"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "electronics",
       "selfie accessories"
@@ -3836,8 +3836,8 @@
     "category": "数码电子",
     "category_key": "mobile-accessories",
     "price": 499.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=yanboshishexiangjisanjiaojia",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=yanboshishexiangjisanjiaojia",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/tv-studio-camera-pedestal/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/mobile-accessories/tv-studio-camera-pedestal/1.webp",
     "image_keyword": "mobile-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/mobile-accessories/tv-studio-camera-pedestal/thumbnail.webp",
     "description": "演播室摄像机三脚架，属于数码电子分类。品牌：ProVision。特色：electronics、camera accessories。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -3855,7 +3855,7 @@
       "electronics",
       "camera accessories"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "electronics",
       "camera accessories"
@@ -3872,8 +3872,8 @@
     "category": "摩托车",
     "category_key": "motorcycle",
     "price": 3999.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=tongyongmotuoche",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=tongyongmotuoche",
+    "image": "https://cdn.dummyjson.com/product-images/motorcycle/generic-motorcycle/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/motorcycle/generic-motorcycle/1.webp",
     "image_keyword": "motorcycle",
     "image_source_url": "https://cdn.dummyjson.com/product-images/motorcycle/generic-motorcycle/thumbnail.webp",
     "description": "通用摩托车，属于摩托车分类。品牌：Generic Motors。特色：motorcycles。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -3889,7 +3889,7 @@
     "tags": [
       "motorcycles"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "motorcycles"
     ],
@@ -3905,8 +3905,8 @@
     "category": "摩托车",
     "category_key": "motorcycle",
     "price": 8999.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=chuanqi",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=chuanqi",
+    "image": "https://cdn.dummyjson.com/product-images/motorcycle/kawasaki-z800/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/motorcycle/kawasaki-z800/1.webp",
     "image_keyword": "motorcycle",
     "image_source_url": "https://cdn.dummyjson.com/product-images/motorcycle/kawasaki-z800/thumbnail.webp",
     "description": "川崎 Z800，属于摩托车分类。品牌：Kawasaki。特色：motorcycles、sportbikes。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -3924,7 +3924,7 @@
       "motorcycles",
       "sportbikes"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "motorcycles",
       "sportbikes"
@@ -3941,8 +3941,8 @@
     "category": "摩托车",
     "category_key": "motorcycle",
     "price": 14999.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=product",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=product",
+    "image": "https://cdn.dummyjson.com/product-images/motorcycle/motogp-ci.h1/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/motorcycle/motogp-ci.h1/1.webp",
     "image_keyword": "motorcycle",
     "image_source_url": "https://cdn.dummyjson.com/product-images/motorcycle/motogp-ci.h1/thumbnail.webp",
     "description": "MotoGP CI.H1，属于摩托车分类。品牌：MotoGP。特色：motorcycles、sportbikes。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -3960,7 +3960,7 @@
       "motorcycles",
       "sportbikes"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "motorcycles",
       "sportbikes"
@@ -3977,8 +3977,8 @@
     "category": "摩托车",
     "category_key": "motorcycle",
     "price": 2999.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=tabanmotuoche",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=tabanmotuoche",
+    "image": "https://cdn.dummyjson.com/product-images/motorcycle/scooter-motorcycle/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/motorcycle/scooter-motorcycle/1.webp",
     "image_keyword": "motorcycle",
     "image_source_url": "https://cdn.dummyjson.com/product-images/motorcycle/scooter-motorcycle/thumbnail.webp",
     "description": "踏板摩托车，属于摩托车分类。品牌：ScootMaster。特色：motorcycles、scooters。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -3996,7 +3996,7 @@
       "motorcycles",
       "scooters"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "motorcycles",
       "scooters"
@@ -4013,8 +4013,8 @@
     "category": "摩托车",
     "category_key": "motorcycle",
     "price": 7499.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=yundongmotuoche",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=yundongmotuoche",
+    "image": "https://cdn.dummyjson.com/product-images/motorcycle/sportbike-motorcycle/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/motorcycle/sportbike-motorcycle/1.webp",
     "image_keyword": "motorcycle",
     "image_source_url": "https://cdn.dummyjson.com/product-images/motorcycle/sportbike-motorcycle/thumbnail.webp",
     "description": "运动摩托车，属于摩托车分类。品牌：SpeedMaster。特色：motorcycles、sportbikes。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -4032,7 +4032,7 @@
       "motorcycles",
       "sportbikes"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "motorcycles",
       "sportbikes"
@@ -4049,8 +4049,8 @@
     "category": "美妆个护",
     "category_key": "skin-care",
     "price": 8.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=xishouye",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=xishouye",
+    "image": "https://cdn.dummyjson.com/product-images/skin-care/attitude-super-leaves-hand-soap/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/skin-care/attitude-super-leaves-hand-soap/1.webp",
     "image_keyword": "skin-care",
     "image_source_url": "https://cdn.dummyjson.com/product-images/skin-care/attitude-super-leaves-hand-soap/thumbnail.webp",
     "description": "Attitude 洗手液，属于美妆个护分类。品牌：Attitude。特色：personal care、hand soap。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -4068,7 +4068,7 @@
       "personal care",
       "hand soap"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "personal care",
       "hand soap"
@@ -4085,8 +4085,8 @@
     "category": "美妆个护",
     "category_key": "skin-care",
     "price": 12.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=yulanyourumuguozirunmuyulu",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=yulanyourumuguozirunmuyulu",
+    "image": "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/1.webp",
     "image_keyword": "skin-care",
     "image_source_url": "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/thumbnail.webp",
     "description": "玉兰油乳木果滋润沐浴露，属于美妆个护分类。品牌：Olay。特色：personal care、body wash。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -4104,7 +4104,7 @@
       "personal care",
       "body wash"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "personal care",
       "body wash"
@@ -4121,8 +4121,8 @@
     "category": "美妆个护",
     "category_key": "skin-care",
     "price": 9.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=fanshilinnanshimianbushentiru",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=fanshilinnanshimianbushentiru",
+    "image": "https://cdn.dummyjson.com/product-images/skin-care/vaseline-men-body-and-face-lotion/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/skin-care/vaseline-men-body-and-face-lotion/1.webp",
     "image_keyword": "skin-care",
     "image_source_url": "https://cdn.dummyjson.com/product-images/skin-care/vaseline-men-body-and-face-lotion/thumbnail.webp",
     "description": "凡士林男士面部身体乳，属于美妆个护分类。品牌：Vaseline。特色：personal care、body lotion。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -4140,7 +4140,7 @@
       "personal care",
       "body lotion"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "personal care",
       "body lotion"
@@ -4157,8 +4157,8 @@
     "category": "数码电子",
     "category_key": "smartphones",
     "price": 199.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=pingguo",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=pingguo",
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/1.webp",
     "image_keyword": "smartphones",
     "image_source_url": "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp",
     "description": "苹果 iPhone 5s，属于数码电子分类。品牌：Apple。特色：smartphones、apple。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -4175,7 +4175,7 @@
       "smartphones",
       "apple"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "smartphones",
       "苹果"
@@ -4192,8 +4192,8 @@
     "category": "数码电子",
     "category_key": "smartphones",
     "price": 299.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=pingguo",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=pingguo",
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/1.webp",
     "image_keyword": "smartphones",
     "image_source_url": "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/thumbnail.webp",
     "description": "苹果 iPhone 6，属于数码电子分类。品牌：Apple。特色：smartphones、apple。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -4210,7 +4210,7 @@
       "smartphones",
       "apple"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "smartphones",
       "苹果"
@@ -4227,8 +4227,8 @@
     "category": "数码电子",
     "category_key": "smartphones",
     "price": 1099.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=pingguo",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=pingguo",
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/1.webp",
     "image_keyword": "smartphones",
     "image_source_url": "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/thumbnail.webp",
     "description": "苹果 iPhone 13 Pro，属于数码电子分类。品牌：Apple。特色：smartphones、apple。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -4245,7 +4245,7 @@
       "smartphones",
       "apple"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "smartphones",
       "苹果"
@@ -4262,8 +4262,8 @@
     "category": "数码电子",
     "category_key": "smartphones",
     "price": 899.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=pingguo",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=pingguo",
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/1.webp",
     "image_keyword": "smartphones",
     "image_source_url": "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/thumbnail.webp",
     "description": "苹果 iPhone X，属于数码电子分类。品牌：Apple。特色：smartphones、apple。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -4280,7 +4280,7 @@
       "smartphones",
       "apple"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "smartphones",
       "苹果"
@@ -4297,8 +4297,8 @@
     "category": "数码电子",
     "category_key": "smartphones",
     "price": 249.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=product",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=product",
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/1.webp",
     "image_keyword": "smartphones",
     "image_source_url": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp",
     "description": "OPPO A57，属于数码电子分类。品牌：Oppo。特色：smartphones、oppo。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -4315,7 +4315,7 @@
       "smartphones",
       "oppo"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "smartphones",
       "OPPO"
@@ -4332,8 +4332,8 @@
     "category": "数码电子",
     "category_key": "smartphones",
     "price": 399.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=product",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=product",
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/1.webp",
     "image_keyword": "smartphones",
     "image_source_url": "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/thumbnail.webp",
     "description": "OPPO F19 Pro Plus，属于数码电子分类。品牌：Oppo。特色：smartphones、oppo。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -4350,7 +4350,7 @@
       "smartphones",
       "oppo"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "smartphones",
       "OPPO"
@@ -4367,8 +4367,8 @@
     "category": "数码电子",
     "category_key": "smartphones",
     "price": 299.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=product",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=product",
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/1.webp",
     "image_keyword": "smartphones",
     "image_source_url": "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/thumbnail.webp",
     "description": "OPPO K1，属于数码电子分类。品牌：Oppo。特色：smartphones、oppo。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -4385,7 +4385,7 @@
       "smartphones",
       "oppo"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "smartphones",
       "OPPO"
@@ -4402,8 +4402,8 @@
     "category": "数码电子",
     "category_key": "smartphones",
     "price": 149.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=product",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=product",
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/1.webp",
     "image_keyword": "smartphones",
     "image_source_url": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp",
     "description": "realme C35，属于数码电子分类。品牌：Realme。特色：smartphones、realme。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -4420,7 +4420,7 @@
       "smartphones",
       "realme"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "smartphones",
       "realme"
@@ -4437,8 +4437,8 @@
     "category": "数码电子",
     "category_key": "smartphones",
     "price": 299.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=product",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=product",
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/realme-x/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/smartphones/realme-x/1.webp",
     "image_keyword": "smartphones",
     "image_source_url": "https://cdn.dummyjson.com/product-images/smartphones/realme-x/thumbnail.webp",
     "description": "realme X，属于数码电子分类。品牌：Realme。特色：smartphones、realme。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -4455,7 +4455,7 @@
       "smartphones",
       "realme"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "smartphones",
       "realme"
@@ -4472,8 +4472,8 @@
     "category": "数码电子",
     "category_key": "smartphones",
     "price": 349.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=product",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=product",
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/realme-xt/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/smartphones/realme-xt/1.webp",
     "image_keyword": "smartphones",
     "image_source_url": "https://cdn.dummyjson.com/product-images/smartphones/realme-xt/thumbnail.webp",
     "description": "realme XT，属于数码电子分类。品牌：Realme。特色：smartphones、realme。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -4490,7 +4490,7 @@
       "smartphones",
       "realme"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "smartphones",
       "realme"
@@ -4507,8 +4507,8 @@
     "category": "数码电子",
     "category_key": "smartphones",
     "price": 299.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=sanxing",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=sanxing",
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/1.webp",
     "image_keyword": "smartphones",
     "image_source_url": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/thumbnail.webp",
     "description": "三星 Galaxy S7，属于数码电子分类。品牌：Samsung。特色：smartphones、samsung galaxy。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -4525,7 +4525,7 @@
       "smartphones",
       "samsung galaxy"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "smartphones",
       "samsung galaxy"
@@ -4542,8 +4542,8 @@
     "category": "数码电子",
     "category_key": "smartphones",
     "price": 499.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=sanxing",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=sanxing",
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/1.webp",
     "image_keyword": "smartphones",
     "image_source_url": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/thumbnail.webp",
     "description": "三星 Galaxy S8，属于数码电子分类。品牌：Samsung。特色：smartphones、samsung galaxy。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -4560,7 +4560,7 @@
       "smartphones",
       "samsung galaxy"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "smartphones",
       "samsung galaxy"
@@ -4577,8 +4577,8 @@
     "category": "数码电子",
     "category_key": "smartphones",
     "price": 699.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=sanxing",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=sanxing",
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/1.webp",
     "image_keyword": "smartphones",
     "image_source_url": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/thumbnail.webp",
     "description": "三星 Galaxy S10，属于数码电子分类。品牌：Samsung。特色：smartphones、samsung galaxy。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -4595,7 +4595,7 @@
       "smartphones",
       "samsung galaxy"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "smartphones",
       "samsung galaxy"
@@ -4612,8 +4612,8 @@
     "category": "数码电子",
     "category_key": "smartphones",
     "price": 249.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=product",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=product",
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/1.webp",
     "image_keyword": "smartphones",
     "image_source_url": "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/thumbnail.webp",
     "description": "vivo S1，属于数码电子分类。品牌：Vivo。特色：smartphones、vivo。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -4630,7 +4630,7 @@
       "smartphones",
       "vivo"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "smartphones",
       "vivo"
@@ -4647,8 +4647,8 @@
     "category": "数码电子",
     "category_key": "smartphones",
     "price": 299.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=product",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=product",
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/1.webp",
     "image_keyword": "smartphones",
     "image_source_url": "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/thumbnail.webp",
     "description": "vivo V9，属于数码电子分类。品牌：Vivo。特色：smartphones、vivo。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -4665,7 +4665,7 @@
       "smartphones",
       "vivo"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "smartphones",
       "vivo"
@@ -4682,8 +4682,8 @@
     "category": "数码电子",
     "category_key": "smartphones",
     "price": 499.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=product",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=product",
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/1.webp",
     "image_keyword": "smartphones",
     "image_source_url": "https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/thumbnail.webp",
     "description": "vivo X21，属于数码电子分类。品牌：Vivo。特色：smartphones、vivo。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -4700,7 +4700,7 @@
       "smartphones",
       "vivo"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "smartphones",
       "vivo"
@@ -4717,8 +4717,8 @@
     "category": "运动户外",
     "category_key": "sports-accessories",
     "price": 19.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=ganlanqiu",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=ganlanqiu",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/american-football/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sports-accessories/american-football/1.webp",
     "image_keyword": "sports-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/sports-accessories/american-football/thumbnail.webp",
     "description": "橄榄球，属于运动户外分类。特色：sports equipment、american football。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -4735,7 +4735,7 @@
       "sports equipment",
       "american football"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "sports equipment",
       "american football"
@@ -4752,8 +4752,8 @@
     "category": "运动户外",
     "category_key": "sports-accessories",
     "price": 8.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=bangqiu",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=bangqiu",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-ball/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-ball/1.webp",
     "image_keyword": "sports-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-ball/thumbnail.webp",
     "description": "棒球，属于运动户外分类。特色：sports equipment、baseball。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -4770,7 +4770,7 @@
       "sports equipment",
       "baseball"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "sports equipment",
       "棒球"
@@ -4787,8 +4787,8 @@
     "category": "运动户外",
     "category_key": "sports-accessories",
     "price": 24.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=bangqiushoutao",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=bangqiushoutao",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-glove/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-glove/1.webp",
     "image_keyword": "sports-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-glove/thumbnail.webp",
     "description": "棒球手套，属于运动户外分类。特色：sports equipment、baseball。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -4805,7 +4805,7 @@
       "sports equipment",
       "baseball"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "sports equipment",
       "棒球"
@@ -4822,8 +4822,8 @@
     "category": "运动户外",
     "category_key": "sports-accessories",
     "price": 14.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=lanqiu",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=lanqiu",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/basketball/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sports-accessories/basketball/1.webp",
     "image_keyword": "sports-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/sports-accessories/basketball/thumbnail.webp",
     "description": "篮球，属于运动户外分类。特色：sports equipment、basketball。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -4840,7 +4840,7 @@
       "sports equipment",
       "basketball"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "sports equipment",
       "篮球"
@@ -4857,8 +4857,8 @@
     "category": "运动户外",
     "category_key": "sports-accessories",
     "price": 39.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=lanqiukuang",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=lanqiukuang",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/basketball-rim/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sports-accessories/basketball-rim/1.webp",
     "image_keyword": "sports-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/sports-accessories/basketball-rim/thumbnail.webp",
     "description": "篮球框，属于运动户外分类。特色：sports equipment、basketball。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -4875,7 +4875,7 @@
       "sports equipment",
       "basketball"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "sports equipment",
       "篮球"
@@ -4892,8 +4892,8 @@
     "category": "运动户外",
     "category_key": "sports-accessories",
     "price": 12.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=banqiu",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=banqiu",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-ball/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-ball/1.webp",
     "image_keyword": "sports-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-ball/thumbnail.webp",
     "description": "板球，属于运动户外分类。特色：sports equipment、cricket。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -4910,7 +4910,7 @@
       "sports equipment",
       "cricket"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "sports equipment",
       "板球"
@@ -4927,8 +4927,8 @@
     "category": "运动户外",
     "category_key": "sports-accessories",
     "price": 29.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=banqiuqiubang",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=banqiuqiubang",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-bat/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-bat/1.webp",
     "image_keyword": "sports-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-bat/thumbnail.webp",
     "description": "板球球棒，属于运动户外分类。特色：sports equipment、cricket。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -4945,7 +4945,7 @@
       "sports equipment",
       "cricket"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "sports equipment",
       "板球"
@@ -4962,8 +4962,8 @@
     "category": "运动户外",
     "category_key": "sports-accessories",
     "price": 44.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=banqiutoukui",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=banqiutoukui",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-helmet/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-helmet/1.webp",
     "image_keyword": "sports-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-helmet/thumbnail.webp",
     "description": "板球头盔，属于运动户外分类。特色：sports equipment、cricket。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -4980,7 +4980,7 @@
       "sports equipment",
       "cricket"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "sports equipment",
       "板球"
@@ -4997,8 +4997,8 @@
     "category": "运动户外",
     "category_key": "sports-accessories",
     "price": 29.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=banqiumenzhu",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=banqiumenzhu",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-wicket/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-wicket/1.webp",
     "image_keyword": "sports-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-wicket/thumbnail.webp",
     "description": "板球门柱，属于运动户外分类。特色：sports equipment、cricket。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -5015,7 +5015,7 @@
       "sports equipment",
       "cricket"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "sports equipment",
       "板球"
@@ -5032,8 +5032,8 @@
     "category": "运动户外",
     "category_key": "sports-accessories",
     "price": 5.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=yumaoqiu",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=yumaoqiu",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/feather-shuttlecock/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sports-accessories/feather-shuttlecock/1.webp",
     "image_keyword": "sports-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/sports-accessories/feather-shuttlecock/thumbnail.webp",
     "description": "羽毛球，属于运动户外分类。特色：sports equipment、badminton。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -5050,7 +5050,7 @@
       "sports equipment",
       "badminton"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "sports equipment",
       "badminton"
@@ -5067,8 +5067,8 @@
     "category": "运动户外",
     "category_key": "sports-accessories",
     "price": 17.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=ganlanqiu",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=ganlanqiu",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/football/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sports-accessories/football/1.webp",
     "image_keyword": "sports-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/sports-accessories/football/thumbnail.webp",
     "description": "橄榄球，属于运动户外分类。特色：sports equipment、football。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -5085,7 +5085,7 @@
       "sports equipment",
       "football"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "sports equipment",
       "橄榄球"
@@ -5102,8 +5102,8 @@
     "category": "运动户外",
     "category_key": "sports-accessories",
     "price": 9.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=gaoerfuqiu",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=gaoerfuqiu",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/golf-ball/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sports-accessories/golf-ball/1.webp",
     "image_keyword": "sports-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/sports-accessories/golf-ball/thumbnail.webp",
     "description": "高尔夫球，属于运动户外分类。特色：sports equipment、golf。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -5120,7 +5120,7 @@
       "sports equipment",
       "golf"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "sports equipment",
       "高尔夫"
@@ -5137,8 +5137,8 @@
     "category": "运动户外",
     "category_key": "sports-accessories",
     "price": 49.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=gaoerfutiegan",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=gaoerfutiegan",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/iron-golf/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sports-accessories/iron-golf/1.webp",
     "image_keyword": "sports-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/sports-accessories/iron-golf/thumbnail.webp",
     "description": "高尔夫铁杆，属于运动户外分类。特色：sports equipment、golf。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -5155,7 +5155,7 @@
       "sports equipment",
       "golf"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "sports equipment",
       "高尔夫"
@@ -5172,8 +5172,8 @@
     "category": "运动户外",
     "category_key": "sports-accessories",
     "price": 29.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=jinshubangqiubang",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=jinshubangqiubang",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/metal-baseball-bat/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sports-accessories/metal-baseball-bat/1.webp",
     "image_keyword": "sports-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/sports-accessories/metal-baseball-bat/thumbnail.webp",
     "description": "金属棒球棒，属于运动户外分类。特色：sports equipment、baseball。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -5190,7 +5190,7 @@
       "sports equipment",
       "baseball"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "sports equipment",
       "棒球"
@@ -5207,8 +5207,8 @@
     "category": "运动户外",
     "category_key": "sports-accessories",
     "price": 6.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=wangqiu",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=wangqiu",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-ball/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-ball/1.webp",
     "image_keyword": "sports-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-ball/thumbnail.webp",
     "description": "网球，属于运动户外分类。特色：sports equipment、tennis。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -5225,7 +5225,7 @@
       "sports equipment",
       "tennis"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "sports equipment",
       "网球"
@@ -5242,8 +5242,8 @@
     "category": "运动户外",
     "category_key": "sports-accessories",
     "price": 49.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=wangqiupai",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=wangqiupai",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-racket/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-racket/1.webp",
     "image_keyword": "sports-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-racket/thumbnail.webp",
     "description": "网球拍，属于运动户外分类。特色：sports equipment、tennis。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -5260,7 +5260,7 @@
       "sports equipment",
       "tennis"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "sports equipment",
       "网球"
@@ -5277,8 +5277,8 @@
     "category": "运动户外",
     "category_key": "sports-accessories",
     "price": 11.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=paiqiu",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=paiqiu",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/volleyball/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sports-accessories/volleyball/1.webp",
     "image_keyword": "sports-accessories",
     "image_source_url": "https://cdn.dummyjson.com/product-images/sports-accessories/volleyball/thumbnail.webp",
     "description": "排球，属于运动户外分类。特色：sports equipment、volleyball。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -5295,7 +5295,7 @@
       "sports equipment",
       "volleyball"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "sports equipment",
       "排球"
@@ -5312,8 +5312,8 @@
     "category": "服饰穿搭",
     "category_key": "sunglasses",
     "price": 29.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=heisetaiyangjing",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=heisetaiyangjing",
+    "image": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/1.webp",
     "image_keyword": "sunglasses",
     "image_source_url": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/thumbnail.webp",
     "description": "黑色太阳镜，属于服饰穿搭分类。品牌：Fashion Shades。特色：eyewear、sunglasses。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -5330,7 +5330,7 @@
       "eyewear",
       "sunglasses"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "eyewear",
       "太阳镜"
@@ -5347,8 +5347,8 @@
     "category": "服饰穿搭",
     "category_key": "sunglasses",
     "price": 24.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=jingdiantaiyangjing",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=jingdiantaiyangjing",
+    "image": "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/1.webp",
     "image_keyword": "sunglasses",
     "image_source_url": "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/thumbnail.webp",
     "description": "经典太阳镜，属于服饰穿搭分类。品牌：Fashion Shades。特色：eyewear、sunglasses。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -5365,7 +5365,7 @@
       "eyewear",
       "sunglasses"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "eyewear",
       "太阳镜"
@@ -5382,8 +5382,8 @@
     "category": "服饰穿搭",
     "category_key": "sunglasses",
     "price": 34.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=lvheitaiyangjing",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=lvheitaiyangjing",
+    "image": "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/1.webp",
     "image_keyword": "sunglasses",
     "image_source_url": "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/thumbnail.webp",
     "description": "绿黑太阳镜，属于服饰穿搭分类。品牌：Fashion Shades。特色：eyewear、sunglasses。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -5400,7 +5400,7 @@
       "eyewear",
       "sunglasses"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "eyewear",
       "太阳镜"
@@ -5417,8 +5417,8 @@
     "category": "服饰穿搭",
     "category_key": "sunglasses",
     "price": 19.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=paiduiyanjing",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=paiduiyanjing",
+    "image": "https://cdn.dummyjson.com/product-images/sunglasses/party-glasses/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sunglasses/party-glasses/1.webp",
     "image_keyword": "sunglasses",
     "image_source_url": "https://cdn.dummyjson.com/product-images/sunglasses/party-glasses/thumbnail.webp",
     "description": "派对眼镜，属于服饰穿搭分类。品牌：Fashion Fun。特色：eyewear、party glasses。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -5436,7 +5436,7 @@
       "eyewear",
       "party glasses"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "eyewear",
       "party glasses"
@@ -5453,8 +5453,8 @@
     "category": "服饰穿搭",
     "category_key": "sunglasses",
     "price": 22.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=taiyangjing",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=taiyangjing",
+    "image": "https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/1.webp",
     "image_keyword": "sunglasses",
     "image_source_url": "https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/thumbnail.webp",
     "description": "太阳镜，属于服饰穿搭分类。品牌：Fashion Shades。特色：eyewear、sunglasses。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -5471,7 +5471,7 @@
       "eyewear",
       "sunglasses"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "eyewear",
       "太阳镜"
@@ -5488,8 +5488,8 @@
     "category": "数码电子",
     "category_key": "tablets",
     "price": 499.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=xingguangse",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=xingguangse",
+    "image": "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/1.webp",
     "image_keyword": "tablets",
     "image_source_url": "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/thumbnail.webp",
     "description": "iPad mini 2021 星光色，属于数码电子分类。品牌：Apple。特色：electronics、tablets。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -5506,7 +5506,7 @@
       "electronics",
       "tablets"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "electronics",
       "tablets"
@@ -5523,8 +5523,8 @@
     "category": "数码电子",
     "category_key": "tablets",
     "price": 599.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=sanxinghuise",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=sanxinghuise",
+    "image": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/1.webp",
     "image_keyword": "tablets",
     "image_source_url": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/thumbnail.webp",
     "description": "三星 Galaxy Tab S8+ 灰色，属于数码电子分类。品牌：Samsung。特色：electronics、tablets。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -5541,7 +5541,7 @@
       "electronics",
       "tablets"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "electronics",
       "tablets"
@@ -5558,8 +5558,8 @@
     "category": "数码电子",
     "category_key": "tablets",
     "price": 349.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=sanxingbaise",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=sanxingbaise",
+    "image": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/1.webp",
     "image_keyword": "tablets",
     "image_source_url": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/thumbnail.webp",
     "description": "三星 Galaxy Tab 白色，属于数码电子分类。品牌：Samsung。特色：electronics、tablets。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -5576,7 +5576,7 @@
       "electronics",
       "tablets"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "electronics",
       "tablets"
@@ -5593,8 +5593,8 @@
     "category": "服饰穿搭",
     "category_key": "tops",
     "price": 29.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=lanselianyiqun",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=lanselianyiqun",
+    "image": "https://cdn.dummyjson.com/product-images/tops/blue-frock/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/tops/blue-frock/1.webp",
     "image_keyword": "tops",
     "image_source_url": "https://cdn.dummyjson.com/product-images/tops/blue-frock/thumbnail.webp",
     "description": "蓝色连衣裙，属于服饰穿搭分类。特色：clothing、dresses。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -5611,7 +5611,7 @@
       "clothing",
       "dresses"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "clothing",
       "dresses"
@@ -5628,8 +5628,8 @@
     "category": "服饰穿搭",
     "category_key": "tops",
     "price": 19.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=nvtongxiajilianyiqun",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=nvtongxiajilianyiqun",
+    "image": "https://cdn.dummyjson.com/product-images/tops/girl-summer-dress/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/tops/girl-summer-dress/1.webp",
     "image_keyword": "tops",
     "image_source_url": "https://cdn.dummyjson.com/product-images/tops/girl-summer-dress/thumbnail.webp",
     "description": "女童夏季连衣裙，属于服饰穿搭分类。特色：clothing、girls' dresses。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -5646,7 +5646,7 @@
       "clothing",
       "girls' dresses"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "clothing",
       "girls' dresses"
@@ -5663,8 +5663,8 @@
     "category": "服饰穿搭",
     "category_key": "tops",
     "price": 34.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=huiselianyiqun",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=huiselianyiqun",
+    "image": "https://cdn.dummyjson.com/product-images/tops/gray-dress/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/tops/gray-dress/1.webp",
     "image_keyword": "tops",
     "image_source_url": "https://cdn.dummyjson.com/product-images/tops/gray-dress/thumbnail.webp",
     "description": "灰色连衣裙，属于服饰穿搭分类。特色：clothing、dresses。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -5681,7 +5681,7 @@
       "clothing",
       "dresses"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "clothing",
       "dresses"
@@ -5698,8 +5698,8 @@
     "category": "服饰穿搭",
     "category_key": "tops",
     "price": 24.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=duankuanlianyiqun",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=duankuanlianyiqun",
+    "image": "https://cdn.dummyjson.com/product-images/tops/short-frock/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/tops/short-frock/1.webp",
     "image_keyword": "tops",
     "image_source_url": "https://cdn.dummyjson.com/product-images/tops/short-frock/thumbnail.webp",
     "description": "短款连衣裙，属于服饰穿搭分类。特色：clothing、dresses。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -5716,7 +5716,7 @@
       "clothing",
       "dresses"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "clothing",
       "dresses"
@@ -5733,8 +5733,8 @@
     "category": "服饰穿搭",
     "category_key": "tops",
     "price": 39.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=gewenlianyiqun",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=gewenlianyiqun",
+    "image": "https://cdn.dummyjson.com/product-images/tops/tartan-dress/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/tops/tartan-dress/1.webp",
     "image_keyword": "tops",
     "image_source_url": "https://cdn.dummyjson.com/product-images/tops/tartan-dress/thumbnail.webp",
     "description": "格纹连衣裙，属于服饰穿搭分类。特色：clothing、dresses。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -5751,7 +5751,7 @@
       "clothing",
       "dresses"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "clothing",
       "dresses"
@@ -5768,8 +5768,8 @@
     "category": "汽车用品",
     "category_key": "vehicle",
     "price": 28999.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=product",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=product",
+    "image": "https://cdn.dummyjson.com/product-images/vehicle/300-touring/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/vehicle/300-touring/1.webp",
     "image_keyword": "vehicle",
     "image_source_url": "https://cdn.dummyjson.com/product-images/vehicle/300-touring/thumbnail.webp",
     "description": "300 Touring，属于汽车用品分类。品牌：Chrysler。特色：sedans、vehicles。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -5787,7 +5787,7 @@
       "sedans",
       "vehicles"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "sedans",
       "vehicles"
@@ -5804,8 +5804,8 @@
     "category": "汽车用品",
     "category_key": "vehicle",
     "price": 32999.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=chongdianqihouqu",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=chongdianqihouqu",
+    "image": "https://cdn.dummyjson.com/product-images/vehicle/charger-sxt-rwd/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/vehicle/charger-sxt-rwd/1.webp",
     "image_keyword": "vehicle",
     "image_source_url": "https://cdn.dummyjson.com/product-images/vehicle/charger-sxt-rwd/thumbnail.webp",
     "description": "充电器 SXT 后驱，属于汽车用品分类。品牌：Dodge。特色：sedans、sports cars、vehicles。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -5825,7 +5825,7 @@
       "sports cars",
       "vehicles"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "sedans",
       "sports cars",
@@ -5843,8 +5843,8 @@
     "category": "汽车用品",
     "category_key": "vehicle",
     "price": 24999.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=daoqi",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=daoqi",
+    "image": "https://cdn.dummyjson.com/product-images/vehicle/dodge-hornet-gt-plus/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/vehicle/dodge-hornet-gt-plus/1.webp",
     "image_keyword": "vehicle",
     "image_source_url": "https://cdn.dummyjson.com/product-images/vehicle/dodge-hornet-gt-plus/thumbnail.webp",
     "description": "道奇 Hornet GT Plus，属于汽车用品分类。品牌：Dodge。特色：hatchbacks、compact cars、vehicles。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -5864,7 +5864,7 @@
       "compact cars",
       "vehicles"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "hatchbacks",
       "compact cars",
@@ -5882,8 +5882,8 @@
     "category": "汽车用品",
     "category_key": "vehicle",
     "price": 36999.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=houqu",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=houqu",
+    "image": "https://cdn.dummyjson.com/product-images/vehicle/durango-sxt-rwd/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/vehicle/durango-sxt-rwd/1.webp",
     "image_keyword": "vehicle",
     "image_source_url": "https://cdn.dummyjson.com/product-images/vehicle/durango-sxt-rwd/thumbnail.webp",
     "description": "Durango SXT 后驱，属于汽车用品分类。品牌：Dodge。特色：suvs、vehicles。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -5901,7 +5901,7 @@
       "suvs",
       "vehicles"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "suvs",
       "vehicles"
@@ -5918,8 +5918,8 @@
     "category": "汽车用品",
     "category_key": "vehicle",
     "price": 31999.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=product",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=product",
+    "image": "https://cdn.dummyjson.com/product-images/vehicle/pacifica-touring/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/vehicle/pacifica-touring/1.webp",
     "image_keyword": "vehicle",
     "image_source_url": "https://cdn.dummyjson.com/product-images/vehicle/pacifica-touring/thumbnail.webp",
     "description": "Pacifica Touring，属于汽车用品分类。品牌：Chrysler。特色：minivans、vehicles。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -5937,7 +5937,7 @@
       "minivans",
       "vehicles"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "minivans",
       "vehicles"
@@ -5954,8 +5954,8 @@
     "category": "服饰穿搭",
     "category_key": "womens-bags",
     "price": 49.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=lansenvshishoutibao",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=lansenvshishoutibao",
+    "image": "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/1.webp",
     "image_keyword": "womens-bags",
     "image_source_url": "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/thumbnail.webp",
     "description": "蓝色女士手提包，属于服饰穿搭分类。品牌：Fashionista。特色：fashion accessories、handbags。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -5973,7 +5973,7 @@
       "fashion accessories",
       "handbags"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "fashion accessories",
       "handbags"
@@ -5990,8 +5990,8 @@
     "category": "服饰穿搭",
     "category_key": "womens-bags",
     "price": 129.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=nvshipibao",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=nvshipibao",
+    "image": "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/1.webp",
     "image_keyword": "womens-bags",
     "image_source_url": "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/thumbnail.webp",
     "description": "Heshe 女士皮包，属于服饰穿搭分类。品牌：Heshe。特色：fashion accessories、leather bags。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -6009,7 +6009,7 @@
       "fashion accessories",
       "leather bags"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "fashion accessories",
       "leather bags"
@@ -6026,8 +6026,8 @@
     "category": "服饰穿搭",
     "category_key": "womens-bags",
     "price": 599.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=puladanvshibao",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=puladanvshibao",
+    "image": "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/1.webp",
     "image_keyword": "womens-bags",
     "image_source_url": "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/thumbnail.webp",
     "description": "普拉达女士包，属于服饰穿搭分类。品牌：Prada。特色：fashion accessories、designer bags。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -6045,7 +6045,7 @@
       "fashion accessories",
       "designer bags"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "fashion accessories",
       "designer bags"
@@ -6062,8 +6062,8 @@
     "category": "服饰穿搭",
     "category_key": "womens-bags",
     "price": 39.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=baisefangpishuangjianbao",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=baisefangpishuangjianbao",
+    "image": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/1.webp",
     "image_keyword": "womens-bags",
     "image_source_url": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/thumbnail.webp",
     "description": "白色仿皮双肩包，属于服饰穿搭分类。品牌：Urban Chic。特色：fashion accessories、backpacks。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -6081,7 +6081,7 @@
       "fashion accessories",
       "backpacks"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "fashion accessories",
       "backpacks"
@@ -6098,8 +6098,8 @@
     "category": "服饰穿搭",
     "category_key": "womens-bags",
     "price": 59.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=nvshiheiseshoutibao",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=nvshiheiseshoutibao",
+    "image": "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/1.webp",
     "image_keyword": "womens-bags",
     "image_source_url": "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/thumbnail.webp",
     "description": "女士黑色手提包，属于服饰穿搭分类。品牌：Elegance Collection。特色：fashion accessories、handbags。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -6117,7 +6117,7 @@
       "fashion accessories",
       "handbags"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "fashion accessories",
       "handbags"
@@ -6134,8 +6134,8 @@
     "category": "服饰穿搭",
     "category_key": "womens-dresses",
     "price": 129.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=nvshiheiselifu",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=nvshiheiselifu",
+    "image": "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/1.webp",
     "image_keyword": "womens-dresses",
     "image_source_url": "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/thumbnail.webp",
     "description": "女士黑色礼服，属于服饰穿搭分类。特色：clothing、gowns。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -6152,7 +6152,7 @@
       "clothing",
       "gowns"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "clothing",
       "gowns"
@@ -6169,8 +6169,8 @@
     "category": "服饰穿搭",
     "category_key": "womens-dresses",
     "price": 89.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=pigeshuyaoqunzhuang",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=pigeshuyaoqunzhuang",
+    "image": "https://cdn.dummyjson.com/product-images/womens-dresses/corset-leather-with-skirt/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-dresses/corset-leather-with-skirt/1.webp",
     "image_keyword": "womens-dresses",
     "image_source_url": "https://cdn.dummyjson.com/product-images/womens-dresses/corset-leather-with-skirt/thumbnail.webp",
     "description": "皮革束腰裙装，属于服饰穿搭分类。特色：clothing、corsets、skirts。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -6189,7 +6189,7 @@
       "corsets",
       "skirts"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "clothing",
       "corsets",
@@ -6207,8 +6207,8 @@
     "category": "服饰穿搭",
     "category_key": "womens-dresses",
     "price": 79.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=shuyaoheiqun",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=shuyaoheiqun",
+    "image": "https://cdn.dummyjson.com/product-images/womens-dresses/corset-with-black-skirt/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-dresses/corset-with-black-skirt/1.webp",
     "image_keyword": "womens-dresses",
     "image_source_url": "https://cdn.dummyjson.com/product-images/womens-dresses/corset-with-black-skirt/thumbnail.webp",
     "description": "束腰黑裙，属于服饰穿搭分类。特色：clothing、corsets、skirts。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -6227,7 +6227,7 @@
       "corsets",
       "skirts"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "clothing",
       "corsets",
@@ -6245,8 +6245,8 @@
     "category": "服饰穿搭",
     "category_key": "womens-dresses",
     "price": 49.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=lianyiqun",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=lianyiqun",
+    "image": "https://cdn.dummyjson.com/product-images/womens-dresses/dress-pea/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-dresses/dress-pea/1.webp",
     "image_keyword": "womens-dresses",
     "image_source_url": "https://cdn.dummyjson.com/product-images/womens-dresses/dress-pea/thumbnail.webp",
     "description": "连衣裙 Pea，属于服饰穿搭分类。特色：clothing、dresses。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -6263,7 +6263,7 @@
       "clothing",
       "dresses"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "clothing",
       "dresses"
@@ -6280,8 +6280,8 @@
     "category": "服饰穿搭",
     "category_key": "womens-dresses",
     "price": 179.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=hongheitaozhuang",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=hongheitaozhuang",
+    "image": "https://cdn.dummyjson.com/product-images/womens-dresses/marni-red-&-black-suit/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-dresses/marni-red-&-black-suit/1.webp",
     "image_keyword": "womens-dresses",
     "image_source_url": "https://cdn.dummyjson.com/product-images/womens-dresses/marni-red-&-black-suit/thumbnail.webp",
     "description": "Marni 红黑套装，属于服饰穿搭分类。特色：clothing、suits。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -6298,7 +6298,7 @@
       "clothing",
       "suits"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "clothing",
       "suits"
@@ -6315,8 +6315,8 @@
     "category": "服饰穿搭",
     "category_key": "womens-jewellery",
     "price": 29.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=lvseshuijingerhuan",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=lvseshuijingerhuan",
+    "image": "https://cdn.dummyjson.com/product-images/womens-jewellery/green-crystal-earring/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-jewellery/green-crystal-earring/1.webp",
     "image_keyword": "womens-jewellery",
     "image_source_url": "https://cdn.dummyjson.com/product-images/womens-jewellery/green-crystal-earring/thumbnail.webp",
     "description": "绿色水晶耳环，属于服饰穿搭分类。特色：fashion accessories、earrings。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -6333,7 +6333,7 @@
       "fashion accessories",
       "earrings"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "fashion accessories",
       "earrings"
@@ -6350,8 +6350,8 @@
     "category": "服饰穿搭",
     "category_key": "womens-jewellery",
     "price": 24.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=lvsetuoyuanerhuan",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=lvsetuoyuanerhuan",
+    "image": "https://cdn.dummyjson.com/product-images/womens-jewellery/green-oval-earring/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-jewellery/green-oval-earring/1.webp",
     "image_keyword": "womens-jewellery",
     "image_source_url": "https://cdn.dummyjson.com/product-images/womens-jewellery/green-oval-earring/thumbnail.webp",
     "description": "绿色椭圆耳环，属于服饰穿搭分类。特色：fashion accessories、earrings。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -6368,7 +6368,7 @@
       "fashion accessories",
       "earrings"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "fashion accessories",
       "earrings"
@@ -6385,8 +6385,8 @@
     "category": "服饰穿搭",
     "category_key": "womens-jewellery",
     "price": 19.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=redaifengqingerhuan",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=redaifengqingerhuan",
+    "image": "https://cdn.dummyjson.com/product-images/womens-jewellery/tropical-earring/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-jewellery/tropical-earring/1.webp",
     "image_keyword": "womens-jewellery",
     "image_source_url": "https://cdn.dummyjson.com/product-images/womens-jewellery/tropical-earring/thumbnail.webp",
     "description": "热带风情耳环，属于服饰穿搭分类。特色：fashion accessories、earrings。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -6403,7 +6403,7 @@
       "fashion accessories",
       "earrings"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "fashion accessories",
       "earrings"
@@ -6420,8 +6420,8 @@
     "category": "服饰穿搭",
     "category_key": "womens-shoes",
     "price": 19.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=heizongtuoxie",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=heizongtuoxie",
+    "image": "https://cdn.dummyjson.com/product-images/womens-shoes/black-&-brown-slipper/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-shoes/black-&-brown-slipper/1.webp",
     "image_keyword": "womens-shoes",
     "image_source_url": "https://cdn.dummyjson.com/product-images/womens-shoes/black-&-brown-slipper/thumbnail.webp",
     "description": "黑棕拖鞋，属于服饰穿搭分类。品牌：Comfort Trends。特色：footwear、slippers。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -6439,7 +6439,7 @@
       "footwear",
       "slippers"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "footwear",
       "slippers"
@@ -6456,8 +6456,8 @@
     "category": "服饰穿搭",
     "category_key": "womens-shoes",
     "price": 79.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=gaogenxie",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=gaogenxie",
+    "image": "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/1.webp",
     "image_keyword": "womens-shoes",
     "image_source_url": "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/thumbnail.webp",
     "description": "CK 高跟鞋，属于服饰穿搭分类。品牌：Calvin Klein。特色：footwear、heel shoes。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -6475,7 +6475,7 @@
       "footwear",
       "heel shoes"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "footwear",
       "heel shoes"
@@ -6492,8 +6492,8 @@
     "category": "服饰穿搭",
     "category_key": "womens-shoes",
     "price": 49.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=nvshijinsexie",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=nvshijinsexie",
+    "image": "https://cdn.dummyjson.com/product-images/womens-shoes/golden-shoes-woman/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-shoes/golden-shoes-woman/1.webp",
     "image_keyword": "womens-shoes",
     "image_source_url": "https://cdn.dummyjson.com/product-images/womens-shoes/golden-shoes-woman/thumbnail.webp",
     "description": "女士金色鞋，属于服饰穿搭分类。品牌：Fashion Diva。特色：footwear、women's shoes。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -6511,7 +6511,7 @@
       "footwear",
       "women's shoes"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "footwear",
       "women's shoes"
@@ -6528,8 +6528,8 @@
     "category": "服饰穿搭",
     "category_key": "womens-shoes",
     "price": 29.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=xie",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=xie",
+    "image": "https://cdn.dummyjson.com/product-images/womens-shoes/pampi-shoes/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-shoes/pampi-shoes/1.webp",
     "image_keyword": "womens-shoes",
     "image_source_url": "https://cdn.dummyjson.com/product-images/womens-shoes/pampi-shoes/thumbnail.webp",
     "description": "Pampi 鞋，属于服饰穿搭分类。品牌：Pampi。特色：footwear、casual shoes。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -6547,7 +6547,7 @@
       "footwear",
       "casual shoes"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "footwear",
       "casual shoes"
@@ -6564,8 +6564,8 @@
     "category": "服饰穿搭",
     "category_key": "womens-shoes",
     "price": 34.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=hongsexie",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=hongsexie",
+    "image": "https://cdn.dummyjson.com/product-images/womens-shoes/red-shoes/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-shoes/red-shoes/1.webp",
     "image_keyword": "womens-shoes",
     "image_source_url": "https://cdn.dummyjson.com/product-images/womens-shoes/red-shoes/thumbnail.webp",
     "description": "红色 鞋，属于服饰穿搭分类。品牌：Fashion Express。特色：footwear、women's shoes。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -6583,7 +6583,7 @@
       "footwear",
       "women's shoes"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "footwear",
       "women's shoes"
@@ -6600,8 +6600,8 @@
     "category": "钟表配饰",
     "category_key": "womens-watches",
     "price": 4999.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=wanguogongchengshizidongjixiegan",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=wanguogongchengshizidongjixiegan",
+    "image": "https://cdn.dummyjson.com/product-images/womens-watches/iwc-ingenieur-automatic-steel/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-watches/iwc-ingenieur-automatic-steel/1.webp",
     "image_keyword": "womens-watches",
     "image_source_url": "https://cdn.dummyjson.com/product-images/womens-watches/iwc-ingenieur-automatic-steel/thumbnail.webp",
     "description": "万国工程师自动机械钢表，属于钟表配饰分类。品牌：IWC。特色：watches、luxury watches。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -6619,7 +6619,7 @@
       "watches",
       "luxury watches"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "watches",
       "luxury watches"
@@ -6636,8 +6636,8 @@
     "category": "钟表配饰",
     "category_key": "womens-watches",
     "price": 15999.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=laolishiyuexiang",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=laolishiyuexiang",
+    "image": "https://cdn.dummyjson.com/product-images/womens-watches/rolex-cellini-moonphase/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-watches/rolex-cellini-moonphase/1.webp",
     "image_keyword": "womens-watches",
     "image_source_url": "https://cdn.dummyjson.com/product-images/womens-watches/rolex-cellini-moonphase/thumbnail.webp",
     "description": "劳力士 Cellini 月相，属于钟表配饰分类。品牌：Rolex。特色：watches、luxury watches。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -6655,7 +6655,7 @@
       "watches",
       "luxury watches"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "watches",
       "luxury watches"
@@ -6672,8 +6672,8 @@
     "category": "钟表配饰",
     "category_key": "womens-watches",
     "price": 10999.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=laolishinvshirizhixing",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=laolishinvshirizhixing",
+    "image": "https://cdn.dummyjson.com/product-images/womens-watches/rolex-datejust-women/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-watches/rolex-datejust-women/1.webp",
     "image_keyword": "womens-watches",
     "image_source_url": "https://cdn.dummyjson.com/product-images/womens-watches/rolex-datejust-women/thumbnail.webp",
     "description": "劳力士女士日志型，属于钟表配饰分类。品牌：Rolex。特色：watches、luxury watches、women's watches。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -6693,7 +6693,7 @@
       "luxury watches",
       "women's watches"
     ],
-    "badge": "智能精选",
+    "badge": "API 实拍",
     "highlights": [
       "watches",
       "luxury watches",
@@ -6711,8 +6711,8 @@
     "category": "钟表配饰",
     "category_key": "womens-watches",
     "price": 799.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=nvshijinbiao",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=nvshijinbiao",
+    "image": "https://cdn.dummyjson.com/product-images/womens-watches/watch-gold-for-women/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-watches/watch-gold-for-women/1.webp",
     "image_keyword": "womens-watches",
     "image_source_url": "https://cdn.dummyjson.com/product-images/womens-watches/watch-gold-for-women/thumbnail.webp",
     "description": "女士金表，属于钟表配饰分类。品牌：Fashion Gold。特色：watches、women's watches。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -6730,7 +6730,7 @@
       "watches",
       "women's watches"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "watches",
       "women's watches"
@@ -6747,8 +6747,8 @@
     "category": "钟表配饰",
     "category_key": "womens-watches",
     "price": 129.99,
-    "image": "https://placehold.co/400x400/eeeeee/333333?text=nvshiwanbiao",
-    "image_large": "https://placehold.co/400x400/eeeeee/333333?text=nvshiwanbiao",
+    "image": "https://cdn.dummyjson.com/product-images/womens-watches/women's-wrist-watch/thumbnail.webp",
+    "image_large": "https://cdn.dummyjson.com/product-images/womens-watches/women's-wrist-watch/1.webp",
     "image_keyword": "womens-watches",
     "image_source_url": "https://cdn.dummyjson.com/product-images/womens-watches/women's-wrist-watch/thumbnail.webp",
     "description": "女士腕表，属于钟表配饰分类。品牌：Fashion Co.。特色：watches、women's watches。商品信息与图片来自 DummyJSON 公开电商接口。",
@@ -6766,7 +6766,7 @@
       "watches",
       "women's watches"
     ],
-    "badge": "优选好物",
+    "badge": "真实商品",
     "highlights": [
       "watches",
       "women's watches"

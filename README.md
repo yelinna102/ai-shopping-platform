@@ -2,7 +2,7 @@
 
 基础购物网站演示项目，包含 AI 智能导购、智能推荐、分页商品列表、购物车等功能。
 
-商品数据优先通过后端实时调用公开接口 `https://dummyjson.com/products?limit=0` 获取全部 194 件商品，包含真实标题、描述和价格；接口不可用时自动回退到 `data/products.json`。图片统一使用灰底拼音占位图 `https://placehold.co/400x400/eeeeee/333333?text={商品拼音}`，避免风景图与商品不匹配。重要字段由后端覆盖为中文，前端 `static/js/app.js` 还带有简单的英文词翻译映射作为兜底。
+商品数据优先通过后端实时调用公开接口 `https://dummyjson.com/products?limit=0` 获取全部 194 件商品，包含真实商品图片、标题、描述和价格；接口不可用时自动回退到 `data/products.json`。重要字段由后端覆盖为中文，前端 `static/js/app.js` 还带有简单的英文词翻译映射作为兜底。
 
 ## 本地运行（Flask 开发版）
 
