@@ -16,6 +16,8 @@ DUMMYJSON_URL = os.environ.get(
     "DUMMYJSON_URL", "https://dummyjson.com/products?limit=0"
 )
 CACHE_TTL = int(os.environ.get("DUMMYJSON_CACHE_TTL", "600"))
+# DummyJSON 的价格是美元，站内统一以人民币展示。
+USD_TO_CNY_RATE = float(os.environ.get("USD_TO_CNY_RATE", "7.2"))
 
 CACHE = {"products": None, "fetched_at": 0.0, "source": "local"}
 
@@ -433,6 +435,8 @@ def translate_tag(tag):
 def normalize_product(raw):
     """把 DummyJSON 商品结构转换成项目统一结构。"""
     product_id = str(raw.get("id", ""))
+    usd_price = float(raw.get("price") or 0)
+    price_cny = round(usd_price * USD_TO_CNY_RATE, 2)
     category_key = str(raw.get("category", "")).lower()
     category_cn = CATEGORY_CN.get(category_key, raw.get("category", "其他商品"))
     title = str(raw.get("title", ""))
@@ -461,7 +465,8 @@ def normalize_product(raw):
         "title_en": title,
         "category": category_cn,
         "category_key": category_key,
-        "price": float(raw.get("price") or 0),
+        "price": price_cny,
+        "price_usd": usd_price,
         "image": image,
         "image_large": image_large,
         "image_keyword": category_key,
@@ -529,4 +534,5 @@ def catalog_status():
         "count": len(products),
         "fetched_at": CACHE["fetched_at"],
         "url": DUMMYJSON_URL,
+        "usd_to_cny_rate": USD_TO_CNY_RATE,
     }

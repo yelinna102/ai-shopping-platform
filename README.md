@@ -2,7 +2,7 @@
 
 基础购物网站演示项目，包含 AI 智能导购、智能推荐、分页商品列表、购物车等功能。
 
-商品数据优先通过后端实时调用公开接口 `https://dummyjson.com/products?limit=0` 获取全部 194 件商品，包含真实商品图片、标题、描述和价格；接口不可用时自动回退到 `data/products.json`。重要字段由后端覆盖为中文，前端 `static/js/app.js` 还带有简单的英文词翻译映射作为兜底。
+商品数据优先通过后端实时调用公开接口 `https://dummyjson.com/products?limit=0` 获取全部 194 件商品，包含真实商品图片、标题、描述和价格；接口不可用时自动回退到 `data/products.json`。DummyJSON 原始价格是美元，后端按固定汇率（默认 1 USD = 7.2 CNY，可通过 `USD_TO_CNY_RATE` 调整）换算为人民币后展示，并保留 `price_usd` 字段。重要字段由后端覆盖为中文，前端 `static/js/app.js` 还带有简单的英文词翻译映射作为兜底。
 
 ## 本地运行（Flask 开发版）
 
